@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-11-28T12:43:57.397146+00:00",
+  "updatedAt": "2026-11-28T17:16:24.246901+00:00",
   "popular": [
     {
       "rank": 1,
-      "keyword": "플레이스테이션",
-      "rankIncrement": 0
+      "keyword": "니트",
+      "rankIncrement": 1
     },
     {
       "rank": 2,
       "keyword": "패딩",
-      "rankIncrement": 0
+      "rankIncrement": -1
     },
     {
       "rank": 3,
@@ -18,90 +18,90 @@
     },
     {
       "rank": 4,
-      "keyword": "니트",
-      "rankIncrement": 1
+      "keyword": "후드티",
+      "rankIncrement": 0
     },
     {
       "rank": 5,
       "keyword": "경량패딩",
-      "rankIncrement": 1
+      "rankIncrement": 0
     },
     {
       "rank": 6,
-      "keyword": "후드티",
-      "rankIncrement": 1
+      "keyword": "코트",
+      "rankIncrement": 0
     },
     {
       "rank": 7,
-      "keyword": "플스5",
-      "rankIncrement": -3
-    },
-    {
-      "rank": 8,
-      "keyword": "코트",
+      "keyword": "비니",
       "rankIncrement": 1
     },
     {
-      "rank": 9,
+      "rank": 8,
       "keyword": "맨투맨",
-      "rankIncrement": 3
+      "rankIncrement": -1
+    },
+    {
+      "rank": 9,
+      "keyword": "후드집업",
+      "rankIncrement": 0
     },
     {
       "rank": 10,
-      "keyword": "비니",
-      "rankIncrement": 3
+      "keyword": "바지",
+      "rankIncrement": 1
     }
   ],
   "rising": [
     {
       "rank": 1,
-      "keyword": "에스파이",
-      "rankIncrement": 132
+      "keyword": "살로몬 패딩",
+      "rankIncrement": 151
     },
     {
       "rank": 2,
-      "keyword": "핏더사이즈",
-      "rankIncrement": 294
+      "keyword": "휠라",
+      "rankIncrement": 114
     },
     {
       "rank": 3,
-      "keyword": "야세",
-      "rankIncrement": 115
+      "keyword": "바디워시",
+      "rankIncrement": 106
     },
     {
       "rank": 4,
-      "keyword": "브라운야드",
-      "rankIncrement": 117
+      "keyword": "브라운브레스",
+      "rankIncrement": 105
     },
     {
       "rank": 5,
-      "keyword": "호보백",
-      "rankIncrement": 137
+      "keyword": "니트패딩",
+      "rankIncrement": 100
     },
     {
       "rank": 6,
-      "keyword": "스파오 패딩",
-      "rankIncrement": 132
-    },
-    {
-      "rank": 7,
-      "keyword": "하객룩",
+      "keyword": "오니츠카타이거",
       "rankIncrement": 102
     },
     {
+      "rank": 7,
+      "keyword": "덕다운",
+      "rankIncrement": 162
+    },
+    {
       "rank": 8,
-      "keyword": "긴팔",
-      "rankIncrement": 111
+      "keyword": "생지데님",
+      "rankIncrement": 115
     },
     {
       "rank": 9,
-      "keyword": "로맨틱무브",
-      "rankIncrement": 118
+      "keyword": "남자 코트",
+      "rankIncrement": 126
     },
     {
       "rank": 10,
-      "keyword": "버건디 니트",
-      "rankIncrement": 113
+      "keyword": "비헤비어",
+      "rankIncrement": 185
     }
   ]
 }
