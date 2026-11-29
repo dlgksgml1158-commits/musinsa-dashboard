@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-11-29T12:58:23.111831+00:00",
+  "updatedAt": "2026-11-29T17:18:55.451237+00:00",
   "popular": [
     {
       "rank": 1,
-      "keyword": "패딩",
+      "keyword": "니트",
       "rankIncrement": 0
     },
     {
       "rank": 2,
-      "keyword": "니트",
+      "keyword": "패딩",
       "rankIncrement": 0
     },
     {
@@ -18,22 +18,22 @@
     },
     {
       "rank": 4,
-      "keyword": "경량패딩",
-      "rankIncrement": 0
-    },
-    {
-      "rank": 5,
       "keyword": "후드티",
       "rankIncrement": 0
     },
     {
+      "rank": 5,
+      "keyword": "경량패딩",
+      "rankIncrement": 0
+    },
+    {
       "rank": 6,
-      "keyword": "맨투맨",
+      "keyword": "코트",
       "rankIncrement": 0
     },
     {
       "rank": 7,
-      "keyword": "코트",
+      "keyword": "맨투맨",
       "rankIncrement": 0
     },
     {
@@ -55,53 +55,53 @@
   "rising": [
     {
       "rank": 1,
-      "keyword": "귀마개",
-      "rankIncrement": 103
+      "keyword": "코듀로이 패딩",
+      "rankIncrement": 145
     },
     {
       "rank": 2,
-      "keyword": "노이즈",
-      "rankIncrement": 166
+      "keyword": "비비안 웨스트우드",
+      "rankIncrement": 102
     },
     {
       "rank": 3,
-      "keyword": "목티",
-      "rankIncrement": 150
+      "keyword": "쿠션",
+      "rankIncrement": 105
     },
     {
       "rank": 4,
-      "keyword": "캐시미어 니트",
-      "rankIncrement": 106
+      "keyword": "호보백",
+      "rankIncrement": 139
     },
     {
       "rank": 5,
-      "keyword": "플리스 아노락",
-      "rankIncrement": 103
+      "keyword": "산산기어",
+      "rankIncrement": 187
     },
     {
       "rank": 6,
-      "keyword": "아비브",
-      "rankIncrement": 165
+      "keyword": "체험단",
+      "rankIncrement": 133
     },
     {
       "rank": 7,
-      "keyword": "폼클렌징",
-      "rankIncrement": 100
+      "keyword": "스웨이드 무스탕",
+      "rankIncrement": 131
     },
     {
       "rank": 8,
-      "keyword": "등산바지",
-      "rankIncrement": 141
+      "keyword": "꼼데가르송",
+      "rankIncrement": 103
     },
     {
       "rank": 9,
-      "keyword": "레깅스",
-      "rankIncrement": 113
+      "keyword": "미레코",
+      "rankIncrement": 103
     },
     {
       "rank": 10,
-      "keyword": "바닐라코",
-      "rankIncrement": 112
+      "keyword": "워셔블 니트",
+      "rankIncrement": 103
     }
   ]
 }
