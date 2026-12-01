@@ -1,107 +1,107 @@
 {
-  "updatedAt": "2026-11-30T21:48:30.238930+00:00",
+  "updatedAt": "2026-12-01T03:39:11.525695+00:00",
   "popular": [
     {
       "rank": 1,
-      "keyword": "니트",
-      "rankIncrement": 1
+      "keyword": "어그",
+      "rankIncrement": 0
     },
     {
       "rank": 2,
-      "keyword": "패딩",
-      "rankIncrement": -1
+      "keyword": "니트",
+      "rankIncrement": 0
     },
     {
       "rank": 3,
-      "keyword": "어그",
+      "keyword": "패딩",
       "rankIncrement": 0
     },
     {
       "rank": 4,
       "keyword": "경량패딩",
-      "rankIncrement": 0
+      "rankIncrement": 1
     },
     {
       "rank": 5,
       "keyword": "코트",
-      "rankIncrement": 1
+      "rankIncrement": 4
     },
     {
       "rank": 6,
       "keyword": "후드티",
-      "rankIncrement": -1
+      "rankIncrement": 2
     },
     {
       "rank": 7,
-      "keyword": "후드집업",
-      "rankIncrement": 0
+      "keyword": "나루토",
+      "rankIncrement": -3
     },
     {
       "rank": 8,
       "keyword": "무신사 스탠다드",
-      "rankIncrement": 4
+      "rankIncrement": 3
     },
     {
       "rank": 9,
       "keyword": "맨투맨",
-      "rankIncrement": 2
+      "rankIncrement": 1
     },
     {
       "rank": 10,
-      "keyword": "바지",
-      "rankIncrement": -1
+      "keyword": "스파오",
+      "rankIncrement": -4
     }
   ],
   "rising": [
     {
       "rank": 1,
-      "keyword": "시티레저",
-      "rankIncrement": 115
+      "keyword": "무신사래플",
+      "rankIncrement": 681
     },
     {
       "rank": 2,
-      "keyword": "런닝화",
-      "rankIncrement": 323
+      "keyword": "레플",
+      "rankIncrement": 695
     },
     {
       "rank": 3,
-      "keyword": "리버시블",
-      "rankIncrement": 180
-    },
-    {
-      "rank": 4,
-      "keyword": "부츠컷",
-      "rankIncrement": 130
-    },
-    {
-      "rank": 5,
-      "keyword": "엘리엇 에밀",
-      "rankIncrement": 270
-    },
-    {
-      "rank": 6,
-      "keyword": "패딩자켓",
+      "keyword": "로맨틱무브",
       "rankIncrement": 102
     },
     {
+      "rank": 4,
+      "keyword": "머슬핏",
+      "rankIncrement": 129
+    },
+    {
+      "rank": 5,
+      "keyword": "제너럴아이디어",
+      "rankIncrement": 286
+    },
+    {
+      "rank": 6,
+      "keyword": "더플백",
+      "rankIncrement": 161
+    },
+    {
       "rank": 7,
-      "keyword": "노스페이스 경량패딩",
-      "rankIncrement": 165
+      "keyword": "로라메르시에",
+      "rankIncrement": 228
     },
     {
       "rank": 8,
-      "keyword": "패딩부츠",
-      "rankIncrement": 196
+      "keyword": "앤더슨벨",
+      "rankIncrement": 199
     },
     {
       "rank": 9,
-      "keyword": "젝시믹스",
-      "rankIncrement": 316
+      "keyword": "패딩슬리퍼",
+      "rankIncrement": 168
     },
     {
       "rank": 10,
-      "keyword": "하객룩",
-      "rankIncrement": 122
+      "keyword": "반팔티",
+      "rankIncrement": 115
     }
   ]
 }
