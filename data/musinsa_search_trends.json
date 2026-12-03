@@ -1,107 +1,107 @@
 {
-  "updatedAt": "2026-12-03T15:41:49.357919+00:00",
+  "updatedAt": "2026-12-03T23:49:51.382179+00:00",
   "popular": [
     {
       "rank": 1,
-      "keyword": "니트",
-      "rankIncrement": 0
+      "keyword": "경량패딩",
+      "rankIncrement": 1
     },
     {
       "rank": 2,
-      "keyword": "경량패딩",
-      "rankIncrement": 0
+      "keyword": "니트",
+      "rankIncrement": -1
     },
     {
       "rank": 3,
-      "keyword": "후드티",
-      "rankIncrement": 0
-    },
-    {
-      "rank": 4,
       "keyword": "패딩",
       "rankIncrement": 0
     },
     {
-      "rank": 5,
+      "rank": 4,
       "keyword": "어그",
       "rankIncrement": 0
     },
     {
+      "rank": 5,
+      "keyword": "후드티",
+      "rankIncrement": 0
+    },
+    {
       "rank": 6,
-      "keyword": "코트",
-      "rankIncrement": 1
+      "keyword": "맨투맨",
+      "rankIncrement": 0
     },
     {
       "rank": 7,
-      "keyword": "맨투맨",
-      "rankIncrement": -1
+      "keyword": "코트",
+      "rankIncrement": 0
     },
     {
       "rank": 8,
-      "keyword": "후드집업",
+      "keyword": "무신사 스탠다드",
       "rankIncrement": 0
     },
     {
       "rank": 9,
-      "keyword": "바지",
-      "rankIncrement": 1
+      "keyword": "후리스",
+      "rankIncrement": 2
     },
     {
       "rank": 10,
-      "keyword": "비니",
-      "rankIncrement": -1
+      "keyword": "바지",
+      "rankIncrement": 0
     }
   ],
   "rising": [
     {
       "rank": 1,
-      "keyword": "머슬핏",
-      "rankIncrement": 131
-    },
-    {
-      "rank": 2,
-      "keyword": "귀걸이",
-      "rankIncrement": 112
-    },
-    {
-      "rank": 3,
-      "keyword": "블랙컴뱃",
-      "rankIncrement": 204
-    },
-    {
-      "rank": 4,
-      "keyword": "블라우스",
-      "rankIncrement": 166
-    },
-    {
-      "rank": 5,
-      "keyword": "기본티",
-      "rankIncrement": 159
-    },
-    {
-      "rank": 6,
-      "keyword": "버건디",
-      "rankIncrement": 159
-    },
-    {
-      "rank": 7,
-      "keyword": "펜필드",
-      "rankIncrement": 140
-    },
-    {
-      "rank": 8,
-      "keyword": "겨울 자켓",
+      "keyword": "몽벨",
       "rankIncrement": 114
     },
     {
+      "rank": 2,
+      "keyword": "후드",
+      "rankIncrement": 201
+    },
+    {
+      "rank": 3,
+      "keyword": "슬랙스",
+      "rankIncrement": 131
+    },
+    {
+      "rank": 4,
+      "keyword": "노스페이스 롱패딩",
+      "rankIncrement": 162
+    },
+    {
+      "rank": 5,
+      "keyword": "겨울 아우터",
+      "rankIncrement": 246
+    },
+    {
+      "rank": 6,
+      "keyword": "카시오",
+      "rankIncrement": 181
+    },
+    {
+      "rank": 7,
+      "keyword": "티셔츠",
+      "rankIncrement": 130
+    },
+    {
+      "rank": 8,
+      "keyword": "키링",
+      "rankIncrement": 332
+    },
+    {
       "rank": 9,
-      "keyword": "트레이닝 세트",
-      "rankIncrement": 135
+      "keyword": "항공점퍼",
+      "rankIncrement": 120
     },
     {
       "rank": 10,
-      "keyword": "cp컴퍼니",
-      "rankIncrement": 118
+      "keyword": "스타벅스",
+      "rankIncrement": 127
     }
   ]
 }
