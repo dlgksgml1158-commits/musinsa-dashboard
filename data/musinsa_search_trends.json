@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-03T10:50:28.894992+00:00",
+  "updatedAt": "2026-12-03T15:41:49.357919+00:00",
   "popular": [
     {
       "rank": 1,
-      "keyword": "경량패딩",
-      "rankIncrement": 0
-    },
-    {
-      "rank": 2,
       "keyword": "니트",
       "rankIncrement": 0
     },
     {
+      "rank": 2,
+      "keyword": "경량패딩",
+      "rankIncrement": 0
+    },
+    {
       "rank": 3,
-      "keyword": "어그",
+      "keyword": "후드티",
       "rankIncrement": 0
     },
     {
@@ -23,85 +23,85 @@
     },
     {
       "rank": 5,
-      "keyword": "후드티",
+      "keyword": "어그",
       "rankIncrement": 0
     },
     {
       "rank": 6,
       "keyword": "코트",
-      "rankIncrement": 0
+      "rankIncrement": 1
     },
     {
       "rank": 7,
       "keyword": "맨투맨",
-      "rankIncrement": 0
+      "rankIncrement": -1
     },
     {
       "rank": 8,
-      "keyword": "비니",
+      "keyword": "후드집업",
       "rankIncrement": 0
     },
     {
       "rank": 9,
-      "keyword": "무스탕",
-      "rankIncrement": 0
+      "keyword": "바지",
+      "rankIncrement": 1
     },
     {
       "rank": 10,
-      "keyword": "바지",
-      "rankIncrement": 1
+      "keyword": "비니",
+      "rankIncrement": -1
     }
   ],
   "rising": [
     {
       "rank": 1,
-      "keyword": "데님",
-      "rankIncrement": 103
+      "keyword": "머슬핏",
+      "rankIncrement": 131
     },
     {
       "rank": 2,
-      "keyword": "뽀글이",
-      "rankIncrement": 109
+      "keyword": "귀걸이",
+      "rankIncrement": 112
     },
     {
       "rank": 3,
-      "keyword": "구동화",
-      "rankIncrement": 119
+      "keyword": "블랙컴뱃",
+      "rankIncrement": 204
     },
     {
       "rank": 4,
-      "keyword": "최저가 도전",
-      "rankIncrement": 149
+      "keyword": "블라우스",
+      "rankIncrement": 166
     },
     {
       "rank": 5,
-      "keyword": "아디다스 패딩",
-      "rankIncrement": 110
+      "keyword": "기본티",
+      "rankIncrement": 159
     },
     {
       "rank": 6,
-      "keyword": "펜필드",
-      "rankIncrement": 111
+      "keyword": "버건디",
+      "rankIncrement": 159
     },
     {
       "rank": 7,
-      "keyword": "스노우피크",
-      "rankIncrement": 202
+      "keyword": "펜필드",
+      "rankIncrement": 140
     },
     {
       "rank": 8,
-      "keyword": "니트 가디건",
-      "rankIncrement": 109
+      "keyword": "겨울 자켓",
+      "rankIncrement": 114
     },
     {
       "rank": 9,
-      "keyword": "스커트",
-      "rankIncrement": 122
+      "keyword": "트레이닝 세트",
+      "rankIncrement": 135
     },
     {
       "rank": 10,
-      "keyword": "러닝화",
-      "rankIncrement": 144
+      "keyword": "cp컴퍼니",
+      "rankIncrement": 118
     }
   ]
 }
