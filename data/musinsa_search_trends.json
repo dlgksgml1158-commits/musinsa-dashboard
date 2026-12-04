@@ -1,107 +1,107 @@
 {
-  "updatedAt": "2026-12-03T23:49:51.382179+00:00",
+  "updatedAt": "2026-12-04T04:59:48.805420+00:00",
   "popular": [
     {
       "rank": 1,
       "keyword": "경량패딩",
-      "rankIncrement": 1
+      "rankIncrement": 0
     },
     {
       "rank": 2,
+      "keyword": "어그",
+      "rankIncrement": 1
+    },
+    {
+      "rank": 3,
       "keyword": "니트",
       "rankIncrement": -1
     },
     {
-      "rank": 3,
+      "rank": 4,
       "keyword": "패딩",
       "rankIncrement": 0
     },
     {
-      "rank": 4,
-      "keyword": "어그",
-      "rankIncrement": 0
-    },
-    {
       "rank": 5,
-      "keyword": "후드티",
-      "rankIncrement": 0
-    },
-    {
-      "rank": 6,
-      "keyword": "맨투맨",
-      "rankIncrement": 0
-    },
-    {
-      "rank": 7,
       "keyword": "코트",
       "rankIncrement": 0
     },
     {
-      "rank": 8,
+      "rank": 6,
+      "keyword": "후드티",
+      "rankIncrement": 0
+    },
+    {
+      "rank": 7,
       "keyword": "무신사 스탠다드",
       "rankIncrement": 0
     },
     {
+      "rank": 8,
+      "keyword": "맨투맨",
+      "rankIncrement": 0
+    },
+    {
       "rank": 9,
-      "keyword": "후리스",
-      "rankIncrement": 2
+      "keyword": "비니",
+      "rankIncrement": 3
     },
     {
       "rank": 10,
-      "keyword": "바지",
-      "rankIncrement": 0
+      "keyword": "후드집업",
+      "rankIncrement": -1
     }
   ],
   "rising": [
     {
       "rank": 1,
-      "keyword": "몽벨",
-      "rankIncrement": 114
-    },
-    {
-      "rank": 2,
-      "keyword": "후드",
-      "rankIncrement": 201
-    },
-    {
-      "rank": 3,
-      "keyword": "슬랙스",
+      "keyword": "반다이",
       "rankIncrement": 131
     },
     {
+      "rank": 2,
+      "keyword": "레인부츠",
+      "rankIncrement": 149
+    },
+    {
+      "rank": 3,
+      "keyword": "패딩부츠",
+      "rankIncrement": 201
+    },
+    {
       "rank": 4,
-      "keyword": "노스페이스 롱패딩",
-      "rankIncrement": 162
+      "keyword": "후브스",
+      "rankIncrement": 157
     },
     {
       "rank": 5,
-      "keyword": "겨울 아우터",
-      "rankIncrement": 246
+      "keyword": "어그 슬리퍼",
+      "rankIncrement": 346
     },
     {
       "rank": 6,
-      "keyword": "카시오",
-      "rankIncrement": 181
+      "keyword": "도프제이슨",
+      "rankIncrement": 111
     },
     {
       "rank": 7,
-      "keyword": "티셔츠",
-      "rankIncrement": 130
+      "keyword": "스타벅스",
+      "rankIncrement": 213
     },
     {
       "rank": 8,
-      "keyword": "키링",
-      "rankIncrement": 332
+      "keyword": "아디다스 삼바",
+      "rankIncrement": 155
     },
     {
       "rank": 9,
-      "keyword": "항공점퍼",
-      "rankIncrement": 120
+      "keyword": "레이어드",
+      "rankIncrement": 222
     },
     {
       "rank": 10,
-      "keyword": "스타벅스",
-      "rankIncrement": 127
+      "keyword": "아이더",
+      "rankIncrement": 141
     }
   ]
 }
