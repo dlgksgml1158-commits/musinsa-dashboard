@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T17:34:17.058060+00:00",
+  "updatedAt": "2026-12-04T21:24:58.177463+00:00",
   "popular": [
     {
       "rank": 1,
@@ -14,94 +14,94 @@
     {
       "rank": 3,
       "keyword": "패딩",
-      "rankIncrement": 1
+      "rankIncrement": -1
     },
     {
       "rank": 4,
       "keyword": "후드티",
-      "rankIncrement": -2
+      "rankIncrement": 0
     },
     {
       "rank": 5,
-      "keyword": "코트",
-      "rankIncrement": 0
+      "keyword": "어그",
+      "rankIncrement": 5
     },
     {
       "rank": 6,
-      "keyword": "맨투맨",
-      "rankIncrement": 0
-    },
-    {
-      "rank": 7,
-      "keyword": "비니",
+      "keyword": "후드집업",
       "rankIncrement": 1
     },
     {
+      "rank": 7,
+      "keyword": "무스탕",
+      "rankIncrement": 2
+    },
+    {
       "rank": 8,
-      "keyword": "어그",
-      "rankIncrement": -1
+      "keyword": "바지",
+      "rankIncrement": -2
     },
     {
       "rank": 9,
-      "keyword": "후드집업",
-      "rankIncrement": 0
+      "keyword": "코트",
+      "rankIncrement": -4
     },
     {
       "rank": 10,
-      "keyword": "바지",
-      "rankIncrement": 0
+      "keyword": "비니",
+      "rankIncrement": -2
     }
   ],
   "rising": [
     {
       "rank": 1,
-      "keyword": "와이드 슬랙스",
-      "rankIncrement": 120
+      "keyword": "레그워머",
+      "rankIncrement": 106
     },
     {
       "rank": 2,
-      "keyword": "더블코트",
-      "rankIncrement": 219
+      "keyword": "카시오",
+      "rankIncrement": 105
     },
     {
       "rank": 3,
-      "keyword": "퍼 자켓",
-      "rankIncrement": 124
+      "keyword": "라코스테",
+      "rankIncrement": 333
     },
     {
       "rank": 4,
-      "keyword": "아르반",
-      "rankIncrement": 112
+      "keyword": "로맨틱무브",
+      "rankIncrement": 143
     },
     {
       "rank": 5,
-      "keyword": "브라",
-      "rankIncrement": 117
+      "keyword": "블랙야크",
+      "rankIncrement": 356
     },
     {
       "rank": 6,
-      "keyword": "나루토",
-      "rankIncrement": 126
+      "keyword": "스커트",
+      "rankIncrement": 370
     },
     {
       "rank": 7,
-      "keyword": "도프제이슨",
-      "rankIncrement": 119
+      "keyword": "레더자켓",
+      "rankIncrement": 165
     },
     {
       "rank": 8,
-      "keyword": "스탠드오일",
-      "rankIncrement": 133
+      "keyword": "나일론 팬츠",
+      "rankIncrement": 445
     },
     {
       "rank": 9,
-      "keyword": "무탠다드 경량패딩",
-      "rankIncrement": 217
+      "keyword": "포터리",
+      "rankIncrement": 200
     },
     {
       "rank": 10,
-      "keyword": "해링턴자켓",
-      "rankIncrement": 220
+      "keyword": "레이어드",
+      "rankIncrement": 208
     }
   ]
 }
