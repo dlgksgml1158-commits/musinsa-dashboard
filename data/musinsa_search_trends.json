@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T17:37:50.610445+00:00",
+  "updatedAt": "2026-12-05T21:12:14.353771+00:00",
   "popular": [
     {
       "rank": 1,
@@ -8,43 +8,43 @@
     },
     {
       "rank": 2,
-      "keyword": "후드티",
-      "rankIncrement": 0
-    },
-    {
-      "rank": 3,
-      "keyword": "경량패딩",
-      "rankIncrement": 0
-    },
-    {
-      "rank": 4,
-      "keyword": "코트",
-      "rankIncrement": 0
-    },
-    {
-      "rank": 5,
       "keyword": "패딩",
-      "rankIncrement": 0
-    },
-    {
-      "rank": 6,
-      "keyword": "후드집업",
       "rankIncrement": 1
     },
     {
-      "rank": 7,
-      "keyword": "맨투맨",
+      "rank": 3,
+      "keyword": "후드티",
       "rankIncrement": -1
     },
     {
-      "rank": 8,
+      "rank": 4,
+      "keyword": "경량패딩",
+      "rankIncrement": 1
+    },
+    {
+      "rank": 5,
+      "keyword": "코트",
+      "rankIncrement": -1
+    },
+    {
+      "rank": 6,
       "keyword": "비니",
       "rankIncrement": 0
     },
     {
-      "rank": 9,
-      "keyword": "어그",
+      "rank": 7,
+      "keyword": "맨투맨",
       "rankIncrement": 0
+    },
+    {
+      "rank": 8,
+      "keyword": "후드집업",
+      "rankIncrement": 1
+    },
+    {
+      "rank": 9,
+      "keyword": "무스탕",
+      "rankIncrement": -1
     },
     {
       "rank": 10,
@@ -55,53 +55,53 @@
   "rising": [
     {
       "rank": 1,
-      "keyword": "나이키 신발",
-      "rankIncrement": 135
+      "keyword": "패딩조끼",
+      "rankIncrement": 221
     },
     {
       "rank": 2,
-      "keyword": "하이넥 코트",
+      "keyword": "뉴발란스",
       "rankIncrement": 100
     },
     {
       "rank": 3,
-      "keyword": "크롭 니트",
-      "rankIncrement": 112
+      "keyword": "남자 가방",
+      "rankIncrement": 233
     },
     {
       "rank": 4,
-      "keyword": "블러셔",
-      "rankIncrement": 146
+      "keyword": "스컬프터",
+      "rankIncrement": 234
     },
     {
       "rank": 5,
-      "keyword": "스탠드오일",
-      "rankIncrement": 214
-    },
-    {
-      "rank": 6,
-      "keyword": "로라로라",
-      "rankIncrement": 115
-    },
-    {
-      "rank": 7,
-      "keyword": "비키니",
-      "rankIncrement": 192
-    },
-    {
-      "rank": 8,
-      "keyword": "스컬프터",
-      "rankIncrement": 148
-    },
-    {
-      "rank": 9,
-      "keyword": "젝시믹스",
+      "keyword": "오아드",
       "rankIncrement": 116
     },
     {
+      "rank": 6,
+      "keyword": "남자 코트",
+      "rankIncrement": 248
+    },
+    {
+      "rank": 7,
+      "keyword": "아디다스 져지",
+      "rankIncrement": 137
+    },
+    {
+      "rank": 8,
+      "keyword": "미니백",
+      "rankIncrement": 138
+    },
+    {
+      "rank": 9,
+      "keyword": "레이브",
+      "rankIncrement": 302
+    },
+    {
       "rank": 10,
-      "keyword": "하이넥 자켓",
-      "rankIncrement": 357
+      "keyword": "코튼 팬츠",
+      "rankIncrement": 188
     }
   ]
 }
