@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T12:57:36.038727+00:00",
+  "updatedAt": "2026-12-05T17:37:50.610445+00:00",
   "popular": [
     {
       "rank": 1,
@@ -8,100 +8,100 @@
     },
     {
       "rank": 2,
-      "keyword": "경량패딩",
+      "keyword": "후드티",
       "rankIncrement": 0
     },
     {
       "rank": 3,
-      "keyword": "패딩",
-      "rankIncrement": 1
-    },
-    {
-      "rank": 4,
-      "keyword": "후드티",
-      "rankIncrement": -1
-    },
-    {
-      "rank": 5,
-      "keyword": "맨투맨",
+      "keyword": "경량패딩",
       "rankIncrement": 0
     },
     {
-      "rank": 6,
+      "rank": 4,
       "keyword": "코트",
       "rankIncrement": 0
     },
     {
-      "rank": 7,
-      "keyword": "어그",
+      "rank": 5,
+      "keyword": "패딩",
+      "rankIncrement": 0
+    },
+    {
+      "rank": 6,
+      "keyword": "후드집업",
       "rankIncrement": 1
+    },
+    {
+      "rank": 7,
+      "keyword": "맨투맨",
+      "rankIncrement": -1
     },
     {
       "rank": 8,
-      "keyword": "바지",
-      "rankIncrement": -1
+      "keyword": "비니",
+      "rankIncrement": 0
     },
     {
       "rank": 9,
-      "keyword": "비니",
-      "rankIncrement": 1
+      "keyword": "어그",
+      "rankIncrement": 0
     },
     {
       "rank": 10,
-      "keyword": "후드집업",
-      "rankIncrement": -1
+      "keyword": "바지",
+      "rankIncrement": 0
     }
   ],
   "rising": [
     {
       "rank": 1,
-      "keyword": "하프 코트",
-      "rankIncrement": 120
+      "keyword": "나이키 신발",
+      "rankIncrement": 135
     },
     {
       "rank": 2,
-      "keyword": "로라로라",
-      "rankIncrement": 241
+      "keyword": "하이넥 코트",
+      "rankIncrement": 100
     },
     {
       "rank": 3,
-      "keyword": "정샘물",
-      "rankIncrement": 202
+      "keyword": "크롭 니트",
+      "rankIncrement": 112
     },
     {
       "rank": 4,
-      "keyword": "코듀로이 패딩",
-      "rankIncrement": 149
+      "keyword": "블러셔",
+      "rankIncrement": 146
     },
     {
       "rank": 5,
-      "keyword": "경량 패딩",
-      "rankIncrement": 152
+      "keyword": "스탠드오일",
+      "rankIncrement": 214
     },
     {
       "rank": 6,
-      "keyword": "베어파우",
-      "rankIncrement": 294
+      "keyword": "로라로라",
+      "rankIncrement": 115
     },
     {
       "rank": 7,
-      "keyword": "블러셔",
-      "rankIncrement": 142
+      "keyword": "비키니",
+      "rankIncrement": 192
     },
     {
       "rank": 8,
-      "keyword": "발을씻자",
-      "rankIncrement": 437
+      "keyword": "스컬프터",
+      "rankIncrement": 148
     },
     {
       "rank": 9,
-      "keyword": "컬러그램",
-      "rankIncrement": 347
+      "keyword": "젝시믹스",
+      "rankIncrement": 116
     },
     {
       "rank": 10,
-      "keyword": "혼다",
-      "rankIncrement": 114
+      "keyword": "하이넥 자켓",
+      "rankIncrement": 357
     }
   ]
 }

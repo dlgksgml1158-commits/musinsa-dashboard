@@ -1,6 +1,6 @@
 {
   "platform": "musinsa_male",
-  "updatedAt": "2026-12-05T12:56:55.619278+00:00",
+  "updatedAt": "2026-12-05T17:37:08.448474+00:00",
   "items": [
     {
       "rank": 1,
@@ -159,8 +159,8 @@
       "name": "오운 더 런 쇼츠 HB7454",
       "price": 49000,
       "originalPrice": 49000,
-      "discountRate": 0,
-      "finalPrice": 49000,
+      "discountRate": 16,
+      "finalPrice": 41300,
       "category": "003005",
       "categoryLabel": "반바지",
       "imgUrl": "https://image.msscdn.net/images/goods_img/20261117/7814054/7814054_17949831660595_500.jpg",
@@ -324,8 +324,8 @@
       "name": "런잇 쇼츠 IL7232",
       "price": 49000,
       "originalPrice": 49000,
-      "discountRate": 36,
-      "finalPrice": 31200,
+      "discountRate": 44,
+      "finalPrice": 27440,
       "category": "003005",
       "categoryLabel": "반바지",
       "imgUrl": "https://image.msscdn.net/images/goods_img/20260827/7177973/7177973_17877939370270_500.jpg",
@@ -537,8 +537,8 @@
         "name": "퓨처 아이콘 3S 티셔츠 JJ4159",
         "price": 49000,
         "originalPrice": 49000,
-        "discountRate": 0,
-        "finalPrice": 49000,
+        "discountRate": 30,
+        "finalPrice": 34300,
         "category": "001001",
         "categoryLabel": "반소매 티셔츠",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261117/7812432/7812432_17949834917071_500.jpg",
@@ -1507,7 +1507,7 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261103/7698694/7698694_17937167078881_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7698694",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 11,
@@ -1522,7 +1522,7 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260107/5873507/5873507_17691471686165_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5873507",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 12,
@@ -1537,7 +1537,7 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261117/7810457/7810457_17948846504273_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7810457",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 13,
@@ -1552,7 +1552,7 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261023/7599934/7599934_17949913981820_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7599934",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 14,
@@ -1567,7 +1567,7 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260731/6967042/6967042_17951333178494_500.jpg",
         "productUrl": "https://www.musinsa.com/products/6967042",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 15,
@@ -1582,7 +1582,7 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20240528/4161252/4161252_17176597663673_500.jpg",
         "productUrl": "https://www.musinsa.com/products/4161252",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 16,
@@ -1597,7 +1597,7 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261118/7820176/7820176_17951337939852_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7820176",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 17,
@@ -1612,7 +1612,7 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260916/7345526/7345526_17943658093331_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7345526",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 18,
@@ -1627,7 +1627,7 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20240809/4316115/4316115_17416613602520_500.jpg",
         "productUrl": "https://www.musinsa.com/products/4316115",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 19,
@@ -1642,7 +1642,7 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261105/7718439/7718439_17945583184353_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7718439",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 20,
@@ -1651,13 +1651,13 @@
         "name": "트레포일 에센셜 크루 스웨트셔츠 JW3525",
         "price": 79000,
         "originalPrice": 79000,
-        "discountRate": 0,
-        "finalPrice": 79000,
+        "discountRate": 20,
+        "finalPrice": 63200,
         "category": "001003",
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260727/6929346/6929346_17852204593084_500.jpg",
         "productUrl": "https://www.musinsa.com/products/6929346",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 21,
@@ -1672,7 +1672,7 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261104/7708105/7708105_17951526886275_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7708105",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 22,
@@ -1681,13 +1681,13 @@
         "name": "에센셜 엠브로이더드 스몰 로고 스웨트셔츠 GK9118",
         "price": 79000,
         "originalPrice": 79000,
-        "discountRate": 0,
-        "finalPrice": 79000,
+        "discountRate": 36,
+        "finalPrice": 50560,
         "category": "001003",
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261118/7822758/7822758_17949847161852_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7822758",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 23,
@@ -1702,7 +1702,7 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261112/7773502/7773502_17945565733959_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7773502",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 24,
@@ -1717,7 +1717,7 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261119/7850574/7850574_17950621025711_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7850574",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 25,
@@ -1732,7 +1732,7 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260127/5940953/5940953_17701123962897_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5940953",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 26,
@@ -1747,7 +1747,7 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261119/7858962/7858962_17950727336453_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7858962",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 27,
@@ -1762,7 +1762,7 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260908/7274502/7274502_17921284776539_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7274502",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 28,
@@ -1777,7 +1777,7 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20241024/4555928/4555928_17472062367359_500.jpg",
         "productUrl": "https://www.musinsa.com/products/4555928",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 29,
@@ -1792,7 +1792,7 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261023/7599932/7599932_17949908917864_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7599932",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 30,
@@ -1807,7 +1807,7 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261002/7444092/7444092_17909067659051_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7444092",
-        "change": "NEW"
+        "change": 0
       }
     ],
     "001004": [
@@ -3369,8 +3369,8 @@
         "name": "소프트 럭스 트랙 탑 KF0347",
         "price": 95000,
         "originalPrice": 95000,
-        "discountRate": 0,
-        "finalPrice": 95000,
+        "discountRate": 30,
+        "finalPrice": 66500,
         "category": "002",
         "categoryLabel": "아우터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261117/7812417/7812417_17948942031386_500.jpg",
@@ -4635,8 +4635,8 @@
         "name": "아스트로 윈드 팬츠M H13238",
         "price": 89000,
         "originalPrice": 89000,
-        "discountRate": 0,
-        "finalPrice": 89000,
+        "discountRate": 20,
+        "finalPrice": 71200,
         "category": "003003",
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261117/7813854/7813854_17949832736267_500.jpg",
@@ -4905,8 +4905,8 @@
         "name": "오운 더 런 아스트로 팬츠 GT8937",
         "price": 89000,
         "originalPrice": 89000,
-        "discountRate": 0,
-        "finalPrice": 89000,
+        "discountRate": 36,
+        "finalPrice": 56960,
         "category": "003003",
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261118/7822803/7822803_17949846971273_500.jpg",
@@ -4982,8 +4982,8 @@
         "name": "오운 더 런 쇼츠 HB7454",
         "price": 49000,
         "originalPrice": 49000,
-        "discountRate": 0,
-        "finalPrice": 49000,
+        "discountRate": 16,
+        "finalPrice": 41300,
         "category": "003005",
         "categoryLabel": "반바지",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261117/7814054/7814054_17949831660595_500.jpg",
@@ -4997,8 +4997,8 @@
         "name": "런잇 쇼츠 IL7232",
         "price": 49000,
         "originalPrice": 49000,
-        "discountRate": 36,
-        "finalPrice": 31200,
+        "discountRate": 44,
+        "finalPrice": 27440,
         "category": "003005",
         "categoryLabel": "반바지",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260827/7177973/7177973_17877939370270_500.jpg",
@@ -5042,8 +5042,8 @@
         "name": "우븐 쇼츠 JX3081",
         "price": 89000,
         "originalPrice": 89000,
-        "discountRate": 0,
-        "finalPrice": 89000,
+        "discountRate": 49,
+        "finalPrice": 45000,
         "category": "003005",
         "categoryLabel": "반바지",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261117/7814428/7814428_17949826707784_500.jpg",
@@ -5162,8 +5162,8 @@
         "name": "프라임 리프트 쇼츠 JZ6242",
         "price": 59000,
         "originalPrice": 59000,
-        "discountRate": 44,
-        "finalPrice": 33040,
+        "discountRate": 60,
+        "finalPrice": 23600,
         "category": "003005",
         "categoryLabel": "반바지",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260504/6417231/6417231_17778755465714_500.jpg",
@@ -5584,8 +5584,8 @@
         "name": "오운 더 런 쇼츠 HB7454",
         "price": 49000,
         "originalPrice": 49000,
-        "discountRate": 0,
-        "finalPrice": 49000,
+        "discountRate": 16,
+        "finalPrice": 41300,
         "category": "003005",
         "categoryLabel": "반바지",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261117/7814054/7814054_17949831660595_500.jpg",
@@ -5749,8 +5749,8 @@
         "name": "런잇 쇼츠 IL7232",
         "price": 49000,
         "originalPrice": 49000,
-        "discountRate": 36,
-        "finalPrice": 31200,
+        "discountRate": 44,
+        "finalPrice": 27440,
         "category": "003005",
         "categoryLabel": "반바지",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260827/7177973/7177973_17877939370270_500.jpg",
