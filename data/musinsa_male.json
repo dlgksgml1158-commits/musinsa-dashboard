@@ -1,6 +1,6 @@
 {
   "platform": "musinsa_male",
-  "updatedAt": "2026-12-06T05:51:57.206652+00:00",
+  "updatedAt": "2026-12-06T12:53:58.866846+00:00",
   "items": [
     {
       "rank": 1,
@@ -1329,6 +1329,21 @@
       },
       {
         "rank": 29,
+        "id": "ms-5994726",
+        "brand": "노스페이스",
+        "name": "NT7TS02K 화이트라벨 에센셜 긴팔 티 WHITE",
+        "price": 58000,
+        "originalPrice": 58000,
+        "discountRate": 15,
+        "finalPrice": 49300,
+        "category": "001002",
+        "categoryLabel": "긴소매 티셔츠",
+        "imgUrl": "https://image.msscdn.net/images/goods_img/20260209/5994726/5994726_17828743593161_500.jpg",
+        "productUrl": "https://www.musinsa.com/products/5994726",
+        "change": "NEW"
+      },
+      {
+        "rank": 30,
         "id": "ms-5270695",
         "brand": "기철",
         "name": "Essential Henley Long sleeve (Charcoal)",
@@ -1340,22 +1355,7 @@
         "categoryLabel": "긴소매 티셔츠",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20250724/5270695/5270695_17948779513074_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5270695",
-        "change": 1
-      },
-      {
-        "rank": 30,
-        "id": "ms-7251383",
-        "brand": "1989스탠다드",
-        "name": "사선 와플 헨리넥 롱 슬리브 (JTOWHL-0002)",
-        "price": 55000,
-        "originalPrice": 55000,
-        "discountRate": 30,
-        "finalPrice": 38500,
-        "category": "001002",
-        "categoryLabel": "긴소매 티셔츠",
-        "imgUrl": "https://image.msscdn.net/images/prd_img/20260904/7251383/detail_7251383_17894482589300_500.jpg",
-        "productUrl": "https://www.musinsa.com/products/7251383",
-        "change": "NEW"
+        "change": -1
       }
     ],
     "001003": [
@@ -4746,7 +4746,7 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261113/7788177/7788177_17945587981847_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7788177",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 16,
@@ -4761,7 +4761,7 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261124/7879203/7879203_17955124208935_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7879203",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 17,
@@ -4776,7 +4776,7 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261104/7708074/7708074_17949798545097_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7708074",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 18,
@@ -4791,7 +4791,7 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261030/7671358/7671358_17938586826833_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7671358",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 19,
@@ -4806,7 +4806,7 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261119/7849501/7849501_17950462120344_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7849501",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 20,
@@ -4821,7 +4821,7 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261013/7502556/7502556_17918769059190_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7502556",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 21,
@@ -4836,7 +4836,7 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20240820/4350251/4350251_17297579632580_500.jpg",
         "productUrl": "https://www.musinsa.com/products/4350251",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 22,
@@ -4851,7 +4851,7 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261029/7654701/7654701_17936094188764_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7654701",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 23,
@@ -4866,7 +4866,7 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260811/7048401/7048401_17864301722798_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7048401",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 24,
@@ -4881,7 +4881,7 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20250219/4804961/4804961_17399449066655_500.jpg",
         "productUrl": "https://www.musinsa.com/products/4804961",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 25,
@@ -4896,7 +4896,7 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261118/7822803/7822803_17949846971273_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7822803",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 26,
@@ -4911,7 +4911,7 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20220919/2803334/2803334_17253302561803_500.jpg",
         "productUrl": "https://www.musinsa.com/products/2803334",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 27,
@@ -4926,7 +4926,7 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261113/7792040/7792040_17945583197770_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7792040",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 28,
@@ -4941,7 +4941,7 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261102/7685609/7685609_17936244137766_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7685609",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 29,
@@ -4956,7 +4956,7 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261029/7653579/7653579_17942877738609_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7653579",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 30,
@@ -4971,7 +4971,7 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261105/7718854/7718854_17945604904888_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7718854",
-        "change": "NEW"
+        "change": 0
       }
     ],
     "003005": [
