@@ -1,6 +1,6 @@
 {
   "platform": "musinsa_male",
-  "updatedAt": "2026-12-06T12:53:58.866846+00:00",
+  "updatedAt": "2026-12-06T17:33:32.529380+00:00",
   "items": [
     {
       "rank": 1,
@@ -1340,7 +1340,7 @@
         "categoryLabel": "긴소매 티셔츠",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260209/5994726/5994726_17828743593161_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5994726",
-        "change": "NEW"
+        "change": 0
       },
       {
         "rank": 30,
@@ -1355,7 +1355,7 @@
         "categoryLabel": "긴소매 티셔츠",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20250724/5270695/5270695_17948779513074_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5270695",
-        "change": -1
+        "change": 0
       }
     ],
     "001003": [
@@ -1486,8 +1486,8 @@
         "name": "에센셜 라운드넥 기모 오버핏 맨투맨 8COLOR",
         "price": 49900,
         "originalPrice": 49900,
-        "discountRate": 46,
-        "finalPrice": 26910,
+        "discountRate": 40,
+        "finalPrice": 29900,
         "category": "001003",
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261110/7756329/7756329_17943006925146_500.jpg",
@@ -2233,21 +2233,6 @@
       },
       {
         "rank": 29,
-        "id": "ms-5549627",
-        "brand": "디스이즈네버댓",
-        "name": "(FW25)  T.N.T. Classic HDP Hoodie Heather Grey",
-        "price": 105000,
-        "originalPrice": 105000,
-        "discountRate": 30,
-        "finalPrice": 73500,
-        "category": "001004",
-        "categoryLabel": "후드 티셔츠",
-        "imgUrl": "https://image.msscdn.net/images/goods_img/20250930/5549627/5549627_17593053318212_500.jpg",
-        "productUrl": "https://www.musinsa.com/products/5549627",
-        "change": 0
-      },
-      {
-        "rank": 30,
         "id": "ms-7357446",
         "brand": "메인부스",
         "name": "Grain Hooded Sweater(KHAKI)",
@@ -2259,7 +2244,22 @@
         "categoryLabel": "후드 티셔츠",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260917/7357446/7357446_17900540617613_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7357446",
-        "change": 0
+        "change": 1
+      },
+      {
+        "rank": 30,
+        "id": "ms-3401107",
+        "brand": "챔피온",
+        "name": "후디드 스웨트셔츠 Normal Navy",
+        "price": 69000,
+        "originalPrice": 69000,
+        "discountRate": 50,
+        "finalPrice": 34500,
+        "category": "001004",
+        "categoryLabel": "후드 티셔츠",
+        "imgUrl": "https://image.msscdn.net/images/goods_img/20230710/3401107/3401107_17471924104798_500.jpg",
+        "productUrl": "https://www.musinsa.com/products/3401107",
+        "change": "NEW"
       }
     ],
     "001005": [
@@ -2555,8 +2555,8 @@
         "name": "더 시티 코듀로이 셔츠 (차콜)",
         "price": 73000,
         "originalPrice": 73000,
-        "discountRate": 42,
-        "finalPrice": 42040,
+        "discountRate": 44,
+        "finalPrice": 41170,
         "category": "001005",
         "categoryLabel": "셔츠/블라우스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260917/7355199/7355199_17901427958203_500.jpg",
@@ -3354,8 +3354,8 @@
         "name": "공용 쉘파 하이넥 집업_MSH1TC3435",
         "price": 89900,
         "originalPrice": 89900,
-        "discountRate": 5,
-        "finalPrice": 85410,
+        "discountRate": 0,
+        "finalPrice": 89900,
         "category": "002",
         "categoryLabel": "아우터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261112/7775474/7775474_17944527052178_500.jpg",
@@ -4228,8 +4228,8 @@
         "name": "Tapered Fit Wool Herringbone Pants (Brown) TNPA6F103W2",
         "price": 119000,
         "originalPrice": 119000,
-        "discountRate": 30,
-        "finalPrice": 82830,
+        "discountRate": 10,
+        "finalPrice": 107100,
         "category": "003002",
         "categoryLabel": "슬랙스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260804/6991314/6991314_17865968964574_500.jpg",
@@ -4513,8 +4513,8 @@
         "name": "Wool Blend Comfort Semi-Wide Pants (Charcoal) TNPA6F105G2",
         "price": 89000,
         "originalPrice": 89000,
-        "discountRate": 18,
-        "finalPrice": 72900,
+        "discountRate": 10,
+        "finalPrice": 80100,
         "category": "003002",
         "categoryLabel": "슬랙스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260820/7114732/7114732_17871932194282_500.jpg",

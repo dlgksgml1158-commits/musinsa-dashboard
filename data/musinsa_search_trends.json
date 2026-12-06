@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T12:54:42.663101+00:00",
+  "updatedAt": "2026-12-06T17:34:14.845501+00:00",
   "popular": [
     {
       "rank": 1,
@@ -8,100 +8,100 @@
     },
     {
       "rank": 2,
-      "keyword": "경량패딩",
-      "rankIncrement": 0
-    },
-    {
-      "rank": 3,
       "keyword": "후드티",
       "rankIncrement": 0
     },
     {
-      "rank": 4,
-      "keyword": "패딩",
+      "rank": 3,
+      "keyword": "경량패딩",
       "rankIncrement": 0
     },
     {
-      "rank": 5,
+      "rank": 4,
       "keyword": "코트",
       "rankIncrement": 0
     },
     {
-      "rank": 6,
-      "keyword": "맨투맨",
-      "rankIncrement": 0
-    },
-    {
-      "rank": 7,
-      "keyword": "어그",
-      "rankIncrement": 0
-    },
-    {
-      "rank": 8,
+      "rank": 5,
       "keyword": "비니",
       "rankIncrement": 0
     },
     {
-      "rank": 9,
-      "keyword": "바지",
+      "rank": 6,
+      "keyword": "패딩",
       "rankIncrement": 0
     },
     {
-      "rank": 10,
+      "rank": 7,
+      "keyword": "맨투맨",
+      "rankIncrement": 0
+    },
+    {
+      "rank": 8,
       "keyword": "후드집업",
+      "rankIncrement": 1
+    },
+    {
+      "rank": 9,
+      "keyword": "바지",
+      "rankIncrement": -1
+    },
+    {
+      "rank": 10,
+      "keyword": "어그",
       "rankIncrement": 0
     }
   ],
   "rising": [
     {
       "rank": 1,
-      "keyword": "오피쉬",
-      "rankIncrement": 193
+      "keyword": "패딩신발",
+      "rankIncrement": 111
     },
     {
       "rank": 2,
-      "keyword": "신칠라",
-      "rankIncrement": 211
+      "keyword": "스컬프터",
+      "rankIncrement": 110
     },
     {
       "rank": 3,
-      "keyword": "코이세이오",
-      "rankIncrement": 163
+      "keyword": "더플백",
+      "rankIncrement": 131
     },
     {
       "rank": 4,
-      "keyword": "뉴발란스 운동화",
-      "rankIncrement": 107
+      "keyword": "하이산",
+      "rankIncrement": 131
     },
     {
       "rank": 5,
-      "keyword": "오픈야드",
-      "rankIncrement": 124
+      "keyword": "패딩자켓",
+      "rankIncrement": 115
     },
     {
       "rank": 6,
-      "keyword": "블런드스톤",
-      "rankIncrement": 128
+      "keyword": "블라우스",
+      "rankIncrement": 115
     },
     {
       "rank": 7,
-      "keyword": "마뗑킴 지갑",
-      "rankIncrement": 165
+      "keyword": "커브드 팬츠",
+      "rankIncrement": 384
     },
     {
       "rank": 8,
-      "keyword": "acg",
-      "rankIncrement": 164
+      "keyword": "커버낫",
+      "rankIncrement": 124
     },
     {
       "rank": 9,
-      "keyword": "이미스",
-      "rankIncrement": 165
+      "keyword": "아디다스 슈퍼스타",
+      "rankIncrement": 140
     },
     {
       "rank": 10,
-      "keyword": "브이넥니트",
-      "rankIncrement": 115
+      "keyword": "플리스 팬츠",
+      "rankIncrement": 110
     }
   ]
 }
