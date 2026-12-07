@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-07T06:17:47.825091+00:00",
+  "updatedAt": "2026-12-07T14:47:46.939451+00:00",
   "popular": [
     {
       "rank": 1,
-      "keyword": "경량패딩",
-      "rankIncrement": 0
-    },
-    {
-      "rank": 2,
       "keyword": "니트",
       "rankIncrement": 0
     },
     {
+      "rank": 2,
+      "keyword": "경량패딩",
+      "rankIncrement": 0
+    },
+    {
       "rank": 3,
-      "keyword": "어그",
-      "rankIncrement": 3
+      "keyword": "후드티",
+      "rankIncrement": 0
     },
     {
       "rank": 4,
@@ -23,85 +23,85 @@
     },
     {
       "rank": 5,
-      "keyword": "코트",
+      "keyword": "맨투맨",
       "rankIncrement": -1
     },
     {
       "rank": 6,
-      "keyword": "후드티",
-      "rankIncrement": 1
+      "keyword": "코트",
+      "rankIncrement": 0
     },
     {
       "rank": 7,
-      "keyword": "래플",
-      "rankIncrement": -4
+      "keyword": "후드집업",
+      "rankIncrement": 3
     },
     {
       "rank": 8,
       "keyword": "비니",
-      "rankIncrement": 0
+      "rankIncrement": -1
     },
     {
       "rank": 9,
-      "keyword": "맨투맨",
-      "rankIncrement": 0
+      "keyword": "바지",
+      "rankIncrement": -1
     },
     {
       "rank": 10,
-      "keyword": "후드집업",
-      "rankIncrement": 1
+      "keyword": "어그",
+      "rankIncrement": -1
     }
   ],
   "rising": [
     {
       "rank": 1,
-      "keyword": "워크자켓",
-      "rankIncrement": 131
+      "keyword": "아이폰 케이스",
+      "rankIncrement": 133
     },
     {
       "rank": 2,
-      "keyword": "봄버자켓",
+      "keyword": "먼작귀",
       "rankIncrement": 100
     },
     {
       "rank": 3,
-      "keyword": "레이어드",
-      "rankIncrement": 210
+      "keyword": "바버",
+      "rankIncrement": 271
     },
     {
       "rank": 4,
-      "keyword": "마뗑킴 가방",
-      "rankIncrement": 135
+      "keyword": "펜필드",
+      "rankIncrement": 128
     },
     {
       "rank": 5,
-      "keyword": "이미스 모자",
-      "rankIncrement": 213
+      "keyword": "슬렉스",
+      "rankIncrement": 156
     },
     {
       "rank": 6,
-      "keyword": "하프 코트",
-      "rankIncrement": 165
+      "keyword": "나이키 경량패딩",
+      "rankIncrement": 106
     },
     {
       "rank": 7,
-      "keyword": "등산화",
-      "rankIncrement": 118
+      "keyword": "판도라",
+      "rankIncrement": 132
     },
     {
       "rank": 8,
-      "keyword": "털모자",
-      "rankIncrement": 100
+      "keyword": "코치",
+      "rankIncrement": 220
     },
     {
       "rank": 9,
-      "keyword": "코드그라피",
-      "rankIncrement": 117
+      "keyword": "유희",
+      "rankIncrement": 101
     },
     {
       "rank": 10,
-      "keyword": "스웨터",
-      "rankIncrement": 230
+      "keyword": "크리스마스 니트",
+      "rankIncrement": 204
     }
   ]
 }
