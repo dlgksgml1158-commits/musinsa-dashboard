@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T14:47:46.939451+00:00",
+  "updatedAt": "2026-12-07T22:18:58.472002+00:00",
   "popular": [
     {
       "rank": 1,
@@ -13,95 +13,95 @@
     },
     {
       "rank": 3,
-      "keyword": "후드티",
-      "rankIncrement": 0
+      "keyword": "한화이글스",
+      "rankIncrement": 1
     },
     {
       "rank": 4,
       "keyword": "패딩",
-      "rankIncrement": 1
-    },
-    {
-      "rank": 5,
-      "keyword": "맨투맨",
       "rankIncrement": -1
     },
     {
+      "rank": 5,
+      "keyword": "후드티",
+      "rankIncrement": 2
+    },
+    {
       "rank": 6,
-      "keyword": "코트",
+      "keyword": "맨투맨",
       "rankIncrement": 0
     },
     {
       "rank": 7,
-      "keyword": "후드집업",
-      "rankIncrement": 3
+      "keyword": "코트",
+      "rankIncrement": -2
     },
     {
       "rank": 8,
       "keyword": "비니",
-      "rankIncrement": -1
+      "rankIncrement": 2
     },
     {
       "rank": 9,
-      "keyword": "바지",
-      "rankIncrement": -1
+      "keyword": "후드집업",
+      "rankIncrement": 0
     },
     {
       "rank": 10,
-      "keyword": "어그",
-      "rankIncrement": -1
+      "keyword": "바지",
+      "rankIncrement": -2
     }
   ],
   "rising": [
     {
       "rank": 1,
-      "keyword": "아이폰 케이스",
-      "rankIncrement": 133
+      "keyword": "방수신발",
+      "rankIncrement": 188
     },
     {
       "rank": 2,
-      "keyword": "먼작귀",
-      "rankIncrement": 100
+      "keyword": "피코트",
+      "rankIncrement": 246
     },
     {
       "rank": 3,
-      "keyword": "바버",
-      "rankIncrement": 271
+      "keyword": "구동화",
+      "rankIncrement": 340
     },
     {
       "rank": 4,
-      "keyword": "펜필드",
-      "rankIncrement": 128
+      "keyword": "혼다",
+      "rankIncrement": 130
     },
     {
       "rank": 5,
-      "keyword": "슬렉스",
-      "rankIncrement": 156
+      "keyword": "히트텍",
+      "rankIncrement": 294
     },
     {
       "rank": 6,
-      "keyword": "나이키 경량패딩",
-      "rankIncrement": 106
+      "keyword": "에어포스",
+      "rankIncrement": 103
     },
     {
       "rank": 7,
-      "keyword": "판도라",
-      "rankIncrement": 132
+      "keyword": "론론",
+      "rankIncrement": 203
     },
     {
       "rank": 8,
-      "keyword": "코치",
-      "rankIncrement": 220
+      "keyword": "래플",
+      "rankIncrement": 126
     },
     {
       "rank": 9,
-      "keyword": "유희",
-      "rankIncrement": 101
+      "keyword": "나이키 acg",
+      "rankIncrement": 545
     },
     {
       "rank": 10,
-      "keyword": "크리스마스 니트",
-      "rankIncrement": 204
+      "keyword": "워크자켓",
+      "rankIncrement": 201
     }
   ]
 }
