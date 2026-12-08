@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T02:50:36.380580+00:00",
+  "updatedAt": "2026-12-08T09:52:59.043113+00:00",
   "popular": [
     {
       "rank": 1,
@@ -13,95 +13,95 @@
     },
     {
       "rank": 3,
-      "keyword": "룰루레몬",
-      "rankIncrement": 0
-    },
-    {
-      "rank": 4,
       "keyword": "패딩",
       "rankIncrement": 0
     },
     {
-      "rank": 5,
+      "rank": 4,
       "keyword": "후드티",
-      "rankIncrement": 3
+      "rankIncrement": 0
+    },
+    {
+      "rank": 5,
+      "keyword": "코트",
+      "rankIncrement": 0
     },
     {
       "rank": 6,
-      "keyword": "코트",
-      "rankIncrement": -1
+      "keyword": "맨투맨",
+      "rankIncrement": 0
     },
     {
       "rank": 7,
-      "keyword": "맨투맨",
-      "rankIncrement": -1
+      "keyword": "어그",
+      "rankIncrement": 0
     },
     {
       "rank": 8,
-      "keyword": "어그",
-      "rankIncrement": -1
-    },
-    {
-      "rank": 9,
       "keyword": "비니",
       "rankIncrement": 0
     },
     {
+      "rank": 9,
+      "keyword": "무스탕",
+      "rankIncrement": 1
+    },
+    {
       "rank": 10,
       "keyword": "후드집업",
-      "rankIncrement": 0
+      "rankIncrement": -1
     }
   ],
   "rising": [
     {
       "rank": 1,
-      "keyword": "커버낫",
-      "rankIncrement": 103
-    },
-    {
-      "rank": 2,
-      "keyword": "에이치덱스",
+      "keyword": "힛탠다드",
       "rankIncrement": 105
     },
     {
+      "rank": 2,
+      "keyword": "메리제인",
+      "rankIncrement": 149
+    },
+    {
       "rank": 3,
-      "keyword": "기모 맨투맨",
-      "rankIncrement": 123
+      "keyword": "남자 바지",
+      "rankIncrement": 154
     },
     {
       "rank": 4,
-      "keyword": "인사일런스",
-      "rankIncrement": 219
+      "keyword": "탄산마그네슘",
+      "rankIncrement": 108
     },
     {
       "rank": 5,
-      "keyword": "팔찌",
-      "rankIncrement": 125
+      "keyword": "단톤",
+      "rankIncrement": 102
     },
     {
       "rank": 6,
-      "keyword": "아떼",
-      "rankIncrement": 104
+      "keyword": "터틀넥",
+      "rankIncrement": 146
     },
     {
       "rank": 7,
-      "keyword": "아디다스 져지",
-      "rankIncrement": 449
+      "keyword": "스커트",
+      "rankIncrement": 111
     },
     {
       "rank": 8,
-      "keyword": "코닥",
-      "rankIncrement": 130
+      "keyword": "밀로 아카이브",
+      "rankIncrement": 102
     },
     {
       "rank": 9,
-      "keyword": "휠라",
-      "rankIncrement": 107
+      "keyword": "나이키 acg",
+      "rankIncrement": 152
     },
     {
       "rank": 10,
-      "keyword": "정장",
-      "rankIncrement": 255
+      "keyword": "디키즈 바지",
+      "rankIncrement": 108
     }
   ]
 }
