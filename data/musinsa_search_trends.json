@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T15:12:25.418708+00:00",
+  "updatedAt": "2026-12-08T21:01:33.676302+00:00",
   "popular": [
     {
       "rank": 1,
@@ -8,100 +8,100 @@
     },
     {
       "rank": 2,
-      "keyword": "유희",
-      "rankIncrement": 0
+      "keyword": "패딩",
+      "rankIncrement": 2
     },
     {
       "rank": 3,
-      "keyword": "경량패딩",
-      "rankIncrement": 0
+      "keyword": "후드집업",
+      "rankIncrement": 2
     },
     {
       "rank": 4,
-      "keyword": "후드티",
-      "rankIncrement": 0
+      "keyword": "코트",
+      "rankIncrement": -2
     },
     {
       "rank": 5,
-      "keyword": "코트",
-      "rankIncrement": 0
+      "keyword": "경량패딩",
+      "rankIncrement": -2
     },
     {
       "rank": 6,
-      "keyword": "패딩",
-      "rankIncrement": 0
+      "keyword": "후드티",
+      "rankIncrement": 1
     },
     {
       "rank": 7,
-      "keyword": "맨투맨",
-      "rankIncrement": 0
+      "keyword": "비니",
+      "rankIncrement": 1
     },
     {
       "rank": 8,
-      "keyword": "후드집업",
-      "rankIncrement": 0
+      "keyword": "유희",
+      "rankIncrement": -2
     },
     {
       "rank": 9,
-      "keyword": "바지",
-      "rankIncrement": 0
+      "keyword": "무스탕",
+      "rankIncrement": 2
     },
     {
       "rank": 10,
-      "keyword": "비니",
-      "rankIncrement": 0
+      "keyword": "바지",
+      "rankIncrement": -1
     }
   ],
   "rising": [
     {
       "rank": 1,
-      "keyword": "속옷",
-      "rankIncrement": 110
+      "keyword": "나시",
+      "rankIncrement": 138
     },
     {
       "rank": 2,
-      "keyword": "뮬",
-      "rankIncrement": 110
+      "keyword": "와이드 슬랙스",
+      "rankIncrement": 222
     },
     {
       "rank": 3,
-      "keyword": "플로움",
-      "rankIncrement": 120
+      "keyword": "코삿",
+      "rankIncrement": 283
     },
     {
       "rank": 4,
-      "keyword": "비긴202",
-      "rankIncrement": 187
+      "keyword": "스컬프터",
+      "rankIncrement": 165
     },
     {
       "rank": 5,
-      "keyword": "위켄더스",
-      "rankIncrement": 136
+      "keyword": "와이드 팬츠",
+      "rankIncrement": 153
     },
     {
       "rank": 6,
-      "keyword": "슈프림",
-      "rankIncrement": 285
+      "keyword": "배드블러드",
+      "rankIncrement": 160
     },
     {
       "rank": 7,
-      "keyword": "커플티",
-      "rankIncrement": 130
+      "keyword": "야세",
+      "rankIncrement": 175
     },
     {
       "rank": 8,
-      "keyword": "나이키 운동화",
-      "rankIncrement": 146
+      "keyword": "무탠다드 코트",
+      "rankIncrement": 174
     },
     {
       "rank": 9,
-      "keyword": "위캔더스",
-      "rankIncrement": 108
+      "keyword": "덱자켓",
+      "rankIncrement": 180
     },
     {
       "rank": 10,
-      "keyword": "커플",
-      "rankIncrement": 115
+      "keyword": "경량 패딩",
+      "rankIncrement": 200
     }
   ]
 }
