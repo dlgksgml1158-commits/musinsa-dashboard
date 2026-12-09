@@ -1,107 +1,107 @@
 {
-  "updatedAt": "2026-12-09T17:39:37.453507+00:00",
+  "updatedAt": "2026-12-09T23:48:05.156187+00:00",
   "popular": [
     {
       "rank": 1,
-      "keyword": "니트",
+      "keyword": "경량패딩",
       "rankIncrement": 0
     },
     {
       "rank": 2,
-      "keyword": "후드티",
+      "keyword": "니트",
       "rankIncrement": 1
     },
     {
       "rank": 3,
       "keyword": "패딩",
-      "rankIncrement": 1
+      "rankIncrement": -1
     },
     {
       "rank": 4,
-      "keyword": "경량패딩",
-      "rankIncrement": -2
-    },
-    {
-      "rank": 5,
-      "keyword": "코트",
+      "keyword": "후드티",
       "rankIncrement": 0
     },
     {
+      "rank": 5,
+      "keyword": "맨투맨",
+      "rankIncrement": 1
+    },
+    {
       "rank": 6,
-      "keyword": "비니",
+      "keyword": "어그",
       "rankIncrement": 1
     },
     {
       "rank": 7,
-      "keyword": "후드집업",
-      "rankIncrement": -1
+      "keyword": "코트",
+      "rankIncrement": -2
     },
     {
       "rank": 8,
-      "keyword": "맨투맨",
-      "rankIncrement": 0
+      "keyword": "바지",
+      "rankIncrement": 1
     },
     {
       "rank": 9,
-      "keyword": "바지",
-      "rankIncrement": 0
+      "keyword": "무스탕",
+      "rankIncrement": -1
     },
     {
       "rank": 10,
-      "keyword": "무스탕",
-      "rankIncrement": 0
+      "keyword": "후드집업",
+      "rankIncrement": 1
     }
   ],
   "rising": [
     {
       "rank": 1,
-      "keyword": "니트 가디건",
-      "rankIncrement": 119
+      "keyword": "나이키 패딩",
+      "rankIncrement": 154
     },
     {
       "rank": 2,
-      "keyword": "커플링",
-      "rankIncrement": 132
+      "keyword": "팬츠",
+      "rankIncrement": 127
     },
     {
       "rank": 3,
-      "keyword": "피쉬테일",
-      "rankIncrement": 106
+      "keyword": "레이브",
+      "rankIncrement": 136
     },
     {
       "rank": 4,
-      "keyword": "쿠션",
-      "rankIncrement": 264
+      "keyword": "스부",
+      "rankIncrement": 137
     },
     {
       "rank": 5,
-      "keyword": "수영복",
-      "rankIncrement": 147
+      "keyword": "오니츠카타이거",
+      "rankIncrement": 102
     },
     {
       "rank": 6,
-      "keyword": "르아브",
-      "rankIncrement": 132
+      "keyword": "블랙컴뱃",
+      "rankIncrement": 496
     },
     {
       "rank": 7,
-      "keyword": "레이어드 니트",
-      "rankIncrement": 179
+      "keyword": "코삿",
+      "rankIncrement": 343
     },
     {
       "rank": 8,
-      "keyword": "기철",
-      "rankIncrement": 140
+      "keyword": "메리제인",
+      "rankIncrement": 232
     },
     {
       "rank": 9,
-      "keyword": "헨리넥 롱슬리브",
-      "rankIncrement": 101
+      "keyword": "나이키 acg",
+      "rankIncrement": 233
     },
     {
       "rank": 10,
-      "keyword": "겨울 원피스",
-      "rankIncrement": 274
+      "keyword": "러닝화",
+      "rankIncrement": 147
     }
   ]
 }
