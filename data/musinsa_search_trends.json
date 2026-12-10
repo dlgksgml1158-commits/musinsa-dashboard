@@ -1,107 +1,107 @@
 {
-  "updatedAt": "2026-12-09T23:48:05.156187+00:00",
+  "updatedAt": "2026-12-10T03:59:16.925067+00:00",
   "popular": [
     {
       "rank": 1,
-      "keyword": "경량패딩",
+      "keyword": "래플",
       "rankIncrement": 0
     },
     {
       "rank": 2,
       "keyword": "니트",
-      "rankIncrement": 1
+      "rankIncrement": 0
     },
     {
       "rank": 3,
-      "keyword": "패딩",
-      "rankIncrement": -1
+      "keyword": "경량패딩",
+      "rankIncrement": 0
     },
     {
       "rank": 4,
-      "keyword": "후드티",
+      "keyword": "패딩",
       "rankIncrement": 0
     },
     {
       "rank": 5,
-      "keyword": "맨투맨",
-      "rankIncrement": 1
-    },
-    {
-      "rank": 6,
       "keyword": "어그",
       "rankIncrement": 1
     },
     {
-      "rank": 7,
-      "keyword": "코트",
-      "rankIncrement": -2
-    },
-    {
-      "rank": 8,
-      "keyword": "바지",
-      "rankIncrement": 1
-    },
-    {
-      "rank": 9,
-      "keyword": "무스탕",
+      "rank": 6,
+      "keyword": "디지몬",
       "rankIncrement": -1
     },
     {
-      "rank": 10,
-      "keyword": "후드집업",
+      "rank": 7,
+      "keyword": "코트",
+      "rankIncrement": 0
+    },
+    {
+      "rank": 8,
+      "keyword": "맨투맨",
+      "rankIncrement": 0
+    },
+    {
+      "rank": 9,
+      "keyword": "비니",
       "rankIncrement": 1
+    },
+    {
+      "rank": 10,
+      "keyword": "후드티",
+      "rankIncrement": -1
     }
   ],
   "rising": [
     {
       "rank": 1,
-      "keyword": "나이키 패딩",
-      "rankIncrement": 154
+      "keyword": "남자 니트",
+      "rankIncrement": 130
     },
     {
       "rank": 2,
-      "keyword": "팬츠",
-      "rankIncrement": 127
-    },
-    {
-      "rank": 3,
-      "keyword": "레이브",
-      "rankIncrement": 136
-    },
-    {
-      "rank": 4,
-      "keyword": "스부",
-      "rankIncrement": 137
-    },
-    {
-      "rank": 5,
-      "keyword": "오니츠카타이거",
+      "keyword": "던스트 포 우먼",
       "rankIncrement": 102
     },
     {
+      "rank": 3,
+      "keyword": "스크린대디",
+      "rankIncrement": 105
+    },
+    {
+      "rank": 4,
+      "keyword": "티셔츠",
+      "rankIncrement": 106
+    },
+    {
+      "rank": 5,
+      "keyword": "스케쳐스",
+      "rankIncrement": 107
+    },
+    {
       "rank": 6,
-      "keyword": "블랙컴뱃",
-      "rankIncrement": 496
+      "keyword": "던스트",
+      "rankIncrement": 111
     },
     {
       "rank": 7,
-      "keyword": "코삿",
-      "rankIncrement": 343
+      "keyword": "론론",
+      "rankIncrement": 136
     },
     {
       "rank": 8,
-      "keyword": "메리제인",
-      "rankIncrement": 232
+      "keyword": "피코트",
+      "rankIncrement": 136
     },
     {
       "rank": 9,
-      "keyword": "나이키 acg",
-      "rankIncrement": 233
+      "keyword": "코이세이오",
+      "rankIncrement": 107
     },
     {
       "rank": 10,
-      "keyword": "러닝화",
-      "rankIncrement": 147
+      "keyword": "젝시믹스",
+      "rankIncrement": 161
     }
   ]
 }
