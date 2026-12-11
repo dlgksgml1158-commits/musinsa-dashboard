@@ -1,107 +1,107 @@
 {
-  "updatedAt": "2026-12-11T02:12:03.666319+00:00",
+  "updatedAt": "2026-12-11T06:27:35.613630+00:00",
   "popular": [
     {
       "rank": 1,
+      "keyword": "니트",
+      "rankIncrement": 1
+    },
+    {
+      "rank": 2,
+      "keyword": "무신사 스탠다드",
+      "rankIncrement": -1
+    },
+    {
+      "rank": 3,
+      "keyword": "경량패딩",
+      "rankIncrement": 0
+    },
+    {
+      "rank": 4,
+      "keyword": "패딩",
+      "rankIncrement": 0
+    },
+    {
+      "rank": 5,
       "keyword": "빅뱅",
       "rankIncrement": 0
     },
     {
-      "rank": 2,
-      "keyword": "둘리",
-      "rankIncrement": 3
-    },
-    {
-      "rank": 3,
-      "keyword": "패딩",
-      "rankIncrement": -1
-    },
-    {
-      "rank": 4,
-      "keyword": "니트",
-      "rankIncrement": -1
-    },
-    {
-      "rank": 5,
-      "keyword": "무신사 드롭",
-      "rankIncrement": 7
-    },
-    {
       "rank": 6,
-      "keyword": "경량패딩",
-      "rankIncrement": -2
+      "keyword": "코트",
+      "rankIncrement": 0
     },
     {
       "rank": 7,
       "keyword": "어그",
-      "rankIncrement": -1
+      "rankIncrement": 0
     },
     {
       "rank": 8,
-      "keyword": "코트",
-      "rankIncrement": -1
+      "keyword": "비니",
+      "rankIncrement": 1
     },
     {
       "rank": 9,
-      "keyword": "맨투맨",
-      "rankIncrement": -1
+      "keyword": "후드티",
+      "rankIncrement": 1
     },
     {
       "rank": 10,
-      "keyword": "무신사 스탠다드",
-      "rankIncrement": 0
+      "keyword": "맨투맨",
+      "rankIncrement": 1
     }
   ],
   "rising": [
     {
       "rank": 1,
-      "keyword": "무신사 드롭 빅뱅",
-      "rankIncrement": 117
+      "keyword": "플리스 팬츠",
+      "rankIncrement": 142
     },
     {
       "rank": 2,
-      "keyword": "dooly",
-      "rankIncrement": 158
+      "keyword": "노이즈",
+      "rankIncrement": 182
     },
     {
       "rank": 3,
-      "keyword": "Dooly",
-      "rankIncrement": 145
+      "keyword": "남자 가방",
+      "rankIncrement": 147
     },
     {
       "rank": 4,
-      "keyword": "나이키 에어포스",
-      "rankIncrement": 107
+      "keyword": "롬앤",
+      "rankIncrement": 117
     },
     {
       "rank": 5,
-      "keyword": "플레이스테이션",
-      "rankIncrement": 215
+      "keyword": "비긴202",
+      "rankIncrement": 102
     },
     {
       "rank": 6,
-      "keyword": "bigbang",
-      "rankIncrement": 100
+      "keyword": "목폴라",
+      "rankIncrement": 171
     },
     {
       "rank": 7,
-      "keyword": "패딩자켓",
-      "rankIncrement": 129
+      "keyword": "데님",
+      "rankIncrement": 238
     },
     {
       "rank": 8,
-      "keyword": "탑텐",
-      "rankIncrement": 146
-    },
-    {
-      "rank": 9,
-      "keyword": "어반드레스",
+      "keyword": "터틀넥",
       "rankIncrement": 104
     },
     {
+      "rank": 9,
+      "keyword": "시에라디자인",
+      "rankIncrement": 113
+    },
+    {
       "rank": 10,
-      "keyword": "BIGBANG",
-      "rankIncrement": 232
+      "keyword": "무탠다드 양말",
+      "rankIncrement": 127
     }
   ]
 }
