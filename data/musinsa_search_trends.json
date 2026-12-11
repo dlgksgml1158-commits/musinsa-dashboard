@@ -1,107 +1,107 @@
 {
-  "updatedAt": "2026-12-10T19:15:55.979951+00:00",
+  "updatedAt": "2026-12-11T02:12:03.666319+00:00",
   "popular": [
     {
       "rank": 1,
-      "keyword": "니트",
+      "keyword": "빅뱅",
       "rankIncrement": 0
     },
     {
       "rank": 2,
-      "keyword": "패딩",
-      "rankIncrement": 0
+      "keyword": "둘리",
+      "rankIncrement": 3
     },
     {
       "rank": 3,
-      "keyword": "비니",
-      "rankIncrement": 1
+      "keyword": "패딩",
+      "rankIncrement": -1
     },
     {
       "rank": 4,
-      "keyword": "후드티",
-      "rankIncrement": 2
+      "keyword": "니트",
+      "rankIncrement": -1
     },
     {
       "rank": 5,
-      "keyword": "코트",
-      "rankIncrement": -2
+      "keyword": "무신사 드롭",
+      "rankIncrement": 7
     },
     {
       "rank": 6,
       "keyword": "경량패딩",
-      "rankIncrement": 1
-    },
-    {
-      "rank": 7,
-      "keyword": "후드집업",
       "rankIncrement": -2
     },
     {
+      "rank": 7,
+      "keyword": "어그",
+      "rankIncrement": -1
+    },
+    {
       "rank": 8,
-      "keyword": "바지",
-      "rankIncrement": 0
+      "keyword": "코트",
+      "rankIncrement": -1
     },
     {
       "rank": 9,
-      "keyword": "무스탕",
-      "rankIncrement": 0
+      "keyword": "맨투맨",
+      "rankIncrement": -1
     },
     {
       "rank": 10,
-      "keyword": "가방",
+      "keyword": "무신사 스탠다드",
       "rankIncrement": 0
     }
   ],
   "rising": [
     {
       "rank": 1,
-      "keyword": "마뗑킴",
-      "rankIncrement": 122
+      "keyword": "무신사 드롭 빅뱅",
+      "rankIncrement": 117
     },
     {
       "rank": 2,
-      "keyword": "봄버자켓",
-      "rankIncrement": 107
+      "keyword": "dooly",
+      "rankIncrement": 158
     },
     {
       "rank": 3,
-      "keyword": "컨버스",
-      "rankIncrement": 209
+      "keyword": "Dooly",
+      "rankIncrement": 145
     },
     {
       "rank": 4,
-      "keyword": "혼다",
-      "rankIncrement": 119
+      "keyword": "나이키 에어포스",
+      "rankIncrement": 107
     },
     {
       "rank": 5,
-      "keyword": "스파오 경량패딩",
-      "rankIncrement": 103
+      "keyword": "플레이스테이션",
+      "rankIncrement": 215
     },
     {
       "rank": 6,
-      "keyword": "하프집업",
-      "rankIncrement": 114
+      "keyword": "bigbang",
+      "rankIncrement": 100
     },
     {
       "rank": 7,
-      "keyword": "폴로 패딩",
-      "rankIncrement": 103
+      "keyword": "패딩자켓",
+      "rankIncrement": 129
     },
     {
       "rank": 8,
-      "keyword": "비긴202",
-      "rankIncrement": 263
+      "keyword": "탑텐",
+      "rankIncrement": 146
     },
     {
       "rank": 9,
-      "keyword": "브이넥",
-      "rankIncrement": 160
+      "keyword": "어반드레스",
+      "rankIncrement": 104
     },
     {
       "rank": 10,
-      "keyword": "러닝화",
-      "rankIncrement": 268
+      "keyword": "BIGBANG",
+      "rankIncrement": 232
     }
   ]
 }
