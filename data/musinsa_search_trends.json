@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T13:43:57.915020+00:00",
+  "updatedAt": "2026-12-12T19:18:53.703008+00:00",
   "popular": [
     {
       "rank": 1,
@@ -8,7 +8,7 @@
     },
     {
       "rank": 2,
-      "keyword": "경량패딩",
+      "keyword": "후드티",
       "rankIncrement": 0
     },
     {
@@ -18,90 +18,90 @@
     },
     {
       "rank": 4,
-      "keyword": "후드티",
-      "rankIncrement": 1
-    },
-    {
-      "rank": 5,
       "keyword": "코트",
-      "rankIncrement": -1
-    },
-    {
-      "rank": 6,
-      "keyword": "비니",
-      "rankIncrement": 4
-    },
-    {
-      "rank": 7,
-      "keyword": "맨투맨",
-      "rankIncrement": 2
-    },
-    {
-      "rank": 8,
-      "keyword": "바지",
       "rankIncrement": 0
     },
     {
-      "rank": 9,
+      "rank": 5,
+      "keyword": "무스탕",
+      "rankIncrement": 1
+    },
+    {
+      "rank": 6,
       "keyword": "후드집업",
       "rankIncrement": 2
     },
     {
+      "rank": 7,
+      "keyword": "비니",
+      "rankIncrement": -2
+    },
+    {
+      "rank": 8,
+      "keyword": "경량패딩",
+      "rankIncrement": -1
+    },
+    {
+      "rank": 9,
+      "keyword": "바지",
+      "rankIncrement": 1
+    },
+    {
       "rank": 10,
-      "keyword": "무배당발",
-      "rankIncrement": -4
+      "keyword": "맨투맨",
+      "rankIncrement": -1
     }
   ],
   "rising": [
     {
       "rank": 1,
-      "keyword": "베스트",
-      "rankIncrement": 192
+      "keyword": "노티카",
+      "rankIncrement": 117
     },
     {
       "rank": 2,
-      "keyword": "무센트",
-      "rankIncrement": 109
+      "keyword": "드로우핏",
+      "rankIncrement": 123
     },
     {
       "rank": 3,
-      "keyword": "넥워머",
-      "rankIncrement": 186
+      "keyword": "레그워머",
+      "rankIncrement": 187
     },
     {
       "rank": 4,
-      "keyword": "눕시",
-      "rankIncrement": 135
+      "keyword": "반팔티",
+      "rankIncrement": 124
     },
     {
       "rank": 5,
-      "keyword": "구스다운",
-      "rankIncrement": 152
+      "keyword": "힛탠다드",
+      "rankIncrement": 230
     },
     {
       "rank": 6,
-      "keyword": "마스마룰즈",
-      "rankIncrement": 164
+      "keyword": "반집업 니트",
+      "rankIncrement": 165
     },
     {
       "rank": 7,
-      "keyword": "효지",
-      "rankIncrement": 114
+      "keyword": "브이넥니트",
+      "rankIncrement": 123
     },
     {
       "rank": 8,
-      "keyword": "내셔널지오그래픽",
-      "rankIncrement": 189
+      "keyword": "로라로라",
+      "rankIncrement": 126
     },
     {
       "rank": 9,
-      "keyword": "컬럼비아",
-      "rankIncrement": 175
+      "keyword": "피노키",
+      "rankIncrement": 130
     },
     {
       "rank": 10,
-      "keyword": "아모우",
-      "rankIncrement": 111
+      "keyword": "머슬핏 반팔",
+      "rankIncrement": 137
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "platform": "musinsa",
-  "updatedAt": "2026-12-12T13:43:04.542701+00:00",
+  "updatedAt": "2026-12-12T19:18:07.309168+00:00",
   "items": [
     {
       "rank": 1,
@@ -1948,21 +1948,6 @@
       },
       {
         "rank": 10,
-        "id": "ms-7858989",
-        "brand": "앤드어게인",
-        "name": "스트라이프 헤비 플리스 풀오버 (그레이/퍼플",
-        "price": 105900,
-        "originalPrice": 105900,
-        "discountRate": 60,
-        "finalPrice": 42700,
-        "category": "001003",
-        "categoryLabel": "맨투맨/스웨트",
-        "imgUrl": "https://image.msscdn.net/images/goods_img/20261119/7858989/7858989_17950732190252_500.jpg",
-        "productUrl": "https://www.musinsa.com/products/7858989",
-        "change": 0
-      },
-      {
-        "rank": 11,
         "id": "ms-7718438",
         "brand": "시그니처",
         "name": "플리스 하프 스냅 풀오버[블랙]",
@@ -1974,10 +1959,10 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261105/7718438/7718438_17945582182722_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7718438",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 12,
+        "rank": 11,
         "id": "ms-7681821",
         "brand": "브렌슨",
         "name": "피치드 기모 레글런 스웨트 셔츠 ( 더스티 블루 )",
@@ -1989,10 +1974,10 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261102/7681821/7681821_17969616423998_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7681821",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 13,
+        "rank": 12,
         "id": "ms-7657757",
         "brand": "엠블러",
         "name": "Vintage Stripes 그래픽 맨투맨 티셔츠 AMM1417 (다크브라운)",
@@ -2004,10 +1989,10 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261029/7657757/7657757_17942956604633_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7657757",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 14,
+        "rank": 13,
         "id": "ms-6966980",
         "brand": "어프레쉬",
         "name": "와플 플리스 스냅 풀오버_4color",
@@ -2019,10 +2004,10 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260731/6966980/6966980_17951332658776_500.jpg",
         "productUrl": "https://www.musinsa.com/products/6966980",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 15,
+        "rank": 14,
         "id": "ms-7812276",
         "brand": "아디다스",
         "name": "W 3S FL OS SWT HZ5759",
@@ -2034,10 +2019,10 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261117/7812276/7812276_17948937584082_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7812276",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 16,
+        "rank": 15,
         "id": "ms-7812281",
         "brand": "아디다스",
         "name": "에센셜 3-스트라이프 쿼터 지퍼 스웨트셔츠 IY4238",
@@ -2049,10 +2034,10 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261117/7812281/7812281_17949835951520_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7812281",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 17,
+        "rank": 16,
         "id": "ms-7861912",
         "brand": "지오다노",
         "name": "여 브러시드 테리 크루넥 풀오버 (AW) 326930 [14color]",
@@ -2064,10 +2049,10 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261120/7861912/7861912_17951600471570_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7861912",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 18,
+        "rank": 17,
         "id": "ms-7756329",
         "brand": "지크립",
         "name": "에센셜 라운드넥 기모 오버핏 맨투맨 8COLOR",
@@ -2082,7 +2067,7 @@
         "change": 1
       },
       {
-        "rank": 19,
+        "rank": 18,
         "id": "ms-7718439",
         "brand": "시그니처",
         "name": "플리스 하프 스냅 풀오버[그레이]",
@@ -2097,7 +2082,7 @@
         "change": 1
       },
       {
-        "rank": 20,
+        "rank": 19,
         "id": "ms-7861265",
         "brand": "노스페이스",
         "name": "NM5MS52A 남성 캠프그리드 플리스 스웻셔츠 DEEP TAUPE",
@@ -2112,7 +2097,7 @@
         "change": 1
       },
       {
-        "rank": 21,
+        "rank": 20,
         "id": "ms-7850626",
         "brand": "헤인트",
         "name": "ELSOM SHERPA HALF ZIP ANORAK 3COL_DEEP PINK",
@@ -2127,7 +2112,7 @@
         "change": 1
       },
       {
-        "rank": 22,
+        "rank": 21,
         "id": "ms-5529591",
         "brand": "노스페이스",
         "name": "NM5MR57L 알바니 EX 크루넥 DARK_BROWN",
@@ -2142,7 +2127,7 @@
         "change": 1
       },
       {
-        "rank": 23,
+        "rank": 22,
         "id": "ms-7599932",
         "brand": "아캄",
         "name": "AAKAM x CHAMPION Vintage Sweatshirts (Navy)",
@@ -2157,7 +2142,7 @@
         "change": 1
       },
       {
-        "rank": 24,
+        "rank": 23,
         "id": "ms-3804306",
         "brand": "코드그라피",
         "name": "[기본 or 배색 선택] (우먼) WAVE 로고 크롭 맨투맨_6color",
@@ -2172,7 +2157,7 @@
         "change": 1
       },
       {
-        "rank": 25,
+        "rank": 24,
         "id": "ms-5931707",
         "brand": "라이크더모스트",
         "name": "스트라이프 헨리넥 오버핏 롱슬리브 맨투맨_핑크",
@@ -2187,7 +2172,7 @@
         "change": 1
       },
       {
-        "rank": 26,
+        "rank": 25,
         "id": "ms-7658910",
         "brand": "엠블러",
         "name": "Eheh Bird Lettering 자수 맨투맨 티셔츠 AMM1423 (네이비)",
@@ -2202,7 +2187,7 @@
         "change": 1
       },
       {
-        "rank": 27,
+        "rank": 26,
         "id": "ms-5873507",
         "brand": "마리떼 프랑소와 저버",
         "name": "CLASSIC LOGO EMBROIDERY SWEATSHIRT oatmeal",
@@ -2217,7 +2202,7 @@
         "change": 1
       },
       {
-        "rank": 28,
+        "rank": 27,
         "id": "ms-7820176",
         "brand": "어프레쉬",
         "name": "[기모] 워시드 피그먼트 머슬핏 맨투맨_2color",
@@ -2232,7 +2217,7 @@
         "change": 1
       },
       {
-        "rank": 29,
+        "rank": 28,
         "id": "ms-7812301",
         "brand": "아디다스",
         "name": "에센셜 3-스트라이프 쿼터 지퍼 스웨트셔츠 IC8780",
@@ -2247,7 +2232,7 @@
         "change": 1
       },
       {
-        "rank": 30,
+        "rank": 29,
         "id": "ms-7765067",
         "brand": "러기드하우스",
         "name": "헤리티지 피그먼트 기모 헨리넥 셋업 챠콜",
@@ -2259,6 +2244,21 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261111/7765067/7765067_17943784700239_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7765067",
+        "change": 1
+      },
+      {
+        "rank": 30,
+        "id": "ms-7599934",
+        "brand": "아캄",
+        "name": "AAKAM x CHAMPION Vintage Sweatshirts (Black)",
+        "price": 159000,
+        "originalPrice": 159000,
+        "discountRate": 0,
+        "finalPrice": 159000,
+        "category": "001003",
+        "categoryLabel": "맨투맨/스웨트",
+        "imgUrl": "https://image.msscdn.net/images/goods_img/20261023/7599934/7599934_17949913981820_500.jpg",
+        "productUrl": "https://www.musinsa.com/products/7599934",
         "change": "NEW"
       }
     ],
@@ -3214,21 +3214,6 @@
       },
       {
         "rank": 4,
-        "id": "ms-7803141",
-        "brand": "비터셀즈",
-        "name": "홀리데이 쉬피 스웨터-옐로우",
-        "price": 88000,
-        "originalPrice": 88000,
-        "discountRate": 16,
-        "finalPrice": 73660,
-        "category": "001006",
-        "categoryLabel": "니트/스웨터",
-        "imgUrl": "https://image.msscdn.net/images/goods_img/20261116/7803141/7803141_17950736317201_500.jpg",
-        "productUrl": "https://www.musinsa.com/products/7803141",
-        "change": 0
-      },
-      {
-        "rank": 5,
         "id": "ms-7762866",
         "brand": "피그먼트",
         "name": "울멀티헤어라벨R넥니트(ZYSW260640)",
@@ -3240,10 +3225,10 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261111/7762866/7762866_17943625888945_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7762866",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 6,
+        "rank": 5,
         "id": "ms-7702861",
         "brand": "데이",
         "name": "립 쿼터 집업 니트_3 COLOR",
@@ -3255,10 +3240,10 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261104/7702861/7702861_17949838902650_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7702861",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 7,
+        "rank": 6,
         "id": "ms-7553395",
         "brand": "뚜오미오",
         "name": "FOLDED COLLAR WOOL KNIT [CHARCOAL]",
@@ -3270,10 +3255,10 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261019/7553395/7553395_17947939175690_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7553395",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 8,
+        "rank": 7,
         "id": "ms-7822778",
         "brand": "프렌치시크",
         "name": "오무드 라운드 부클 니트_F6W971KN",
@@ -3285,10 +3270,10 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261118/7822778/7822778_17966981891329_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7822778",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 9,
+        "rank": 8,
         "id": "ms-7788164",
         "brand": "미쏘",
         "name": "[미쏘x지애] [캐시미어블렌드] 브이넥 니트_MIWKAH19AA",
@@ -3300,10 +3285,10 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261113/7788164/7788164_17951586258726_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7788164",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 10,
+        "rank": 9,
         "id": "ms-7711440",
         "brand": "미드나잇 무브",
         "name": "dg v neck knit (dark grey)",
@@ -3315,10 +3300,10 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261105/7711440/7711440_17949916843103_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7711440",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 11,
+        "rank": 10,
         "id": "ms-7852973",
         "brand": "러기드하우스",
         "name": "팝 라운드 니트 블루",
@@ -3330,10 +3315,10 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261119/7852973/7852973_17950670150444_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7852973",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 12,
+        "rank": 11,
         "id": "ms-7751185",
         "brand": "씨타",
         "name": "Sheer Stripe Collar Wool Knit_CTK277(4color)",
@@ -3345,10 +3330,10 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261110/7751185/7751185_17951391368128_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7751185",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 13,
+        "rank": 12,
         "id": "ms-7779210",
         "brand": "마리끌레르",
         "name": "클래식 브이넥 니트(MAGDKN29MBD)",
@@ -3360,10 +3345,10 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261112/7779210/7779210_17944718763996_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7779210",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 14,
+        "rank": 13,
         "id": "ms-7762982",
         "brand": "블론드나인",
         "name": "베이직 홀가먼트 브이넥 울 니트_블랙",
@@ -3375,10 +3360,10 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261111/7762982/7762982_17943634668343_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7762982",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 15,
+        "rank": 14,
         "id": "ms-7751778",
         "brand": "미드나잇 무브",
         "name": "v lace knit (wine)",
@@ -3390,10 +3375,10 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261110/7751778/7751778_17950051316009_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7751778",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 16,
+        "rank": 15,
         "id": "ms-6324842",
         "brand": "에잇세컨즈",
         "name": "그라데이션 루즈핏 풀오버  베이지",
@@ -3405,10 +3390,10 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260416/6324842/6324842_17775489456862_500.jpg",
         "productUrl": "https://www.musinsa.com/products/6324842",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 17,
+        "rank": 16,
         "id": "ms-7883870",
         "brand": "마리끌레르",
         "name": "코위찬 울 니트 집업(MAGDKC31MIV)",
@@ -3420,10 +3405,10 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261125/7883870/7883870_17955741462025_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7883870",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 18,
+        "rank": 17,
         "id": "ms-7805891",
         "brand": "씨타",
         "name": "Argyle Deep U-Neck Wool Knit_CTK296(Grey)",
@@ -3435,10 +3420,10 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261116/7805891/7805891_17950125253313_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7805891",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 19,
+        "rank": 18,
         "id": "ms-7716956",
         "brand": "미쏘",
         "name": "[앙고라혼방] 브이넥 루즈핏 니트 RE KAGV2AS_MIWKAH15AS",
@@ -3450,10 +3435,10 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261105/7716956/7716956_17949018250024_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7716956",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 20,
+        "rank": 19,
         "id": "ms-7883869",
         "brand": "마리끌레르",
         "name": "코위찬 울 니트 집업(MAGDKC31MMG)",
@@ -3465,10 +3450,10 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261125/7883869/7883869_17955742126658_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7883869",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 21,
+        "rank": 20,
         "id": "ms-7751739",
         "brand": "미드나잇 무브",
         "name": "v lace knit (dark grey)",
@@ -3480,10 +3465,10 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261110/7751739/7751739_17950049623832_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7751739",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 22,
+        "rank": 21,
         "id": "ms-7694282",
         "brand": "미레코",
         "name": "MIXED TEXTURE KNIT IVORY",
@@ -3495,10 +3480,10 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261103/7694282/7694282_17956779109978_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7694282",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 23,
+        "rank": 22,
         "id": "ms-7767635",
         "brand": "무드인사이드",
         "name": "시엘 브이넥 니트_8Color",
@@ -3510,10 +3495,10 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261111/7767635/7767635_17943838163839_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7767635",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 24,
+        "rank": 23,
         "id": "ms-7727189",
         "brand": "브랜디드",
         "name": "MELLOW WOOL V-NECK KNIT [OLIVE]",
@@ -3525,10 +3510,10 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261106/7727189/7727189_17966241092731_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7727189",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 25,
+        "rank": 24,
         "id": "ms-3548618",
         "brand": "엘엠씨",
         "name": "ARCH KNIT SWEATER cream",
@@ -3540,10 +3525,10 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20230911/3548618/3548618_16945186543816_500.jpg",
         "productUrl": "https://www.musinsa.com/products/3548618",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 26,
+        "rank": 25,
         "id": "ms-7703944",
         "brand": "칙스",
         "name": "브러쉬드 헨리넥 버튼 오버핏 니트 민트",
@@ -3555,10 +3540,10 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261104/7703944/7703944_17937700075614_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7703944",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 27,
+        "rank": 26,
         "id": "ms-7682733",
         "brand": "오헤시오",
         "name": "NORDIC PATTERN OFF-SHOULDER KNIT, CHARCOAL",
@@ -3570,10 +3555,10 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261102/7682733/7682733_17949066229791_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7682733",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 28,
+        "rank": 27,
         "id": "ms-7825079",
         "brand": "음",
         "name": "라운드 버튼헨리넥 눈꽃자수니트 3COLOR",
@@ -3585,25 +3570,25 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261118/7825079/7825079_17949865464182_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7825079",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 29,
+        "rank": 28,
         "id": "ms-7311255",
         "brand": "드로우핏",
         "name": "울 헤어리 스트라이프 풀오버 니트 [NAVY]",
         "price": 77000,
         "originalPrice": 77000,
-        "discountRate": 24,
-        "finalPrice": 58520,
+        "discountRate": 28,
+        "finalPrice": 55440,
         "category": "001006",
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260911/7311255/7311255_17943700212042_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7311255",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 30,
+        "rank": 29,
         "id": "ms-7741231",
         "brand": "드라이로즈",
         "name": "헤어리 레이스 오프 니트 (아이)",
@@ -3615,7 +3600,22 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261109/7741231/7741231_17942064856502_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7741231",
-        "change": 0
+        "change": 1
+      },
+      {
+        "rank": 30,
+        "id": "ms-7957089",
+        "brand": "위시드",
+        "name": "소프트 V넥 하프버튼 긴팔 니트 (WIDDNT021)",
+        "price": 109000,
+        "originalPrice": 109000,
+        "discountRate": 69,
+        "finalPrice": 33900,
+        "category": "001006",
+        "categoryLabel": "니트/스웨터",
+        "imgUrl": "https://image.msscdn.net/images/goods_img/20261204/7957089/7957089_17963587942993_500.jpg",
+        "productUrl": "https://www.musinsa.com/products/7957089",
+        "change": "NEW"
       }
     ],
     "002": [
@@ -4124,7 +4124,7 @@
         "price": 59900,
         "originalPrice": 59900,
         "discountRate": 29,
-        "finalPrice": 42680,
+        "finalPrice": 42620,
         "category": "003001",
         "categoryLabel": "데님 팬츠",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261111/7767243/7767243_17954763653255_500.jpg",
@@ -5903,7 +5903,7 @@
     },
     "001003": {
       "label": "맨투맨/스웨트",
-      "avg": 50455,
+      "avg": 54331,
       "min": 17370,
       "max": 159000,
       "count": 30
@@ -5924,7 +5924,7 @@
     },
     "001006": {
       "label": "니트/스웨터",
-      "avg": 57679,
+      "avg": 56251,
       "min": 16120,
       "max": 111780,
       "count": 30
@@ -5938,7 +5938,7 @@
     },
     "003001": {
       "label": "데님 팬츠",
-      "avg": 57057,
+      "avg": 57055,
       "min": 17740,
       "max": 169000,
       "count": 30
