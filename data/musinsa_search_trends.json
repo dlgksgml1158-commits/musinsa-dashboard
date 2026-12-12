@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T02:00:46.242303+00:00",
+  "updatedAt": "2026-12-12T06:25:03.352119+00:00",
   "popular": [
     {
       "rank": 1,
@@ -18,7 +18,7 @@
     },
     {
       "rank": 4,
-      "keyword": "혼다",
+      "keyword": "코트",
       "rankIncrement": 0
     },
     {
@@ -28,80 +28,80 @@
     },
     {
       "rank": 6,
-      "keyword": "맨투맨",
+      "keyword": "어그",
       "rankIncrement": 0
     },
     {
       "rank": 7,
-      "keyword": "어그",
-      "rankIncrement": 1
+      "keyword": "비니",
+      "rankIncrement": 0
     },
     {
       "rank": 8,
-      "keyword": "무신사 스탠다드",
-      "rankIncrement": 1
+      "keyword": "맨투맨",
+      "rankIncrement": 0
     },
     {
       "rank": 9,
-      "keyword": "코트",
-      "rankIncrement": -2
+      "keyword": "바지",
+      "rankIncrement": 0
     },
     {
       "rank": 10,
-      "keyword": "비니",
+      "keyword": "무신사 스탠다드",
       "rankIncrement": 0
     }
   ],
   "rising": [
     {
       "rank": 1,
-      "keyword": "브렌슨",
-      "rankIncrement": 162
+      "keyword": "남자 맨투맨",
+      "rankIncrement": 251
     },
     {
       "rank": 2,
-      "keyword": "레더자켓",
-      "rankIncrement": 185
+      "keyword": "아디다스 삼바",
+      "rankIncrement": 131
     },
     {
       "rank": 3,
-      "keyword": "아노락",
-      "rankIncrement": 142
+      "keyword": "블레이저",
+      "rankIncrement": 112
     },
     {
       "rank": 4,
-      "keyword": "유희",
-      "rankIncrement": 143
+      "keyword": "아우터",
+      "rankIncrement": 149
     },
     {
       "rank": 5,
-      "keyword": "수영복",
-      "rankIncrement": 175
+      "keyword": "일리고",
+      "rankIncrement": 120
     },
     {
       "rank": 6,
-      "keyword": "치이카와",
-      "rankIncrement": 182
+      "keyword": "라카",
+      "rankIncrement": 130
     },
     {
       "rank": 7,
-      "keyword": "상의",
-      "rankIncrement": 140
+      "keyword": "나이키 경량패딩",
+      "rankIncrement": 134
     },
     {
       "rank": 8,
-      "keyword": "기모 후드티",
-      "rankIncrement": 111
+      "keyword": "락피쉬웨더웨어",
+      "rankIncrement": 100
     },
     {
       "rank": 9,
-      "keyword": "무탠다드 양말",
-      "rankIncrement": 115
+      "keyword": "와이드 슬랙스",
+      "rankIncrement": 108
     },
     {
       "rank": 10,
-      "keyword": "트레이닝팬츠",
-      "rankIncrement": 116
+      "keyword": "레이브",
+      "rankIncrement": 179
     }
   ]
 }

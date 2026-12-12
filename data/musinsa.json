@@ -1,6 +1,6 @@
 {
   "platform": "musinsa",
-  "updatedAt": "2026-12-12T01:59:54.885370+00:00",
+  "updatedAt": "2026-12-12T06:24:13.674739+00:00",
   "items": [
     {
       "rank": 1,
@@ -2576,7 +2576,7 @@
         "categoryLabel": "후드 티셔츠",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261117/7814166/7814166_17949829569876_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7814166",
-        "change": "NEW"
+        "change": 0
       },
       {
         "rank": 22,
@@ -2591,7 +2591,7 @@
         "categoryLabel": "후드 티셔츠",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20251020/5611638/5611638_17611000722539_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5611638",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 23,
@@ -2606,7 +2606,7 @@
         "categoryLabel": "후드 티셔츠",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261111/7764046/7764046_17948125011993_500.jpeg",
         "productUrl": "https://www.musinsa.com/products/7764046",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 24,
@@ -2621,7 +2621,7 @@
         "categoryLabel": "후드 티셔츠",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261019/7553745/7553745_17947885334465_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7553745",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 25,
@@ -2636,7 +2636,7 @@
         "categoryLabel": "후드 티셔츠",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260916/7346635/7346635_17943658054821_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7346635",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 26,
@@ -2651,7 +2651,7 @@
         "categoryLabel": "후드 티셔츠",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261111/7762127/7762127_17944507508069_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7762127",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 27,
@@ -2666,7 +2666,7 @@
         "categoryLabel": "후드 티셔츠",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260918/7371501/7371501_17954911473998_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7371501",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 28,
@@ -2681,7 +2681,7 @@
         "categoryLabel": "후드 티셔츠",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261103/7694277/7694277_17956780212343_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7694277",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 29,
@@ -2696,7 +2696,7 @@
         "categoryLabel": "후드 티셔츠",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20210831/2099882/2099882_17310466273448_500.jpg",
         "productUrl": "https://www.musinsa.com/products/2099882",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 30,
@@ -2711,7 +2711,7 @@
         "categoryLabel": "후드 티셔츠",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260202/5968628/5968628_17700141237149_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5968628",
-        "change": -1
+        "change": 0
       }
     ],
     "001005": [
@@ -4123,8 +4123,8 @@
         "name": "포근 핏업데님 부츠컷_MIWTJH110J",
         "price": 59900,
         "originalPrice": 59900,
-        "discountRate": 24,
-        "finalPrice": 45530,
+        "discountRate": 29,
+        "finalPrice": 42680,
         "category": "003001",
         "categoryLabel": "데님 팬츠",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261111/7767243/7767243_17954763653255_500.jpg",
@@ -5938,7 +5938,7 @@
     },
     "003001": {
       "label": "데님 팬츠",
-      "avg": 57152,
+      "avg": 57057,
       "min": 17740,
       "max": 169000,
       "count": 30
