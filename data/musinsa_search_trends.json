@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T11:44:55.905426+00:00",
+  "updatedAt": "2026-12-13T18:51:59.061588+00:00",
   "popular": [
     {
       "rank": 1,
@@ -8,38 +8,38 @@
     },
     {
       "rank": 2,
-      "keyword": "패딩",
-      "rankIncrement": 0
-    },
-    {
-      "rank": 3,
-      "keyword": "경량패딩",
-      "rankIncrement": 0
-    },
-    {
-      "rank": 4,
       "keyword": "코트",
       "rankIncrement": 0
     },
     {
-      "rank": 5,
+      "rank": 3,
+      "keyword": "패딩",
+      "rankIncrement": 1
+    },
+    {
+      "rank": 4,
       "keyword": "후드티",
+      "rankIncrement": -1
+    },
+    {
+      "rank": 5,
+      "keyword": "무스탕",
       "rankIncrement": 0
     },
     {
       "rank": 6,
-      "keyword": "맨투맨",
-      "rankIncrement": 0
-    },
-    {
-      "rank": 7,
       "keyword": "비니",
       "rankIncrement": 0
     },
     {
+      "rank": 7,
+      "keyword": "경량패딩",
+      "rankIncrement": 1
+    },
+    {
       "rank": 8,
-      "keyword": "어그",
-      "rankIncrement": 0
+      "keyword": "후드집업",
+      "rankIncrement": -1
     },
     {
       "rank": 9,
@@ -48,60 +48,60 @@
     },
     {
       "rank": 10,
-      "keyword": "후드집업",
+      "keyword": "맨투맨",
       "rankIncrement": 0
     }
   ],
   "rising": [
     {
       "rank": 1,
-      "keyword": "쓰리타임즈",
-      "rankIncrement": 105
+      "keyword": "본투윈",
+      "rankIncrement": 115
     },
     {
       "rank": 2,
-      "keyword": "노스페이스 방한화",
-      "rankIncrement": 194
+      "keyword": "워크자켓",
+      "rankIncrement": 145
     },
     {
       "rank": 3,
-      "keyword": "미디스커트",
-      "rankIncrement": 106
+      "keyword": "다이어리",
+      "rankIncrement": 167
     },
     {
       "rank": 4,
-      "keyword": "져지",
-      "rankIncrement": 109
+      "keyword": "트랙팬츠",
+      "rankIncrement": 154
     },
     {
       "rank": 5,
-      "keyword": "도씨",
-      "rankIncrement": 107
+      "keyword": "브이넥",
+      "rankIncrement": 145
     },
     {
       "rank": 6,
-      "keyword": "흰티",
-      "rankIncrement": 219
+      "keyword": "스니커즈",
+      "rankIncrement": 147
     },
     {
       "rank": 7,
-      "keyword": "내셔널지오그래픽",
-      "rankIncrement": 144
+      "keyword": "코이세이오",
+      "rankIncrement": 615
     },
     {
       "rank": 8,
-      "keyword": "래플",
-      "rankIncrement": 142
+      "keyword": "프리즘웍스",
+      "rankIncrement": 148
     },
     {
       "rank": 9,
-      "keyword": "후아유",
-      "rankIncrement": 215
+      "keyword": "챔피온",
+      "rankIncrement": 454
     },
     {
       "rank": 10,
-      "keyword": "비터셀즈",
-      "rankIncrement": 103
+      "keyword": "슬리브리스",
+      "rankIncrement": 108
     }
   ]
 }
