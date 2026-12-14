@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T12:31:00.409807+00:00",
+  "updatedAt": "2026-12-14T20:27:53.179524+00:00",
   "popular": [
     {
       "rank": 1,
@@ -8,100 +8,100 @@
     },
     {
       "rank": 2,
-      "keyword": "패딩",
-      "rankIncrement": 0
-    },
-    {
-      "rank": 3,
-      "keyword": "경량패딩",
-      "rankIncrement": 0
-    },
-    {
-      "rank": 4,
-      "keyword": "후드티",
-      "rankIncrement": 0
-    },
-    {
-      "rank": 5,
       "keyword": "코트",
       "rankIncrement": 0
     },
     {
-      "rank": 6,
+      "rank": 3,
+      "keyword": "패딩",
+      "rankIncrement": 0
+    },
+    {
+      "rank": 4,
       "keyword": "비니",
       "rankIncrement": 0
     },
     {
+      "rank": 5,
+      "keyword": "바지",
+      "rankIncrement": 2
+    },
+    {
+      "rank": 6,
+      "keyword": "무스탕",
+      "rankIncrement": -1
+    },
+    {
       "rank": 7,
-      "keyword": "맨투맨",
-      "rankIncrement": 0
+      "keyword": "후드티",
+      "rankIncrement": -1
     },
     {
       "rank": 8,
-      "keyword": "어그",
-      "rankIncrement": 0
+      "keyword": "경량패딩",
+      "rankIncrement": 1
     },
     {
       "rank": 9,
-      "keyword": "바지",
-      "rankIncrement": 0
+      "keyword": "맨투맨",
+      "rankIncrement": -1
     },
     {
       "rank": 10,
-      "keyword": "무스탕",
-      "rankIncrement": 1
+      "keyword": "후드집업",
+      "rankIncrement": 0
     }
   ],
   "rising": [
     {
       "rank": 1,
-      "keyword": "블라우스",
-      "rankIncrement": 105
+      "keyword": "글로니",
+      "rankIncrement": 106
     },
     {
       "rank": 2,
-      "keyword": "비비안 웨스트우드",
-      "rankIncrement": 160
+      "keyword": "방한화",
+      "rankIncrement": 319
     },
     {
       "rank": 3,
-      "keyword": "코드그라피",
-      "rankIncrement": 121
+      "keyword": "피코트",
+      "rankIncrement": 331
     },
     {
       "rank": 4,
-      "keyword": "기모 후드티",
-      "rankIncrement": 100
+      "keyword": "점퍼",
+      "rankIncrement": 121
     },
     {
       "rank": 5,
-      "keyword": "스노우피크",
-      "rankIncrement": 212
+      "keyword": "헨리넥",
+      "rankIncrement": 129
     },
     {
       "rank": 6,
-      "keyword": "퍼 자켓",
-      "rankIncrement": 140
+      "keyword": "아식스 젤카야노 14",
+      "rankIncrement": 261
     },
     {
       "rank": 7,
-      "keyword": "마인드브릿지",
-      "rankIncrement": 476
+      "keyword": "알리스",
+      "rankIncrement": 532
     },
     {
       "rank": 8,
-      "keyword": "일리윤",
-      "rankIncrement": 108
+      "keyword": "스카프",
+      "rankIncrement": 170
     },
     {
       "rank": 9,
-      "keyword": "꼼데가르송",
-      "rankIncrement": 187
+      "keyword": "목폴라",
+      "rankIncrement": 105
     },
     {
       "rank": 10,
-      "keyword": "래쉬가드",
-      "rankIncrement": 207
+      "keyword": "반바지",
+      "rankIncrement": 197
     }
   ]
 }
