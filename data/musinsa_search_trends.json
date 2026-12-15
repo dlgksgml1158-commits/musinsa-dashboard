@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T10:39:07.051429+00:00",
+  "updatedAt": "2026-12-15T18:23:07.896856+00:00",
   "popular": [
     {
       "rank": 1,
@@ -8,100 +8,100 @@
     },
     {
       "rank": 2,
-      "keyword": "패딩",
-      "rankIncrement": 0
-    },
-    {
-      "rank": 3,
-      "keyword": "경량패딩",
-      "rankIncrement": 0
-    },
-    {
-      "rank": 4,
       "keyword": "코트",
       "rankIncrement": 0
     },
     {
+      "rank": 3,
+      "keyword": "패딩",
+      "rankIncrement": 0
+    },
+    {
+      "rank": 4,
+      "keyword": "비니",
+      "rankIncrement": 2
+    },
+    {
       "rank": 5,
-      "keyword": "후드티",
-      "rankIncrement": 1
+      "keyword": "경량패딩",
+      "rankIncrement": -1
     },
     {
       "rank": 6,
-      "keyword": "비니",
-      "rankIncrement": 1
+      "keyword": "후드티",
+      "rankIncrement": -1
     },
     {
       "rank": 7,
-      "keyword": "맨투맨",
-      "rankIncrement": -2
+      "keyword": "바지",
+      "rankIncrement": 0
     },
     {
       "rank": 8,
-      "keyword": "어그",
+      "keyword": "무스탕",
       "rankIncrement": 0
     },
     {
       "rank": 9,
-      "keyword": "바지",
-      "rankIncrement": 1
+      "keyword": "맨투맨",
+      "rankIncrement": 0
     },
     {
       "rank": 10,
-      "keyword": "후드집업",
+      "keyword": "가방",
       "rankIncrement": 1
     }
   ],
   "rising": [
     {
       "rank": 1,
-      "keyword": "매든",
-      "rankIncrement": 128
-    },
-    {
-      "rank": 2,
-      "keyword": "플리스 팬츠",
-      "rankIncrement": 136
-    },
-    {
-      "rank": 3,
-      "keyword": "남자 코트",
-      "rankIncrement": 115
-    },
-    {
-      "rank": 4,
-      "keyword": "쿠션",
-      "rankIncrement": 145
-    },
-    {
-      "rank": 5,
-      "keyword": "아디다스 패딩",
-      "rankIncrement": 134
-    },
-    {
-      "rank": 6,
-      "keyword": "후아유",
-      "rankIncrement": 222
-    },
-    {
-      "rank": 7,
-      "keyword": "츄리닝",
-      "rankIncrement": 125
-    },
-    {
-      "rank": 8,
-      "keyword": "로브",
+      "keyword": "수아레",
       "rankIncrement": 111
     },
     {
+      "rank": 2,
+      "keyword": "쿠션",
+      "rankIncrement": 129
+    },
+    {
+      "rank": 3,
+      "keyword": "해링턴자켓",
+      "rankIncrement": 100
+    },
+    {
+      "rank": 4,
+      "keyword": "야구 유니폼",
+      "rankIncrement": 135
+    },
+    {
+      "rank": 5,
+      "keyword": "속옷",
+      "rankIncrement": 102
+    },
+    {
+      "rank": 6,
+      "keyword": "방한화",
+      "rankIncrement": 114
+    },
+    {
+      "rank": 7,
+      "keyword": "나이키 에어포스",
+      "rankIncrement": 130
+    },
+    {
+      "rank": 8,
+      "keyword": "엠엘비",
+      "rankIncrement": 283
+    },
+    {
       "rank": 9,
-      "keyword": "와이드 팬츠",
-      "rankIncrement": 112
+      "keyword": "선크림",
+      "rankIncrement": 668
     },
     {
       "rank": 10,
-      "keyword": "반폴라",
-      "rankIncrement": 132
+      "keyword": "브라",
+      "rankIncrement": 146
     }
   ]
 }
