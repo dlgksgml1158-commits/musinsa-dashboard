@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T11:01:36.927201+00:00",
+  "updatedAt": "2026-12-16T15:06:20.530313+00:00",
   "popular": [
     {
       "rank": 1,
@@ -13,95 +13,95 @@
     },
     {
       "rank": 3,
-      "keyword": "코트",
-      "rankIncrement": 1
-    },
-    {
-      "rank": 4,
-      "keyword": "경량패딩",
-      "rankIncrement": -1
-    },
-    {
-      "rank": 5,
       "keyword": "후드티",
       "rankIncrement": 0
     },
     {
-      "rank": 6,
-      "keyword": "비니",
+      "rank": 4,
+      "keyword": "코트",
       "rankIncrement": 0
     },
     {
-      "rank": 7,
+      "rank": 5,
+      "keyword": "경량패딩",
+      "rankIncrement": 0
+    },
+    {
+      "rank": 6,
       "keyword": "맨투맨",
       "rankIncrement": 0
     },
     {
-      "rank": 8,
+      "rank": 7,
       "keyword": "바지",
-      "rankIncrement": 0
+      "rankIncrement": 1
+    },
+    {
+      "rank": 8,
+      "keyword": "무스탕",
+      "rankIncrement": -1
     },
     {
       "rank": 9,
-      "keyword": "무스탕",
-      "rankIncrement": 1
+      "keyword": "비니",
+      "rankIncrement": 0
     },
     {
       "rank": 10,
-      "keyword": "후드집업",
-      "rankIncrement": 1
+      "keyword": "어그",
+      "rankIncrement": 0
     }
   ],
   "rising": [
     {
       "rank": 1,
-      "keyword": "하프집업",
-      "rankIncrement": 200
+      "keyword": "커플링",
+      "rankIncrement": 151
     },
     {
       "rank": 2,
-      "keyword": "코이세이오",
-      "rankIncrement": 176
+      "keyword": "헤어밴드",
+      "rankIncrement": 116
     },
     {
       "rank": 3,
-      "keyword": "겨울 자켓",
-      "rankIncrement": 152
+      "keyword": "스타킹",
+      "rankIncrement": 211
     },
     {
       "rank": 4,
-      "keyword": "떡볶이코트",
-      "rankIncrement": 104
+      "keyword": "캐시미어 머플러",
+      "rankIncrement": 144
     },
     {
       "rank": 5,
-      "keyword": "무신사 해리포터",
-      "rankIncrement": 106
+      "keyword": "허그유어스킨",
+      "rankIncrement": 199
     },
     {
       "rank": 6,
-      "keyword": "와이드 팬츠",
-      "rankIncrement": 164
+      "keyword": "폴로 니트",
+      "rankIncrement": 111
     },
     {
       "rank": 7,
-      "keyword": "스트레이트 데님",
-      "rankIncrement": 103
+      "keyword": "레이어드 니트",
+      "rankIncrement": 133
     },
     {
       "rank": 8,
-      "keyword": "흑청",
-      "rankIncrement": 274
+      "keyword": "캐시미어 코트",
+      "rankIncrement": 120
     },
     {
       "rank": 9,
-      "keyword": "파르티멘토",
-      "rankIncrement": 185
+      "keyword": "하프 코트",
+      "rankIncrement": 104
     },
     {
       "rank": 10,
-      "keyword": "컬러그램",
-      "rankIncrement": 107
+      "keyword": "리스키",
+      "rankIncrement": 143
     }
   ]
 }
