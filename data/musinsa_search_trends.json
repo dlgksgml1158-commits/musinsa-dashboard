@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T15:06:20.530313+00:00",
+  "updatedAt": "2026-12-16T19:14:52.756904+00:00",
   "popular": [
     {
       "rank": 1,
@@ -9,32 +9,32 @@
     {
       "rank": 2,
       "keyword": "패딩",
-      "rankIncrement": 0
+      "rankIncrement": 1
     },
     {
       "rank": 3,
       "keyword": "후드티",
-      "rankIncrement": 0
+      "rankIncrement": 1
     },
     {
       "rank": 4,
       "keyword": "코트",
-      "rankIncrement": 0
+      "rankIncrement": -2
     },
     {
       "rank": 5,
-      "keyword": "경량패딩",
-      "rankIncrement": 0
+      "keyword": "후드집업",
+      "rankIncrement": 1
     },
     {
       "rank": 6,
-      "keyword": "맨투맨",
-      "rankIncrement": 0
+      "keyword": "비니",
+      "rankIncrement": -1
     },
     {
       "rank": 7,
-      "keyword": "바지",
-      "rankIncrement": 1
+      "keyword": "맨투맨",
+      "rankIncrement": 2
     },
     {
       "rank": 8,
@@ -43,65 +43,65 @@
     },
     {
       "rank": 9,
-      "keyword": "비니",
-      "rankIncrement": 0
+      "keyword": "경량패딩",
+      "rankIncrement": -1
     },
     {
       "rank": 10,
-      "keyword": "어그",
+      "keyword": "바지",
       "rankIncrement": 0
     }
   ],
   "rising": [
     {
       "rank": 1,
-      "keyword": "커플링",
-      "rankIncrement": 151
+      "keyword": "가죽자켓",
+      "rankIncrement": 122
     },
     {
       "rank": 2,
-      "keyword": "헤어밴드",
-      "rankIncrement": 116
+      "keyword": "긴팔티",
+      "rankIncrement": 124
     },
     {
       "rank": 3,
-      "keyword": "스타킹",
-      "rankIncrement": 211
+      "keyword": "반바지",
+      "rankIncrement": 114
     },
     {
       "rank": 4,
-      "keyword": "캐시미어 머플러",
-      "rankIncrement": 144
+      "keyword": "스웨트팬츠",
+      "rankIncrement": 142
     },
     {
       "rank": 5,
-      "keyword": "허그유어스킨",
-      "rankIncrement": 199
+      "keyword": "파우치",
+      "rankIncrement": 178
     },
     {
       "rank": 6,
-      "keyword": "폴로 니트",
-      "rankIncrement": 111
+      "keyword": "하이큐",
+      "rankIncrement": 187
     },
     {
       "rank": 7,
-      "keyword": "레이어드 니트",
-      "rankIncrement": 133
+      "keyword": "베이프",
+      "rankIncrement": 117
     },
     {
       "rank": 8,
-      "keyword": "캐시미어 코트",
-      "rankIncrement": 120
+      "keyword": "트릴리온",
+      "rankIncrement": 187
     },
     {
       "rank": 9,
-      "keyword": "하프 코트",
-      "rankIncrement": 104
+      "keyword": "어그부츠",
+      "rankIncrement": 124
     },
     {
       "rank": 10,
-      "keyword": "리스키",
-      "rankIncrement": 143
+      "keyword": "남자 목걸이",
+      "rankIncrement": 129
     }
   ]
 }

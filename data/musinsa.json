@@ -1,6 +1,6 @@
 {
   "platform": "musinsa",
-  "updatedAt": "2026-12-16T15:05:28.007947+00:00",
+  "updatedAt": "2026-12-16T19:13:58.900501+00:00",
   "items": [
     {
       "rank": 1,
@@ -3007,8 +3007,8 @@
         "name": "ST레이어드블라우스_I6C-CBL003",
         "price": 99000,
         "originalPrice": 99000,
-        "discountRate": 78,
-        "finalPrice": 22000,
+        "discountRate": 77,
+        "finalPrice": 22890,
         "category": "001005",
         "categoryLabel": "셔츠/블라우스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260902/7230577/7230577_17883380715698_500.jpg",
@@ -3219,8 +3219,8 @@
         "name": "숄 카라 페플럼 니트_V6D-CKN011",
         "price": 119000,
         "originalPrice": 119000,
-        "discountRate": 79,
-        "finalPrice": 24900,
+        "discountRate": 78,
+        "finalPrice": 26300,
         "category": "001006",
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261116/7801960/7801960_17948100355499_500.jpg",
@@ -5172,21 +5172,6 @@
       },
       {
         "rank": 14,
-        "id": "ms-7533973",
-        "brand": "108파운드",
-        "name": "Hug Fleece Jogger Pants_Charcoal",
-        "price": 108000,
-        "originalPrice": 108000,
-        "discountRate": 43,
-        "finalPrice": 62000,
-        "category": "003003",
-        "categoryLabel": "트레이닝/조거",
-        "imgUrl": "https://image.msscdn.net/images/goods_img/20261015/7533973/7533973_17950552644838_500.jpg",
-        "productUrl": "https://www.musinsa.com/products/7533973",
-        "change": 0
-      },
-      {
-        "rank": 15,
         "id": "ms-7683256",
         "brand": "브렌슨",
         "name": "피치드 기모 조거 와이드 팬츠 ( 퍼지 블루 )",
@@ -5198,10 +5183,10 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261102/7683256/7683256_17944696613288_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7683256",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 16,
+        "rank": 15,
         "id": "ms-7805593",
         "brand": "그노크",
         "name": "커브드 와이드 플리스 팬츠[네이비]",
@@ -5213,10 +5198,10 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261116/7805593/7805593_17948309160445_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7805593",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 17,
+        "rank": 16,
         "id": "ms-7800609",
         "brand": "쏘비",
         "name": "지브라 커브드 롱팬츠 [블루]",
@@ -5228,10 +5213,10 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/prd_img/20261116/7800609/detail_7800609_17949728544518_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7800609",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 18,
+        "rank": 17,
         "id": "ms-7811688",
         "brand": "아디다스",
         "name": "퓨처 아이콘 3-스트라이프 오픈헴 팬츠 IN9474",
@@ -5243,10 +5228,10 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261117/7811688/7811688_17949837045211_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7811688",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 19,
+        "rank": 18,
         "id": "ms-7798136",
         "brand": "더그린랩",
         "name": "레오파드 오비 밴드 팬츠 [카키 브라운]",
@@ -5258,10 +5243,10 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261116/7798136/7798136_17948065897415_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7798136",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 20,
+        "rank": 19,
         "id": "ms-7850093",
         "brand": "칠에이피티",
         "name": "폴라폴리스조거팬츠(4color)",
@@ -5273,10 +5258,10 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261119/7850093/7850093_17950564144106_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7850093",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 21,
+        "rank": 20,
         "id": "ms-7683204",
         "brand": "브렌슨",
         "name": "피치드 기모 조거 와이드 팬츠 ( 클라우드 네이비 )",
@@ -5288,10 +5273,10 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261102/7683204/7683204_17944737794897_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7683204",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 22,
+        "rank": 21,
         "id": "ms-7879203",
         "brand": "크레드먼스",
         "name": "[기모VER.] 숏/롱 볼륨 파라슈트 카고 팬츠",
@@ -5303,10 +5288,10 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261124/7879203/7879203_17955124208935_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7879203",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 23,
+        "rank": 22,
         "id": "ms-7697230",
         "brand": "슬릭글로우",
         "name": "백 포켓 플리스 스웨트 팬츠[퍼플]",
@@ -5318,10 +5303,10 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261103/7697230/7697230_17951564115152_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7697230",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 24,
+        "rank": 23,
         "id": "ms-7824806",
         "brand": "아디다스",
         "name": "댄스 스포츠 우븐 바나나 팬츠 - 블랙 / LE8844",
@@ -5333,10 +5318,10 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261118/7824806/7824806_17951511341237_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7824806",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 25,
+        "rank": 24,
         "id": "ms-7378924",
         "brand": "오우앗",
         "name": "로고패치 와이드 스트링 팬츠 (MELANGE GRAY)",
@@ -5348,10 +5333,10 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260921/7378924/7378924_17899650061974_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7378924",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 26,
+        "rank": 25,
         "id": "ms-7682724",
         "brand": "오헤시오",
         "name": "CHECK FLEECE WIDE BANDING PANTS, BLUE CHECK",
@@ -5363,10 +5348,10 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261102/7682724/7682724_17949095377479_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7682724",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 27,
+        "rank": 26,
         "id": "ms-7653156",
         "brand": "에이치덱스",
         "name": "웜 클라우드 플리스 데일리 팬츠 W (Storm Navy)",
@@ -5378,10 +5363,10 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261029/7653156/7653156_17950731142610_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7653156",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 28,
+        "rank": 27,
         "id": "ms-7895996",
         "brand": "피아네르",
         "name": "기모 나일론 카고 파라슈트 팬츠 (블랙)",
@@ -5393,10 +5378,10 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261126/7895996/7895996_17956742731862_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7895996",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 29,
+        "rank": 28,
         "id": "ms-7768042",
         "brand": "아캄",
         "name": "Fleece Slim Flare Cargo Pants (Black)",
@@ -5408,10 +5393,10 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261111/7768042/7768042_17949117006501_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7768042",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 30,
+        "rank": 29,
         "id": "ms-7821248",
         "brand": "카미로루아",
         "name": "스카 와이드팬츠_그레이",
@@ -5423,7 +5408,22 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261118/7821248/7821248_17949689532578_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7821248",
-        "change": 0
+        "change": 1
+      },
+      {
+        "rank": 30,
+        "id": "ms-7806186",
+        "brand": "그노크",
+        "name": "커브드 와이드 플리스 팬츠[차콜]",
+        "price": 69000,
+        "originalPrice": 69000,
+        "discountRate": 45,
+        "finalPrice": 37950,
+        "category": "003003",
+        "categoryLabel": "트레이닝/조거",
+        "imgUrl": "https://image.msscdn.net/images/goods_img/20261116/7806186/7806186_17948360683423_500.jpg",
+        "productUrl": "https://www.musinsa.com/products/7806186",
+        "change": "NEW"
       }
     ],
     "003005": [
@@ -5569,8 +5569,8 @@
         "name": "소프트 기모 핀턱 숏 팬츠_S6DPT001C",
         "price": 59000,
         "originalPrice": 59000,
-        "discountRate": 66,
-        "finalPrice": 19900,
+        "discountRate": 63,
+        "finalPrice": 21900,
         "category": "003005",
         "categoryLabel": "반바지",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261016/7539801/7539801_17936115902601_500.jpg",
@@ -5917,14 +5917,14 @@
     },
     "001005": {
       "label": "셔츠/블라우스",
-      "avg": 54660,
+      "avg": 54689,
       "min": 11900,
       "max": 170100,
       "count": 30
     },
     "001006": {
       "label": "니트/스웨터",
-      "avg": 54497,
+      "avg": 54544,
       "min": 16120,
       "max": 138000,
       "count": 30
@@ -5952,14 +5952,14 @@
     },
     "003003": {
       "label": "트레이닝/조거",
-      "avg": 48181,
+      "avg": 47380,
       "min": 15330,
       "max": 127980,
       "count": 30
     },
     "003005": {
       "label": "반바지",
-      "avg": 48766,
+      "avg": 48832,
       "min": 9000,
       "max": 159600,
       "count": 30
