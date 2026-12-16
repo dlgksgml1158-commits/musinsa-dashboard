@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T04:01:30.566992+00:00",
+  "updatedAt": "2026-12-16T06:23:21.727819+00:00",
   "popular": [
     {
       "rank": 1,
@@ -13,12 +13,12 @@
     },
     {
       "rank": 3,
-      "keyword": "경량패딩",
+      "keyword": "코트",
       "rankIncrement": 0
     },
     {
       "rank": 4,
-      "keyword": "코트",
+      "keyword": "경량패딩",
       "rankIncrement": 0
     },
     {
@@ -28,18 +28,18 @@
     },
     {
       "rank": 6,
-      "keyword": "비니",
-      "rankIncrement": 0
-    },
-    {
-      "rank": 7,
       "keyword": "후드티",
       "rankIncrement": 0
     },
     {
+      "rank": 7,
+      "keyword": "비니",
+      "rankIncrement": 1
+    },
+    {
       "rank": 8,
       "keyword": "맨투맨",
-      "rankIncrement": 0
+      "rankIncrement": -1
     },
     {
       "rank": 9,
@@ -48,60 +48,60 @@
     },
     {
       "rank": 10,
-      "keyword": "후리스",
-      "rankIncrement": 3
+      "keyword": "무스탕",
+      "rankIncrement": 2
     }
   ],
   "rising": [
     {
       "rank": 1,
-      "keyword": "노스페이스 경량패딩",
-      "rankIncrement": 103
+      "keyword": "데우스 엑스 마키나",
+      "rankIncrement": 116
     },
     {
       "rank": 2,
-      "keyword": "카고팬츠",
-      "rankIncrement": 123
-    },
-    {
-      "rank": 3,
-      "keyword": "코듀로이",
-      "rankIncrement": 141
-    },
-    {
-      "rank": 4,
-      "keyword": "롱부츠",
-      "rankIncrement": 103
-    },
-    {
-      "rank": 5,
-      "keyword": "토마스모어",
-      "rankIncrement": 125
-    },
-    {
-      "rank": 6,
-      "keyword": "하객룩",
-      "rankIncrement": 100
-    },
-    {
-      "rank": 7,
-      "keyword": "쿨탠다드 크루넥 언더셔츠",
+      "keyword": "데님",
       "rankIncrement": 101
     },
     {
+      "rank": 3,
+      "keyword": "남자 무스탕",
+      "rankIncrement": 105
+    },
+    {
+      "rank": 4,
+      "keyword": "베이프",
+      "rankIncrement": 107
+    },
+    {
+      "rank": 5,
+      "keyword": "남자 바지",
+      "rankIncrement": 204
+    },
+    {
+      "rank": 6,
+      "keyword": "러닝화",
+      "rankIncrement": 187
+    },
+    {
+      "rank": 7,
+      "keyword": "로맨틱무브",
+      "rankIncrement": 257
+    },
+    {
       "rank": 8,
-      "keyword": "바디워시",
-      "rankIncrement": 139
+      "keyword": "워커",
+      "rankIncrement": 108
     },
     {
       "rank": 9,
-      "keyword": "뉴발란스 패딩",
+      "keyword": "선글라스",
       "rankIncrement": 153
     },
     {
       "rank": 10,
-      "keyword": "홀리카홀리카",
-      "rankIncrement": 159
+      "keyword": "귀걸이",
+      "rankIncrement": 110
     }
   ]
 }
