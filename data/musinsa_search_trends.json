@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T06:23:21.727819+00:00",
+  "updatedAt": "2026-12-16T11:01:36.927201+00:00",
   "popular": [
     {
       "rank": 1,
@@ -14,94 +14,94 @@
     {
       "rank": 3,
       "keyword": "코트",
-      "rankIncrement": 0
+      "rankIncrement": 1
     },
     {
       "rank": 4,
       "keyword": "경량패딩",
-      "rankIncrement": 0
+      "rankIncrement": -1
     },
     {
       "rank": 5,
-      "keyword": "어그",
-      "rankIncrement": 0
-    },
-    {
-      "rank": 6,
       "keyword": "후드티",
       "rankIncrement": 0
     },
     {
-      "rank": 7,
+      "rank": 6,
       "keyword": "비니",
-      "rankIncrement": 1
-    },
-    {
-      "rank": 8,
-      "keyword": "맨투맨",
-      "rankIncrement": -1
-    },
-    {
-      "rank": 9,
-      "keyword": "무신사 스탠다드",
       "rankIncrement": 0
     },
     {
-      "rank": 10,
+      "rank": 7,
+      "keyword": "맨투맨",
+      "rankIncrement": 0
+    },
+    {
+      "rank": 8,
+      "keyword": "바지",
+      "rankIncrement": 0
+    },
+    {
+      "rank": 9,
       "keyword": "무스탕",
-      "rankIncrement": 2
+      "rankIncrement": 1
+    },
+    {
+      "rank": 10,
+      "keyword": "후드집업",
+      "rankIncrement": 1
     }
   ],
   "rising": [
     {
       "rank": 1,
-      "keyword": "데우스 엑스 마키나",
-      "rankIncrement": 116
+      "keyword": "하프집업",
+      "rankIncrement": 200
     },
     {
       "rank": 2,
-      "keyword": "데님",
-      "rankIncrement": 101
+      "keyword": "코이세이오",
+      "rankIncrement": 176
     },
     {
       "rank": 3,
-      "keyword": "남자 무스탕",
-      "rankIncrement": 105
+      "keyword": "겨울 자켓",
+      "rankIncrement": 152
     },
     {
       "rank": 4,
-      "keyword": "베이프",
-      "rankIncrement": 107
+      "keyword": "떡볶이코트",
+      "rankIncrement": 104
     },
     {
       "rank": 5,
-      "keyword": "남자 바지",
-      "rankIncrement": 204
+      "keyword": "무신사 해리포터",
+      "rankIncrement": 106
     },
     {
       "rank": 6,
-      "keyword": "러닝화",
-      "rankIncrement": 187
+      "keyword": "와이드 팬츠",
+      "rankIncrement": 164
     },
     {
       "rank": 7,
-      "keyword": "로맨틱무브",
-      "rankIncrement": 257
+      "keyword": "스트레이트 데님",
+      "rankIncrement": 103
     },
     {
       "rank": 8,
-      "keyword": "워커",
-      "rankIncrement": 108
+      "keyword": "흑청",
+      "rankIncrement": 274
     },
     {
       "rank": 9,
-      "keyword": "선글라스",
-      "rankIncrement": 153
+      "keyword": "파르티멘토",
+      "rankIncrement": 185
     },
     {
       "rank": 10,
-      "keyword": "귀걸이",
-      "rankIncrement": 110
+      "keyword": "컬러그램",
+      "rankIncrement": 107
     }
   ]
 }
