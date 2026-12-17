@@ -1,107 +1,107 @@
 {
-  "updatedAt": "2026-12-17T04:42:45.398021+00:00",
+  "updatedAt": "2026-12-17T10:47:43.004731+00:00",
   "popular": [
     {
       "rank": 1,
-      "keyword": "해리포터",
-      "rankIncrement": 0
-    },
-    {
-      "rank": 2,
       "keyword": "니트",
       "rankIncrement": 0
     },
     {
-      "rank": 3,
+      "rank": 2,
       "keyword": "패딩",
       "rankIncrement": 0
     },
     {
-      "rank": 4,
+      "rank": 3,
       "keyword": "경량패딩",
       "rankIncrement": 0
     },
     {
-      "rank": 5,
-      "keyword": "아디다스",
-      "rankIncrement": 2
-    },
-    {
-      "rank": 6,
+      "rank": 4,
       "keyword": "코트",
       "rankIncrement": 0
     },
     {
+      "rank": 5,
+      "keyword": "후드티",
+      "rankIncrement": 1
+    },
+    {
+      "rank": 6,
+      "keyword": "비니",
+      "rankIncrement": -1
+    },
+    {
       "rank": 7,
       "keyword": "어그",
-      "rankIncrement": -2
+      "rankIncrement": 1
     },
     {
       "rank": 8,
-      "keyword": "비니",
+      "keyword": "맨투맨",
       "rankIncrement": 1
     },
     {
       "rank": 9,
-      "keyword": "무스탕",
-      "rankIncrement": -1
+      "keyword": "바지",
+      "rankIncrement": 2
     },
     {
       "rank": 10,
-      "keyword": "무신사 스탠다드",
+      "keyword": "무스탕",
       "rankIncrement": 0
     }
   ],
   "rising": [
     {
       "rank": 1,
-      "keyword": "팔찌",
-      "rankIncrement": 107
+      "keyword": "헤어밴드",
+      "rankIncrement": 221
     },
     {
       "rank": 2,
-      "keyword": "락케이크",
-      "rankIncrement": 144
+      "keyword": "귀걸이",
+      "rankIncrement": 107
     },
     {
       "rank": 3,
-      "keyword": "워커",
-      "rankIncrement": 167
+      "keyword": "크리스마스",
+      "rankIncrement": 192
     },
     {
       "rank": 4,
-      "keyword": "트릴리온",
-      "rankIncrement": 124
+      "keyword": "스니커즈",
+      "rankIncrement": 116
     },
     {
       "rank": 5,
-      "keyword": "아디다스 운동화",
-      "rankIncrement": 125
+      "keyword": "털신발",
+      "rankIncrement": 115
     },
     {
       "rank": 6,
-      "keyword": "일리윤",
-      "rankIncrement": 139
+      "keyword": "후브스",
+      "rankIncrement": 175
     },
     {
       "rank": 7,
-      "keyword": "버건디 니트",
-      "rankIncrement": 263
+      "keyword": "러닝",
+      "rankIncrement": 147
     },
     {
       "rank": 8,
-      "keyword": "더플백",
-      "rankIncrement": 128
+      "keyword": "구스다운",
+      "rankIncrement": 234
     },
     {
       "rank": 9,
-      "keyword": "캐시미어 코트",
-      "rankIncrement": 134
+      "keyword": "마뗑킴 가방",
+      "rankIncrement": 115
     },
     {
       "rank": 10,
-      "keyword": "하이넥 코트",
-      "rankIncrement": 118
+      "keyword": "노스페이스 눕시",
+      "rankIncrement": 145
     }
   ]
 }
