@@ -1,6 +1,6 @@
 {
   "platform": "musinsa_male",
-  "updatedAt": "2026-12-18T10:20:25.910507+00:00",
+  "updatedAt": "2026-12-18T15:30:03.479762+00:00",
   "items": [
     {
       "rank": 1,
@@ -1139,8 +1139,8 @@
         "name": "남성 써모쉴드 폴라텍 알파 90 후드 집업 티셔츠#1_DC",
         "price": 179000,
         "originalPrice": 179000,
-        "discountRate": 20,
-        "finalPrice": 142710,
+        "discountRate": 15,
+        "finalPrice": 152200,
         "category": "001002",
         "categoryLabel": "긴소매 티셔츠",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261012/7491340/7491340_17917843953726_500.jpg",
@@ -1571,21 +1571,6 @@
       },
       {
         "rank": 15,
-        "id": "ms-7851835",
-        "brand": "뉴발란스",
-        "name": "NBNCG41073 / UNI 에센셜 래글런 기모 맨투맨 (M/GRAY)",
-        "price": 89900,
-        "originalPrice": 89900,
-        "discountRate": 0,
-        "finalPrice": 89900,
-        "category": "001003",
-        "categoryLabel": "맨투맨/스웨트",
-        "imgUrl": "https://image.msscdn.net/images/goods_img/20261119/7851835/7851835_17950664805242_500.jpg",
-        "productUrl": "https://www.musinsa.com/products/7851835",
-        "change": 0
-      },
-      {
-        "rank": 16,
         "id": "ms-3790783",
         "brand": "코드그라피",
         "name": "CGP 배색 스포티 오버핏 맨투맨_3color",
@@ -1597,10 +1582,10 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20240111/3790783/3790783_17173805851272_500.jpg",
         "productUrl": "https://www.musinsa.com/products/3790783",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 17,
+        "rank": 16,
         "id": "ms-5320759",
         "brand": "커버낫",
         "name": "아치로고 하프집업 맨투맨 Cream",
@@ -1612,10 +1597,10 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20250813/5320759/5320759_17906589756659_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5320759",
-        "change": "NEW"
+        "change": 1
       },
       {
-        "rank": 18,
+        "rank": 17,
         "id": "ms-6929346",
         "brand": "아디다스",
         "name": "트레포일 에센셜 크루 스웨트셔츠 JW3525",
@@ -1627,10 +1612,10 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260727/6929346/6929346_17852204593084_500.jpg",
         "productUrl": "https://www.musinsa.com/products/6929346",
-        "change": -1
+        "change": 1
       },
       {
-        "rank": 19,
+        "rank": 18,
         "id": "ms-5659626",
         "brand": "오리지널데이",
         "name": "시그니처 1992 오버핏 쭈리 맨투맨 긴팔 티셔츠 5Color",
@@ -1642,10 +1627,10 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20251029/5659626/5659626_17954992080494_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5659626",
-        "change": -1
+        "change": 1
       },
       {
-        "rank": 20,
+        "rank": 19,
         "id": "ms-5967737",
         "brand": "올어바웃뉴",
         "name": "로고 크랙 맨투맨 블랙 ANA1TM32ABK",
@@ -1657,10 +1642,10 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260202/5967737/5967737_17700090448277_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5967737",
-        "change": -1
+        "change": 1
       },
       {
-        "rank": 21,
+        "rank": 20,
         "id": "ms-7708105",
         "brand": "유니온스튜디오",
         "name": "[헤비기모] 로프트 세미크롭 루즈핏 기모 스웨트 하프집업 ( 멜란지 )",
@@ -1672,10 +1657,10 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261104/7708105/7708105_17951526886275_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7708105",
-        "change": -1
+        "change": 1
       },
       {
-        "rank": 22,
+        "rank": 21,
         "id": "ms-6967042",
         "brand": "어프레쉬",
         "name": "[2PACK] 와플 플리스 스냅 풀오버_4color",
@@ -1687,10 +1672,10 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260731/6967042/6967042_17969622535252_500.jpg",
         "productUrl": "https://www.musinsa.com/products/6967042",
-        "change": -1
+        "change": 1
       },
       {
-        "rank": 23,
+        "rank": 22,
         "id": "ms-7822758",
         "brand": "아디다스",
         "name": "에센셜 엠브로이더드 스몰 로고 스웨트셔츠 GK9118",
@@ -1702,10 +1687,10 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261118/7822758/7822758_17949847161852_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7822758",
-        "change": -1
+        "change": 1
       },
       {
-        "rank": 24,
+        "rank": 23,
         "id": "ms-4374941",
         "brand": "엘엠씨",
         "name": "NYLON CURVED DART CREWNECK khaki",
@@ -1717,10 +1702,10 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20240827/4374941/4374941_17247387472205_500.jpg",
         "productUrl": "https://www.musinsa.com/products/4374941",
-        "change": -1
+        "change": 1
       },
       {
-        "rank": 25,
+        "rank": 24,
         "id": "ms-7391598",
         "brand": "노티카",
         "name": "오션 토템 스웨트셔츠(기모)(4colors) NSW6096",
@@ -1732,10 +1717,10 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/prd_img/20260922/7391598/detail_7391598_17907274411197_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7391598",
-        "change": -1
+        "change": 1
       },
       {
-        "rank": 26,
+        "rank": 25,
         "id": "ms-4385261",
         "brand": "아메스 월드와이드",
         "name": "BASIC LOGO SWEATSHIRT NAVY",
@@ -1747,10 +1732,10 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20240829/4385261/4385261_17470326541455_500.jpg",
         "productUrl": "https://www.musinsa.com/products/4385261",
-        "change": -1
+        "change": 1
       },
       {
-        "rank": 27,
+        "rank": 26,
         "id": "ms-2846099",
         "brand": "퍼스텝",
         "name": "노마드 투톤 카라 맨투맨 검정 HYMT4526",
@@ -1762,10 +1747,10 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20221007/2846099/2846099_2_500.jpg",
         "productUrl": "https://www.musinsa.com/products/2846099",
-        "change": -1
+        "change": 1
       },
       {
-        "rank": 28,
+        "rank": 27,
         "id": "ms-3848432",
         "brand": "후아유",
         "name": "Steve Sweatshirt / WHMWG4921U",
@@ -1777,10 +1762,10 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20240206/3848432/3848432_17906616487763_500.jpg",
         "productUrl": "https://www.musinsa.com/products/3848432",
-        "change": -1
+        "change": 1
       },
       {
-        "rank": 29,
+        "rank": 28,
         "id": "ms-3766838",
         "brand": "엘엠씨",
         "name": "OVERDYED DINO SWEATSHIRT charcoal",
@@ -1792,10 +1777,10 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20231226/3766838/3766838_17059848689755_500.jpg",
         "productUrl": "https://www.musinsa.com/products/3766838",
-        "change": -1
+        "change": 1
       },
       {
-        "rank": 30,
+        "rank": 29,
         "id": "ms-7366138",
         "brand": "오클리",
         "name": "엣지 포스 쿼터 집 스웻셔츠",
@@ -1807,7 +1792,22 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260918/7366138/7366138_17945465267299_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7366138",
-        "change": -1
+        "change": 1
+      },
+      {
+        "rank": 30,
+        "id": "ms-6884728",
+        "brand": "코드그라피",
+        "name": "플리스 스냅 하프넥 롱슬리브-차콜",
+        "price": 69000,
+        "originalPrice": 69000,
+        "discountRate": 30,
+        "finalPrice": 48300,
+        "category": "001003",
+        "categoryLabel": "맨투맨/스웨트",
+        "imgUrl": "https://image.msscdn.net/images/goods_img/20260721/6884728/6884728_17853747969659_500.jpg",
+        "productUrl": "https://www.musinsa.com/products/6884728",
+        "change": "NEW"
       }
     ],
     "001004": [
@@ -1963,21 +1963,6 @@
       },
       {
         "rank": 11,
-        "id": "ms-4468519",
-        "brand": "챔피온",
-        "name": "유틸리티 우븐 믹스 후드 티셔츠 Charcoal Grey",
-        "price": 129000,
-        "originalPrice": 129000,
-        "discountRate": 76,
-        "finalPrice": 30900,
-        "category": "001004",
-        "categoryLabel": "후드 티셔츠",
-        "imgUrl": "https://image.msscdn.net/images/goods_img/20240926/4468519/4468519_17471137457622_500.jpg",
-        "productUrl": "https://www.musinsa.com/products/4468519",
-        "change": 0
-      },
-      {
-        "rank": 12,
         "id": "ms-7588274",
         "brand": "뉴에라",
         "name": "AP ORBR HOOD ZIP UP FT63 NAV",
@@ -1989,10 +1974,10 @@
         "categoryLabel": "후드 티셔츠",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261022/7588274/7588274_17943762069544_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7588274",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 13,
+        "rank": 12,
         "id": "ms-7762127",
         "brand": "나이키",
         "name": "ACG 써마 핏 플리스 풀오버 후디 M - 그리드아이언:서밋 화이트 / DZ3393-013",
@@ -2004,10 +1989,10 @@
         "categoryLabel": "후드 티셔츠",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261111/7762127/7762127_17944507508069_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7762127",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 14,
+        "rank": 13,
         "id": "ms-3675284",
         "brand": "라이크더모스트",
         "name": "소프트 LTMT 오버 후디 (블루)",
@@ -2019,10 +2004,10 @@
         "categoryLabel": "후드 티셔츠",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20231101/3675284/3675284_17929770092314_500.jpg",
         "productUrl": "https://www.musinsa.com/products/3675284",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 15,
+        "rank": 14,
         "id": "ms-2099882",
         "brand": "트래블",
         "name": "미시간 울버린 피그먼트 후드티 블랙 차콜",
@@ -2034,10 +2019,10 @@
         "categoryLabel": "후드 티셔츠",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20210831/2099882/2099882_17310466273448_500.jpg",
         "productUrl": "https://www.musinsa.com/products/2099882",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 16,
+        "rank": 15,
         "id": "ms-4385282",
         "brand": "아메스 월드와이드",
         "name": "BASIC LOGO HOODIE NAVY",
@@ -2049,10 +2034,10 @@
         "categoryLabel": "후드 티셔츠",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20240829/4385282/4385282_17720841345739_500.jpg",
         "productUrl": "https://www.musinsa.com/products/4385282",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 17,
+        "rank": 16,
         "id": "ms-5892109",
         "brand": "아웃스탠딩",
         "name": "[LOONEY TUNES] HOOD SWEAT(BEEP BEEP)_3%MELANGE GRAY",
@@ -2064,10 +2049,10 @@
         "categoryLabel": "후드 티셔츠",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260114/5892109/5892109_17697436674529_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5892109",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 18,
+        "rank": 17,
         "id": "ms-6967368",
         "brand": "어프레쉬",
         "name": "[2PACK] 와플 플리스 루즈핏 후드티셔츠_4color",
@@ -2079,10 +2064,10 @@
         "categoryLabel": "후드 티셔츠",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260731/6967368/6967368_17969620925259_500.jpg",
         "productUrl": "https://www.musinsa.com/products/6967368",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 19,
+        "rank": 18,
         "id": "ms-7937386",
         "brand": "고리",
         "name": "스몰포켓 바라클라바 후드티 (멜란지 차콜)",
@@ -2094,10 +2079,10 @@
         "categoryLabel": "후드 티셔츠",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261202/7937386/7937386_17961831395941_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7937386",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 20,
+        "rank": 19,
         "id": "ms-4680896",
         "brand": "유니폼브릿지",
         "name": "UBC basic sweat hoodie 8% melange grey",
@@ -2109,10 +2094,10 @@
         "categoryLabel": "후드 티셔츠",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20241226/4680896/4680896_17351776517657_500.jpg",
         "productUrl": "https://www.musinsa.com/products/4680896",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 21,
+        "rank": 20,
         "id": "ms-3480948",
         "brand": "챔피온",
         "name": "스트레치 인터락 후드 티셔츠 Black",
@@ -2124,10 +2109,10 @@
         "categoryLabel": "후드 티셔츠",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20230821/3480948/3480948_17466005598721_500.jpg",
         "productUrl": "https://www.musinsa.com/products/3480948",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 22,
+        "rank": 21,
         "id": "ms-4733151",
         "brand": "퍼스텝",
         "name": "시티 카고 헤비웨이트 후드 그레이 SMHD4683",
@@ -2139,10 +2124,10 @@
         "categoryLabel": "후드 티셔츠",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20250121/4733151/4733151_17374357592175_500.jpg",
         "productUrl": "https://www.musinsa.com/products/4733151",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 23,
+        "rank": 22,
         "id": "ms-7172726",
         "brand": "스켈리웩",
         "name": "폴라 플리스 버튼 후디[블루]",
@@ -2154,10 +2139,10 @@
         "categoryLabel": "후드 티셔츠",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260826/7172726/7172726_17944478269476_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7172726",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 24,
+        "rank": 23,
         "id": "ms-3648557",
         "brand": "라이크더모스트",
         "name": "화이트 리나모스트2 기모 오버 후디 3colors",
@@ -2169,10 +2154,10 @@
         "categoryLabel": "후드 티셔츠",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20231023/3648557/3648557_17929868251037_500.jpg",
         "productUrl": "https://www.musinsa.com/products/3648557",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 25,
+        "rank": 24,
         "id": "ms-5866784",
         "brand": "트릴리온",
         "name": "와플 배색 헨리넥 후디_네이비",
@@ -2184,10 +2169,10 @@
         "categoryLabel": "후드 티셔츠",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260102/5866784/5866784_17677715888779_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5866784",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 26,
+        "rank": 25,
         "id": "ms-2766779",
         "brand": "어나더 아카이브",
         "name": "에센셜 시그니쳐 자수 후드티_그레이",
@@ -2199,10 +2184,10 @@
         "categoryLabel": "후드 티셔츠",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20220902/2766779/2766779_1_500.jpg",
         "productUrl": "https://www.musinsa.com/products/2766779",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 27,
+        "rank": 26,
         "id": "ms-6884715",
         "brand": "코드그라피",
         "name": "CGP 아치 로고 후디-멜란지 그레이",
@@ -2214,10 +2199,10 @@
         "categoryLabel": "후드 티셔츠",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260721/6884715/6884715_17889303316394_500.jpg",
         "productUrl": "https://www.musinsa.com/products/6884715",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 28,
+        "rank": 27,
         "id": "ms-3751645",
         "brand": "아스트랄 프로젝션",
         "name": "에이피 스튜디오 고스트 레터링 오버핏 와이드 숄더 후디_네이비",
@@ -2229,10 +2214,10 @@
         "categoryLabel": "후드 티셔츠",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20231211/3751645/3751645_17022714662644_500.jpg",
         "productUrl": "https://www.musinsa.com/products/3751645",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 29,
+        "rank": 28,
         "id": "ms-5468782",
         "brand": "디스이즈네버댓",
         "name": "Checkerboard Logo Hoodie Heather Grey",
@@ -2244,10 +2229,10 @@
         "categoryLabel": "후드 티셔츠",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20250916/5468782/5468782_17587691021830_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5468782",
-        "change": 0
+        "change": 1
       },
       {
-        "rank": 30,
+        "rank": 29,
         "id": "ms-7357446",
         "brand": "메인부스",
         "name": "Grain Hooded Sweater(KHAKI)",
@@ -2259,7 +2244,22 @@
         "categoryLabel": "후드 티셔츠",
         "imgUrl": "https://image.msscdn.net/images/prd_img/20260917/7357446/detail_7357446_17900594481423_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7357446",
-        "change": 0
+        "change": 1
+      },
+      {
+        "rank": 30,
+        "id": "ms-3401107",
+        "brand": "챔피온",
+        "name": "후디드 스웨트셔츠 Normal Navy",
+        "price": 69000,
+        "originalPrice": 69000,
+        "discountRate": 71,
+        "finalPrice": 20000,
+        "category": "001004",
+        "categoryLabel": "후드 티셔츠",
+        "imgUrl": "https://image.msscdn.net/images/goods_img/20230710/3401107/3401107_17471924104798_500.jpg",
+        "productUrl": "https://www.musinsa.com/products/3401107",
+        "change": "NEW"
       }
     ],
     "001005": [
@@ -2561,7 +2561,7 @@
         "categoryLabel": "셔츠/블라우스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260223/6040300/6040300_17732811984104_500.jpg",
         "productUrl": "https://www.musinsa.com/products/6040300",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 21,
@@ -2576,7 +2576,7 @@
         "categoryLabel": "셔츠/블라우스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260824/7147236/7147236_17887609122277_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7147236",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 22,
@@ -2591,7 +2591,7 @@
         "categoryLabel": "셔츠/블라우스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20241202/4646253/4646253_17629290609530_500.jpg",
         "productUrl": "https://www.musinsa.com/products/4646253",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 23,
@@ -2606,7 +2606,7 @@
         "categoryLabel": "셔츠/블라우스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260917/7355363/7355363_17901315559961_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7355363",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 24,
@@ -2621,7 +2621,7 @@
         "categoryLabel": "셔츠/블라우스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260305/6086447/6086447_17726943338215_500.jpg",
         "productUrl": "https://www.musinsa.com/products/6086447",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 25,
@@ -2636,7 +2636,7 @@
         "categoryLabel": "셔츠/블라우스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260414/6307599/6307599_17767587812286_500.jpg",
         "productUrl": "https://www.musinsa.com/products/6307599",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 26,
@@ -2651,7 +2651,7 @@
         "categoryLabel": "셔츠/블라우스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260407/6270421/6270421_17851288293269_500.jpg",
         "productUrl": "https://www.musinsa.com/products/6270421",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 27,
@@ -2666,7 +2666,7 @@
         "categoryLabel": "셔츠/블라우스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260416/6324432/6324432_17764099616379_500.jpg",
         "productUrl": "https://www.musinsa.com/products/6324432",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 28,
@@ -2681,7 +2681,7 @@
         "categoryLabel": "셔츠/블라우스",
         "imgUrl": "https://image.msscdn.net/images/prd_img/20261001/7433279/detail_7433279_17972303797722_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7433279",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 29,
@@ -2696,7 +2696,7 @@
         "categoryLabel": "셔츠/블라우스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20240429/4092496/4092496_17787405239632_500.jpg",
         "productUrl": "https://www.musinsa.com/products/4092496",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 30,
@@ -2711,7 +2711,7 @@
         "categoryLabel": "셔츠/블라우스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20240910/4425073/4425073_17273390280319_500.jpg",
         "productUrl": "https://www.musinsa.com/products/4425073",
-        "change": "NEW"
+        "change": 0
       }
     ],
     "001006": [
@@ -2923,7 +2923,7 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20250818/5329438/5329438_17586045235125_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5329438",
-        "change": "NEW"
+        "change": 0
       },
       {
         "rank": 15,
@@ -2938,7 +2938,7 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20231108/3696409/3696409_17731079114420_500.jpg",
         "productUrl": "https://www.musinsa.com/products/3696409",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 16,
@@ -2953,7 +2953,7 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20240117/3801585/3801585_17950520355570_500.jpg",
         "productUrl": "https://www.musinsa.com/products/3801585",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 17,
@@ -2968,7 +2968,7 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261118/7824097/7824097_17949834116245_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7824097",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 18,
@@ -2983,7 +2983,7 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260409/6281785/6281785_17778590418479_500.jpg",
         "productUrl": "https://www.musinsa.com/products/6281785",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 19,
@@ -2998,7 +2998,7 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261030/7669826/7669826_17933465706584_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7669826",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 20,
@@ -3013,7 +3013,7 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260916/7346980/7346980_17895430127420_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7346980",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 21,
@@ -3028,7 +3028,7 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20250912/5453617/5453617_17593914818524_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5453617",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 22,
@@ -3043,7 +3043,7 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260814/7078137/7078137_17923861377949_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7078137",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 23,
@@ -3058,7 +3058,7 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20250826/5364752/5364752_17573938046263_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5364752",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 24,
@@ -3073,7 +3073,7 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20250922/5507189/5507189_17930805510127_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5507189",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 25,
@@ -3088,7 +3088,7 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20250909/5424694/5424694_17573870437643_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5424694",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 26,
@@ -3103,7 +3103,7 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261106/7727127/7727127_17974821506486_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7727127",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 27,
@@ -3118,7 +3118,7 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260811/7044887/7044887_17864153233242_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7044887",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 28,
@@ -3133,7 +3133,7 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20250909/5429880/5429880_17975552802474_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5429880",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 29,
@@ -3148,7 +3148,7 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20250821/5350647/5350647_17562764908812_500.png",
         "productUrl": "https://www.musinsa.com/products/5350647",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 30,
@@ -3163,7 +3163,7 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260827/7177801/7177801_17908291827145_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7177801",
-        "change": -1
+        "change": 0
       }
     ],
     "002": [
@@ -4249,7 +4249,7 @@
         "categoryLabel": "슬랙스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20230911/3547984/3547984_16943973062861_500.jpg",
         "productUrl": "https://www.musinsa.com/products/3547984",
-        "change": "NEW"
+        "change": 0
       },
       {
         "rank": 13,
@@ -4264,7 +4264,7 @@
         "categoryLabel": "슬랙스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20240924/4459996/4459996_17836574615468_500.jpg",
         "productUrl": "https://www.musinsa.com/products/4459996",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 14,
@@ -4279,7 +4279,7 @@
         "categoryLabel": "슬랙스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260724/6917011/6917011_17926414865191_500.jpg",
         "productUrl": "https://www.musinsa.com/products/6917011",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 15,
@@ -4294,7 +4294,7 @@
         "categoryLabel": "슬랙스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20211103/2213977/2213977_1_500.jpg",
         "productUrl": "https://www.musinsa.com/products/2213977",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 16,
@@ -4309,7 +4309,7 @@
         "categoryLabel": "슬랙스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20230316/3154648/3154648_17906462749909_500.jpg",
         "productUrl": "https://www.musinsa.com/products/3154648",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 17,
@@ -4324,7 +4324,7 @@
         "categoryLabel": "슬랙스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20250826/5362083/5362083_17561716069600_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5362083",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 18,
@@ -4339,7 +4339,7 @@
         "categoryLabel": "슬랙스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260119/5911292/5911292_17908230005411_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5911292",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 19,
@@ -4354,7 +4354,7 @@
         "categoryLabel": "슬랙스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260121/5921135/5921135_17840631428150_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5921135",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 20,
@@ -4369,7 +4369,7 @@
         "categoryLabel": "슬랙스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20220828/2748132/2748132_1_500.jpg",
         "productUrl": "https://www.musinsa.com/products/2748132",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 21,
@@ -4384,7 +4384,7 @@
         "categoryLabel": "슬랙스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20241010/4505835/4505835_17285593381956_500.jpg",
         "productUrl": "https://www.musinsa.com/products/4505835",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 22,
@@ -4399,7 +4399,7 @@
         "categoryLabel": "슬랙스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20220524/2578996/2578996_17870331293023_500.jpg",
         "productUrl": "https://www.musinsa.com/products/2578996",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 23,
@@ -4414,7 +4414,7 @@
         "categoryLabel": "슬랙스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20251013/5581353/5581353_17604221553668_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5581353",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 24,
@@ -4429,7 +4429,7 @@
         "categoryLabel": "슬랙스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20240802/4293708/4293708_17458216185632_500.jpg",
         "productUrl": "https://www.musinsa.com/products/4293708",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 25,
@@ -4444,7 +4444,7 @@
         "categoryLabel": "슬랙스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20240926/4467677/4467677_17370911115284_500.jpg",
         "productUrl": "https://www.musinsa.com/products/4467677",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 26,
@@ -4459,7 +4459,7 @@
         "categoryLabel": "슬랙스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20230828/3504234/3504234_16950232910979_500.jpg",
         "productUrl": "https://www.musinsa.com/products/3504234",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 27,
@@ -4474,7 +4474,7 @@
         "categoryLabel": "슬랙스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260824/7142828/7142828_17884951202323_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7142828",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 28,
@@ -4489,7 +4489,7 @@
         "categoryLabel": "슬랙스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20240327/3998182/3998182_17119353360959_500.jpg",
         "productUrl": "https://www.musinsa.com/products/3998182",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 29,
@@ -4504,7 +4504,7 @@
         "categoryLabel": "슬랙스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20180406/750908/750908_17917883860145_500.jpg",
         "productUrl": "https://www.musinsa.com/products/750908",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 30,
@@ -4519,7 +4519,7 @@
         "categoryLabel": "슬랙스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261016/7542931/7542931_17921353436547_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7542931",
-        "change": -1
+        "change": 0
       }
     ],
     "003003": [
@@ -5063,7 +5063,7 @@
         "categoryLabel": "반바지",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260824/7142159/7142159_17975372640622_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7142159",
-        "change": "NEW"
+        "change": 0
       },
       {
         "rank": 7,
@@ -5078,7 +5078,7 @@
         "categoryLabel": "반바지",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260409/6283761/6283761_17812244722666_500.jpg",
         "productUrl": "https://www.musinsa.com/products/6283761",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 8,
@@ -5093,7 +5093,7 @@
         "categoryLabel": "반바지",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20250217/4793691/4793691_17508117744651_500.jpg",
         "productUrl": "https://www.musinsa.com/products/4793691",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 9,
@@ -5108,7 +5108,7 @@
         "categoryLabel": "반바지",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20250317/4903285/4903285_17745902249337_500.jpg",
         "productUrl": "https://www.musinsa.com/products/4903285",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 10,
@@ -5123,7 +5123,7 @@
         "categoryLabel": "반바지",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20250415/5028601/5028601_17453006921388_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5028601",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 11,
@@ -5138,7 +5138,7 @@
         "categoryLabel": "반바지",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260317/6149000/6149000_17788188282731_500.jpg",
         "productUrl": "https://www.musinsa.com/products/6149000",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 12,
@@ -5153,7 +5153,7 @@
         "categoryLabel": "반바지",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20250630/5215342/5215342_17514711025132_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5215342",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 13,
@@ -5168,7 +5168,7 @@
         "categoryLabel": "반바지",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20220323/2439242/2439242_17905565501800_500.jpg",
         "productUrl": "https://www.musinsa.com/products/2439242",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 14,
@@ -5183,7 +5183,7 @@
         "categoryLabel": "반바지",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20250707/5229313/5229313_17519332942778_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5229313",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 15,
@@ -5198,7 +5198,7 @@
         "categoryLabel": "반바지",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20200720/1520585/1520585_16807553184930_500.jpg",
         "productUrl": "https://www.musinsa.com/products/1520585",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 16,
@@ -5213,7 +5213,7 @@
         "categoryLabel": "반바지",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260504/6417231/6417231_17778755465714_500.jpg",
         "productUrl": "https://www.musinsa.com/products/6417231",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 17,
@@ -5228,7 +5228,7 @@
         "categoryLabel": "반바지",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20250912/5449145/5449145_17691327441263_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5449145",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 18,
@@ -5243,7 +5243,7 @@
         "categoryLabel": "반바지",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20240415/4052102/4052102_17146355157011_500.jpg",
         "productUrl": "https://www.musinsa.com/products/4052102",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 19,
@@ -5258,7 +5258,7 @@
         "categoryLabel": "반바지",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260910/7299416/7299416_17890211104464_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7299416",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 20,
@@ -5273,7 +5273,7 @@
         "categoryLabel": "반바지",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20240618/4203536/4203536_17412460292171_500.jpg",
         "productUrl": "https://www.musinsa.com/products/4203536",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 21,
@@ -5288,7 +5288,7 @@
         "categoryLabel": "반바지",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20230822/3483711/3483711_17897124913105_500.jpg",
         "productUrl": "https://www.musinsa.com/products/3483711",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 22,
@@ -5303,7 +5303,7 @@
         "categoryLabel": "반바지",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260727/6932873/6932873_17851544659355_500.jpg",
         "productUrl": "https://www.musinsa.com/products/6932873",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 23,
@@ -5318,7 +5318,7 @@
         "categoryLabel": "반바지",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20250521/5136477/5136477_17805479182098_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5136477",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 24,
@@ -5333,7 +5333,7 @@
         "categoryLabel": "반바지",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20250718/5256111/5256111_17938381127905_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5256111",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 25,
@@ -5348,7 +5348,7 @@
         "categoryLabel": "반바지",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20200717/1519475/1519475_17937716785154_500.jpg",
         "productUrl": "https://www.musinsa.com/products/1519475",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 26,
@@ -5363,7 +5363,7 @@
         "categoryLabel": "반바지",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20240603/4172811/4172811_17188447540673_500.jpg",
         "productUrl": "https://www.musinsa.com/products/4172811",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 27,
@@ -5378,7 +5378,7 @@
         "categoryLabel": "반바지",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20240219/3880598/3880598_17944646271956_500.jpg",
         "productUrl": "https://www.musinsa.com/products/3880598",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 28,
@@ -5393,7 +5393,7 @@
         "categoryLabel": "반바지",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20250404/4989763/4989763_17496921703038_500.jpg",
         "productUrl": "https://www.musinsa.com/products/4989763",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 29,
@@ -5408,7 +5408,7 @@
         "categoryLabel": "반바지",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260908/7272079/7272079_17975318641234_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7272079",
-        "change": "NEW"
+        "change": 0
       },
       {
         "rank": 30,
@@ -5423,7 +5423,7 @@
         "categoryLabel": "반바지",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20240422/4072866/4072866_17142945603207_500.jpg",
         "productUrl": "https://www.musinsa.com/products/4072866",
-        "change": -2
+        "change": 0
       }
     ],
     "": [
