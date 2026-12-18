@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T15:30:52.747612+00:00",
+  "updatedAt": "2026-12-18T18:01:13.247430+00:00",
   "popular": [
     {
       "rank": 1,
@@ -28,80 +28,80 @@
     },
     {
       "rank": 6,
-      "keyword": "맨투맨",
-      "rankIncrement": 0
-    },
-    {
-      "rank": 7,
-      "keyword": "어그",
-      "rankIncrement": 3
-    },
-    {
-      "rank": 8,
-      "keyword": "바지",
-      "rankIncrement": -1
-    },
-    {
-      "rank": 9,
       "keyword": "무스탕",
       "rankIncrement": 0
     },
     {
-      "rank": 10,
+      "rank": 7,
+      "keyword": "바지",
+      "rankIncrement": 0
+    },
+    {
+      "rank": 8,
       "keyword": "경량패딩",
+      "rankIncrement": 2
+    },
+    {
+      "rank": 9,
+      "keyword": "후드집업",
+      "rankIncrement": 0
+    },
+    {
+      "rank": 10,
+      "keyword": "맨투맨",
       "rankIncrement": -2
     }
   ],
   "rising": [
     {
       "rank": 1,
-      "keyword": "반팔티",
-      "rankIncrement": 104
+      "keyword": "선글라스",
+      "rankIncrement": 117
     },
     {
       "rank": 2,
-      "keyword": "일리고",
-      "rankIncrement": 122
+      "keyword": "레그워머",
+      "rankIncrement": 112
     },
     {
       "rank": 3,
-      "keyword": "나이키 패딩",
-      "rankIncrement": 186
+      "keyword": "버건디",
+      "rankIncrement": 131
     },
     {
       "rank": 4,
-      "keyword": "귀마개",
-      "rankIncrement": 139
+      "keyword": "크롭 후드집업",
+      "rankIncrement": 203
     },
     {
       "rank": 5,
-      "keyword": "미니백",
-      "rankIncrement": 148
+      "keyword": "플레어업",
+      "rankIncrement": 278
     },
     {
       "rank": 6,
-      "keyword": "털모자",
-      "rankIncrement": 214
+      "keyword": "케이스",
+      "rankIncrement": 123
     },
     {
       "rank": 7,
-      "keyword": "레이즈미야",
-      "rankIncrement": 162
+      "keyword": "립밤",
+      "rankIncrement": 132
     },
     {
       "rank": 8,
-      "keyword": "선글라스",
-      "rankIncrement": 162
+      "keyword": "노르딕 니트",
+      "rankIncrement": 153
     },
     {
       "rank": 9,
-      "keyword": "머슬핏",
-      "rankIncrement": 441
+      "keyword": "노이어",
+      "rankIncrement": 107
     },
     {
       "rank": 10,
-      "keyword": "르아브",
-      "rankIncrement": 112
+      "keyword": "마시모두띠",
+      "rankIncrement": 110
     }
   ]
 }
