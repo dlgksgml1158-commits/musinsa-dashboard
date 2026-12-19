@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T14:49:48.371720+00:00",
+  "updatedAt": "2026-12-19T17:30:06.222595+00:00",
   "popular": [
     {
       "rank": 1,
@@ -23,85 +23,85 @@
     },
     {
       "rank": 5,
-      "keyword": "경량패딩",
+      "keyword": "비니",
       "rankIncrement": 0
     },
     {
       "rank": 6,
-      "keyword": "맨투맨",
-      "rankIncrement": 1
+      "keyword": "무스탕",
+      "rankIncrement": 0
     },
     {
       "rank": 7,
-      "keyword": "비니",
-      "rankIncrement": -1
-    },
-    {
-      "rank": 8,
-      "keyword": "무스탕",
-      "rankIncrement": 1
-    },
-    {
-      "rank": 9,
       "keyword": "바지",
       "rankIncrement": 1
     },
     {
+      "rank": 8,
+      "keyword": "목도리",
+      "rankIncrement": 1
+    },
+    {
+      "rank": 9,
+      "keyword": "경량패딩",
+      "rankIncrement": -2
+    },
+    {
       "rank": 10,
       "keyword": "어그",
-      "rankIncrement": -2
+      "rankIncrement": 1
     }
   ],
   "rising": [
     {
       "rank": 1,
-      "keyword": "ma-1",
-      "rankIncrement": 103
+      "keyword": "나시",
+      "rankIncrement": 117
     },
     {
       "rank": 2,
-      "keyword": "아디다스 바지",
-      "rankIncrement": 126
+      "keyword": "운동복",
+      "rankIncrement": 184
     },
     {
       "rank": 3,
-      "keyword": "수면양말",
-      "rankIncrement": 129
+      "keyword": "체크셔츠",
+      "rankIncrement": 192
     },
     {
       "rank": 4,
-      "keyword": "하이산",
-      "rankIncrement": 118
+      "keyword": "프리즘웍스",
+      "rankIncrement": 312
     },
     {
       "rank": 5,
-      "keyword": "캘빈클라인",
-      "rankIncrement": 159
+      "keyword": "파자마",
+      "rankIncrement": 101
     },
     {
       "rank": 6,
-      "keyword": "헤라",
-      "rankIncrement": 420
+      "keyword": "귀마개",
+      "rankIncrement": 286
     },
     {
       "rank": 7,
-      "keyword": "마뗑킴 가방",
-      "rankIncrement": 138
+      "keyword": "수영복",
+      "rankIncrement": 161
     },
     {
       "rank": 8,
-      "keyword": "패딩슬리퍼",
-      "rankIncrement": 140
+      "keyword": "아디다스 바지",
+      "rankIncrement": 185
     },
     {
       "rank": 9,
-      "keyword": "바디로션",
-      "rankIncrement": 104
+      "keyword": "이너",
+      "rankIncrement": 189
     },
     {
       "rank": 10,
-      "keyword": "반코트",
-      "rankIncrement": 104
+      "keyword": "파우더",
+      "rankIncrement": 140
     }
   ]
 }
