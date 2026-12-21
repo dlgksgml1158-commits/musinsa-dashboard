@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-21T18:24:14.041805+00:00",
+  "updatedAt": "2026-12-21T21:31:23.377369+00:00",
   "popular": [
     {
       "rank": 1,
-      "keyword": "니트",
+      "keyword": "패딩",
       "rankIncrement": 0
     },
     {
       "rank": 2,
-      "keyword": "패딩",
+      "keyword": "니트",
       "rankIncrement": 0
     },
     {
@@ -18,90 +18,90 @@
     },
     {
       "rank": 4,
-      "keyword": "후드티",
-      "rankIncrement": 0
+      "keyword": "어그",
+      "rankIncrement": 1
     },
     {
       "rank": 5,
-      "keyword": "비니",
-      "rankIncrement": 0
+      "keyword": "무스탕",
+      "rankIncrement": -1
     },
     {
       "rank": 6,
-      "keyword": "무스탕",
+      "keyword": "후드집업",
       "rankIncrement": 0
     },
     {
       "rank": 7,
-      "keyword": "목도리",
-      "rankIncrement": 0
-    },
-    {
-      "rank": 8,
-      "keyword": "후드집업",
+      "keyword": "비니",
       "rankIncrement": 1
     },
     {
-      "rank": 9,
-      "keyword": "어그",
+      "rank": 8,
+      "keyword": "바지",
       "rankIncrement": -1
     },
     {
+      "rank": 9,
+      "keyword": "후드티",
+      "rankIncrement": 0
+    },
+    {
       "rank": 10,
-      "keyword": "경량패딩",
-      "rankIncrement": 2
+      "keyword": "맨투맨",
+      "rankIncrement": 4
     }
   ],
   "rising": [
     {
       "rank": 1,
-      "keyword": "배드블러드",
-      "rankIncrement": 100
+      "keyword": "점퍼",
+      "rankIncrement": 296
     },
     {
       "rank": 2,
-      "keyword": "레이즈미야",
+      "keyword": "디스이즈네버댓",
       "rankIncrement": 134
     },
     {
       "rank": 3,
-      "keyword": "후브스",
-      "rankIncrement": 141
+      "keyword": "패딩부츠",
+      "rankIncrement": 204
     },
     {
       "rank": 4,
-      "keyword": "스커트",
-      "rankIncrement": 148
+      "keyword": "매든",
+      "rankIncrement": 138
     },
     {
       "rank": 5,
-      "keyword": "플리스 집업",
-      "rankIncrement": 188
+      "keyword": "니트 가디건",
+      "rankIncrement": 140
     },
     {
       "rank": 6,
-      "keyword": "스타킹",
-      "rankIncrement": 113
+      "keyword": "시계",
+      "rankIncrement": 164
     },
     {
       "rank": 7,
-      "keyword": "레이어드 티",
-      "rankIncrement": 152
+      "keyword": "스파오 잠옷",
+      "rankIncrement": 184
     },
     {
       "rank": 8,
-      "keyword": "스톤아일랜드",
-      "rankIncrement": 451
+      "keyword": "리복",
+      "rankIncrement": 212
     },
     {
       "rank": 9,
-      "keyword": "울자켓",
-      "rankIncrement": 182
+      "keyword": "히트택",
+      "rankIncrement": 226
     },
     {
       "rank": 10,
-      "keyword": "운동복",
-      "rankIncrement": 105
+      "keyword": "기모 맨투맨",
+      "rankIncrement": 111
     }
   ]
 }
