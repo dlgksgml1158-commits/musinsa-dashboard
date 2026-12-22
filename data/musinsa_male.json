@@ -1,6 +1,6 @@
 {
   "platform": "musinsa_male",
-  "updatedAt": "2026-12-22T11:00:33.918220+00:00",
+  "updatedAt": "2026-12-22T16:19:20.057277+00:00",
   "items": [
     {
       "rank": 1,
@@ -2244,7 +2244,7 @@
         "categoryLabel": "후드 티셔츠",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20250930/5549627/5549627_17593053318212_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5549627",
-        "change": "NEW"
+        "change": 0
       },
       {
         "rank": 30,
@@ -2259,7 +2259,7 @@
         "categoryLabel": "후드 티셔츠",
         "imgUrl": "https://image.msscdn.net/images/prd_img/20260917/7357446/detail_7357446_17900594481423_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7357446",
-        "change": -1
+        "change": 0
       }
     ],
     "001005": [
@@ -2705,8 +2705,8 @@
         "name": "EDITOR STRIPE SHIRT [BLACK]",
         "price": 72000,
         "originalPrice": 72000,
-        "discountRate": 28,
-        "finalPrice": 51840,
+        "discountRate": 10,
+        "finalPrice": 64800,
         "category": "001005",
         "categoryLabel": "셔츠/블라우스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20240429/4092496/4092496_17787405239632_500.jpg",
@@ -2788,10 +2788,25 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261118/7825079/7825079_17949865464182_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7825079",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 6,
+        "id": "ms-7311255",
+        "brand": "드로우핏",
+        "name": "울 헤어리 스트라이프 풀오버 니트 [NAVY]",
+        "price": 77000,
+        "originalPrice": 77000,
+        "discountRate": 28,
+        "finalPrice": 55440,
+        "category": "001006",
+        "categoryLabel": "니트/스웨터",
+        "imgUrl": "https://image.msscdn.net/images/goods_img/20260911/7311255/7311255_17943700212042_500.jpg",
+        "productUrl": "https://www.musinsa.com/products/7311255",
+        "change": "NEW"
+      },
+      {
+        "rank": 7,
         "id": "ms-7821451",
         "brand": "인터메조",
         "name": "[2PACK] 소프트 터치 에센셜 하프넥 니트 IM638454B",
@@ -2803,10 +2818,10 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261118/7821451/7821451_17954817668463_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7821451",
-        "change": 1
+        "change": -1
       },
       {
-        "rank": 7,
+        "rank": 8,
         "id": "ms-4450943",
         "brand": "디미트리블랙",
         "name": "2WAY 에센셜 헤비웨이트 노르딕 가디건_올리브",
@@ -2818,10 +2833,10 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20240923/4450943/4450943_17276718995791_500.jpg",
         "productUrl": "https://www.musinsa.com/products/4450943",
-        "change": 1
+        "change": -1
       },
       {
-        "rank": 8,
+        "rank": 9,
         "id": "ms-7868729",
         "brand": "인터메조",
         "name": "오픈 단추 니트 풀오버 가디건 그레이 IMFFMKN170",
@@ -2833,10 +2848,10 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261123/7868729/7868729_17955035656688_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7868729",
-        "change": 1
+        "change": -1
       },
       {
-        "rank": 9,
+        "rank": 10,
         "id": "ms-7538712",
         "brand": "폴리그램",
         "name": "소프트 울 세미 크롭 브이넥 니트 - Burgundy",
@@ -2848,10 +2863,10 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261016/7538712/7538712_17921162738969_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7538712",
-        "change": 1
+        "change": -1
       },
       {
-        "rank": 10,
+        "rank": 11,
         "id": "ms-7727085",
         "brand": "브랜디드",
         "name": "MELLOW WOOL ROUND KNIT [DARK GRAY]",
@@ -2863,10 +2878,10 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261106/7727085/7727085_17974822589860_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7727085",
-        "change": 1
+        "change": -1
       },
       {
-        "rank": 11,
+        "rank": 12,
         "id": "ms-5391993",
         "brand": "후브스",
         "name": "울블랜드 라운드 크롭 니트 [레드]",
@@ -2878,10 +2893,10 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20250902/5391993/5391993_17582861380273_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5391993",
-        "change": 1
+        "change": -1
       },
       {
-        "rank": 12,
+        "rank": 13,
         "id": "ms-7593475",
         "brand": "아더피츠",
         "name": "알파카 헤어리 라운드 울 니트 (올리브)",
@@ -2893,10 +2908,10 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261022/7593475/7593475_17926652858267_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7593475",
-        "change": 1
+        "change": -1
       },
       {
-        "rank": 13,
+        "rank": 14,
         "id": "ms-5329438",
         "brand": "마하그리드",
         "name": "HAIRY STRIPE KNIT SWEATER IVORY(MG2FFMK600A)",
@@ -2908,10 +2923,10 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20250818/5329438/5329438_17586045235125_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5329438",
-        "change": 1
+        "change": -1
       },
       {
-        "rank": 14,
+        "rank": 15,
         "id": "ms-3696409",
         "brand": "웬즈데이오아시스",
         "name": "올 웨이즈 헤비 라운드 니트(4col)",
@@ -2923,10 +2938,10 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20231108/3696409/3696409_17731079114420_500.jpg",
         "productUrl": "https://www.musinsa.com/products/3696409",
-        "change": 1
+        "change": -1
       },
       {
-        "rank": 15,
+        "rank": 16,
         "id": "ms-3801585",
         "brand": "파브레가",
         "name": "[derek] 헤비 코튼 브이넥 니트 (4COLOR)",
@@ -2938,10 +2953,10 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20240117/3801585/3801585_17950520355570_500.jpg",
         "productUrl": "https://www.musinsa.com/products/3801585",
-        "change": 1
+        "change": -1
       },
       {
-        "rank": 16,
+        "rank": 17,
         "id": "ms-7824097",
         "brand": "스파오",
         "name": "[소프트얀] 헤어리 헨리넥 스웨터 (RE)_SPKWH11C23",
@@ -2953,10 +2968,10 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261118/7824097/7824097_17978357050111_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7824097",
-        "change": 1
+        "change": -1
       },
       {
-        "rank": 17,
+        "rank": 18,
         "id": "ms-6281785",
         "brand": "에잇세컨즈",
         "name": "라이트 웨이트 브이넥 니트  그레이",
@@ -2968,10 +2983,10 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260409/6281785/6281785_17778590418479_500.jpg",
         "productUrl": "https://www.musinsa.com/products/6281785",
-        "change": 1
+        "change": -1
       },
       {
-        "rank": 18,
+        "rank": 19,
         "id": "ms-7669826",
         "brand": "블루멀",
         "name": "데일리 오픈 헨리넥 니트 [네이비] - 6COLOR",
@@ -2983,10 +2998,10 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261030/7669826/7669826_17933465706584_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7669826",
-        "change": 1
+        "change": -1
       },
       {
-        "rank": 19,
+        "rank": 20,
         "id": "ms-7346980",
         "brand": "언더오프",
         "name": "아웃도어 하프집 풀오버 니트 그레이",
@@ -2998,10 +3013,10 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260916/7346980/7346980_17895430127420_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7346980",
-        "change": 1
+        "change": -1
       },
       {
-        "rank": 20,
+        "rank": 21,
         "id": "ms-5453617",
         "brand": "수아레",
         "name": "(XXL 추가) 데일리 헨리넥 니트 - 5 COLOR",
@@ -3013,10 +3028,10 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20250912/5453617/5453617_17593914818524_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5453617",
-        "change": 1
+        "change": -1
       },
       {
-        "rank": 21,
+        "rank": 22,
         "id": "ms-7078137",
         "brand": "노드유",
         "name": "램스울 케이블 더블 라운드 니트 버건디",
@@ -3028,10 +3043,10 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260814/7078137/7078137_17923861377949_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7078137",
-        "change": 1
+        "change": -1
       },
       {
-        "rank": 22,
+        "rank": 23,
         "id": "ms-5507189",
         "brand": "아메스 월드와이드",
         "name": "BASIC RAGLAN PULLOVER KNIT RED",
@@ -3043,10 +3058,10 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20250922/5507189/5507189_17930805510127_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5507189",
-        "change": 1
+        "change": -1
       },
       {
-        "rank": 23,
+        "rank": 24,
         "id": "ms-5424694",
         "brand": "밀로 아카이브",
         "name": "크롭 실루엣 니트 [아이보리]",
@@ -3058,10 +3073,10 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20250909/5424694/5424694_17573870437643_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5424694",
-        "change": 1
+        "change": -1
       },
       {
-        "rank": 24,
+        "rank": 25,
         "id": "ms-7727127",
         "brand": "브랜디드",
         "name": "MELLOW WOOL ROUND KNIT [BURGUNDY]",
@@ -3073,10 +3088,10 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261106/7727127/7727127_17974821506486_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7727127",
-        "change": 1
+        "change": -1
       },
       {
-        "rank": 25,
+        "rank": 26,
         "id": "ms-7044887",
         "brand": "플레이스스튜디오맨",
         "name": "이지 스냅 미니멀 레이어드 헨리넥 소프트 오버핏 긴팔 니트 스웨터_3COLOR",
@@ -3088,10 +3103,10 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260811/7044887/7044887_17864153233242_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7044887",
-        "change": 1
+        "change": -1
       },
       {
-        "rank": 26,
+        "rank": 27,
         "id": "ms-5429880",
         "brand": "니티드",
         "name": "쉐기독 울 100% 브이넥 니트 GREY",
@@ -3103,10 +3118,10 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20250909/5429880/5429880_17975552802474_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5429880",
-        "change": 1
+        "change": -1
       },
       {
-        "rank": 27,
+        "rank": 28,
         "id": "ms-5350647",
         "brand": "쿠어",
         "name": "헤어리 알파카 블렌드 크루넥 스웨터 (멜란지그레이)",
@@ -3118,10 +3133,10 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20250821/5350647/5350647_17562764908812_500.png",
         "productUrl": "https://www.musinsa.com/products/5350647",
-        "change": 1
+        "change": -1
       },
       {
-        "rank": 28,
+        "rank": 29,
         "id": "ms-7177801",
         "brand": "오우사",
         "name": "소프트 스트라이프 헨리넥 니트 - 네이비",
@@ -3133,10 +3148,10 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260827/7177801/7177801_17908291827145_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7177801",
-        "change": 1
+        "change": -1
       },
       {
-        "rank": 29,
+        "rank": 30,
         "id": "ms-2396645",
         "brand": "수아레",
         "name": "워셔블 하찌 니트 - 12 COLOR",
@@ -3148,22 +3163,7 @@
         "categoryLabel": "니트/스웨터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20220303/2396645/2396645_17248908183790_500.jpg",
         "productUrl": "https://www.musinsa.com/products/2396645",
-        "change": 1
-      },
-      {
-        "rank": 30,
-        "id": "ms-7311483",
-        "brand": "드로우핏",
-        "name": "[서강준 PICK] 컴포트 믹스 하프 집업 니트 [BLACK]",
-        "price": 72000,
-        "originalPrice": 72000,
-        "discountRate": 19,
-        "finalPrice": 58320,
-        "category": "001006",
-        "categoryLabel": "니트/스웨터",
-        "imgUrl": "https://image.msscdn.net/images/goods_img/20260911/7311483/7311483_17955732696384_500.jpg",
-        "productUrl": "https://www.musinsa.com/products/7311483",
-        "change": "NEW"
+        "change": -1
       }
     ],
     "002": [
@@ -4105,7 +4105,7 @@
         "rank": 3,
         "id": "ms-5354644",
         "brand": "후러브스아트",
-        "name": "[동규 PICK] 투턱 와이드 슬랙스 그레이",
+        "name": "투턱 와이드 슬랙스 그레이",
         "price": 62000,
         "originalPrice": 62000,
         "discountRate": 42,
@@ -4399,7 +4399,7 @@
         "categoryLabel": "슬랙스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20241010/4505835/4505835_17285593381956_500.jpg",
         "productUrl": "https://www.musinsa.com/products/4505835",
-        "change": "NEW"
+        "change": 0
       },
       {
         "rank": 23,
@@ -4414,7 +4414,7 @@
         "categoryLabel": "슬랙스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20220524/2578996/2578996_17870331293023_500.jpg",
         "productUrl": "https://www.musinsa.com/products/2578996",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 24,
@@ -4429,7 +4429,7 @@
         "categoryLabel": "슬랙스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20251013/5581353/5581353_17604221553668_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5581353",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 25,
@@ -4444,7 +4444,7 @@
         "categoryLabel": "슬랙스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20240802/4293708/4293708_17458216185632_500.jpg",
         "productUrl": "https://www.musinsa.com/products/4293708",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 26,
@@ -4459,7 +4459,7 @@
         "categoryLabel": "슬랙스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20240926/4467677/4467677_17370911115284_500.jpg",
         "productUrl": "https://www.musinsa.com/products/4467677",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 27,
@@ -4474,7 +4474,7 @@
         "categoryLabel": "슬랙스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20230828/3504234/3504234_16950232910979_500.jpg",
         "productUrl": "https://www.musinsa.com/products/3504234",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 28,
@@ -4489,7 +4489,7 @@
         "categoryLabel": "슬랙스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260824/7142828/7142828_17884951202323_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7142828",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 29,
@@ -4504,7 +4504,7 @@
         "categoryLabel": "슬랙스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20240327/3998182/3998182_17119353360959_500.jpg",
         "productUrl": "https://www.musinsa.com/products/3998182",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 30,
@@ -4519,7 +4519,7 @@
         "categoryLabel": "슬랙스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20180406/750908/750908_17917883860145_500.jpg",
         "productUrl": "https://www.musinsa.com/products/750908",
-        "change": -1
+        "change": 0
       }
     ],
     "003003": [
@@ -4566,7 +4566,7 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260818/7094631/7094631_17979169855955_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7094631",
-        "change": "NEW"
+        "change": 0
       },
       {
         "rank": 4,
@@ -4581,7 +4581,7 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20250131/4747264/4747264_17936666753235_500.jpg",
         "productUrl": "https://www.musinsa.com/products/4747264",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 5,
@@ -4596,7 +4596,7 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261104/7708066/7708066_17949816692788_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7708066",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 6,
@@ -4611,7 +4611,7 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261118/7821251/7821251_17949689664361_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7821251",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 7,
@@ -4626,7 +4626,7 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261104/7708071/7708071_17949812335645_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7708071",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 8,
@@ -4641,7 +4641,7 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261117/7813854/7813854_17949832736267_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7813854",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 9,
@@ -4656,7 +4656,7 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261203/7948258/7948258_17962758450043_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7948258",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 10,
@@ -4671,7 +4671,7 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261116/7805593/7805593_17948309160445_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7805593",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 11,
@@ -4686,7 +4686,7 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261124/7879203/7879203_17955124208935_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7879203",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 12,
@@ -4701,7 +4701,7 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261103/7697230/7697230_17951564115152_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7697230",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 13,
@@ -4716,7 +4716,7 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261126/7895996/7895996_17956742731862_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7895996",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 14,
@@ -4731,7 +4731,7 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261118/7821248/7821248_17949689532578_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7821248",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 15,
@@ -4746,7 +4746,7 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261116/7806186/7806186_17948360683423_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7806186",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 16,
@@ -4761,7 +4761,7 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261111/7768042/7768042_17949117006501_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7768042",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 17,
@@ -4776,7 +4776,7 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/prd_img/20261103/7697229/detail_7697229_17951564494737_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7697229",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 18,
@@ -4791,7 +4791,7 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260731/6964921/6964921_17891030011118_500.jpg",
         "productUrl": "https://www.musinsa.com/products/6964921",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 19,
@@ -4806,7 +4806,7 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261202/7937014/7937014_17961805221635_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7937014",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 20,
@@ -4821,7 +4821,7 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261126/7896114/7896114_17956748065078_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7896114",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 21,
@@ -4836,7 +4836,7 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261013/7502556/7502556_17918769059190_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7502556",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 22,
@@ -4851,7 +4851,7 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20240820/4350251/4350251_17297579632580_500.jpg",
         "productUrl": "https://www.musinsa.com/products/4350251",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 23,
@@ -4866,7 +4866,7 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20240425/4087004/4087004_17140312037756_500.jpg",
         "productUrl": "https://www.musinsa.com/products/4087004",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 24,
@@ -4881,7 +4881,7 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260811/7048401/7048401_17864301722798_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7048401",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 25,
@@ -4896,7 +4896,7 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20250219/4804961/4804961_17399449066655_500.jpg",
         "productUrl": "https://www.musinsa.com/products/4804961",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 26,
@@ -4911,7 +4911,7 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20250822/5355389/5355389_17647501952932_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5355389",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 27,
@@ -4926,7 +4926,7 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260114/5894434/5894434_17848747546272_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5894434",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 28,
@@ -4941,7 +4941,7 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261103/7697231/7697231_17951563537527_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7697231",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 29,
@@ -4956,7 +4956,7 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261119/7849501/7849501_17950462120344_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7849501",
-        "change": -1
+        "change": 0
       },
       {
         "rank": 30,
@@ -4971,7 +4971,7 @@
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260819/7104354/7104354_17873006514365_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7104354",
-        "change": "NEW"
+        "change": 0
       }
     ],
     "003005": [
