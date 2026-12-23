@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T11:11:24.268050+00:00",
+  "updatedAt": "2026-12-23T16:07:28.771899+00:00",
   "popular": [
     {
       "rank": 1,
@@ -18,17 +18,17 @@
     },
     {
       "rank": 4,
-      "keyword": "비니",
+      "keyword": "후드티",
       "rankIncrement": 0
     },
     {
       "rank": 5,
-      "keyword": "후드티",
-      "rankIncrement": 4
+      "keyword": "비니",
+      "rankIncrement": 0
     },
     {
       "rank": 6,
-      "keyword": "경량패딩",
+      "keyword": "어그",
       "rankIncrement": 1
     },
     {
@@ -39,69 +39,69 @@
     {
       "rank": 8,
       "keyword": "바지",
-      "rankIncrement": 0
+      "rankIncrement": 2
     },
     {
       "rank": 9,
-      "keyword": "어그",
-      "rankIncrement": -4
+      "keyword": "경량패딩",
+      "rankIncrement": -1
     },
     {
       "rank": 10,
       "keyword": "맨투맨",
-      "rankIncrement": 0
+      "rankIncrement": -1
     }
   ],
   "rising": [
     {
       "rank": 1,
-      "keyword": "점퍼",
-      "rankIncrement": 112
+      "keyword": "하객룩",
+      "rankIncrement": 121
     },
     {
       "rank": 2,
-      "keyword": "플리스 집업",
-      "rankIncrement": 179
+      "keyword": "노르딕 니트",
+      "rankIncrement": 128
     },
     {
       "rank": 3,
-      "keyword": "노스페이스 경량패딩",
-      "rankIncrement": 122
+      "keyword": "슬리브",
+      "rankIncrement": 280
     },
     {
       "rank": 4,
-      "keyword": "털신발",
-      "rankIncrement": 171
+      "keyword": "크리스마스",
+      "rankIncrement": 126
     },
     {
       "rank": 5,
-      "keyword": "스커트",
-      "rankIncrement": 143
+      "keyword": "휠라",
+      "rankIncrement": 109
     },
     {
       "rank": 6,
-      "keyword": "더블코트",
-      "rankIncrement": 181
+      "keyword": "핸드크림",
+      "rankIncrement": 135
     },
     {
       "rank": 7,
-      "keyword": "남자 청바지",
-      "rankIncrement": 132
+      "keyword": "브이넥",
+      "rankIncrement": 139
     },
     {
       "rank": 8,
-      "keyword": "더바넷",
-      "rankIncrement": 205
+      "keyword": "틴트",
+      "rankIncrement": 188
     },
     {
       "rank": 9,
-      "keyword": "노스페이스 눕시",
-      "rankIncrement": 168
+      "keyword": "더콜디스트모먼트",
+      "rankIncrement": 191
     },
     {
       "rank": 10,
-      "keyword": "스니커즈",
-      "rankIncrement": 222
+      "keyword": "앤더슨벨",
+      "rankIncrement": 105
     }
   ]
 }
