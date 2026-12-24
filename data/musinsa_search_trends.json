@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T11:11:39.726335+00:00",
+  "updatedAt": "2026-12-24T16:01:20.574011+00:00",
   "popular": [
     {
       "rank": 1,
@@ -18,90 +18,90 @@
     },
     {
       "rank": 4,
-      "keyword": "어그",
-      "rankIncrement": 0
-    },
-    {
-      "rank": 5,
       "keyword": "후드티",
       "rankIncrement": 0
     },
     {
+      "rank": 5,
+      "keyword": "바지",
+      "rankIncrement": 1
+    },
+    {
       "rank": 6,
-      "keyword": "경량패딩",
+      "keyword": "무스탕",
       "rankIncrement": 1
     },
     {
       "rank": 7,
       "keyword": "비니",
-      "rankIncrement": 1
-    },
-    {
-      "rank": 8,
-      "keyword": "무스탕",
       "rankIncrement": -2
     },
     {
-      "rank": 9,
-      "keyword": "바지",
+      "rank": 8,
+      "keyword": "맨투맨",
       "rankIncrement": 0
     },
     {
+      "rank": 9,
+      "keyword": "후드집업",
+      "rankIncrement": 1
+    },
+    {
       "rank": 10,
-      "keyword": "맨투맨",
-      "rankIncrement": 0
+      "keyword": "어그",
+      "rankIncrement": 1
     }
   ],
   "rising": [
     {
       "rank": 1,
-      "keyword": "커버낫",
-      "rankIncrement": 122
+      "keyword": "이자반",
+      "rankIncrement": 551
     },
     {
       "rank": 2,
-      "keyword": "점퍼",
-      "rankIncrement": 167
+      "keyword": "기모 바지",
+      "rankIncrement": 137
     },
     {
       "rank": 3,
-      "keyword": "레이어드",
-      "rankIncrement": 133
+      "keyword": "패딩부츠",
+      "rankIncrement": 184
     },
     {
       "rank": 4,
-      "keyword": "마인드브릿지",
-      "rankIncrement": 110
+      "keyword": "니트패딩",
+      "rankIncrement": 105
     },
     {
       "rank": 5,
-      "keyword": "하프집업",
-      "rankIncrement": 142
+      "keyword": "치이카와",
+      "rankIncrement": 143
     },
     {
       "rank": 6,
-      "keyword": "수면잠옷",
-      "rankIncrement": 141
+      "keyword": "버건디 니트",
+      "rankIncrement": 109
     },
     {
       "rank": 7,
-      "keyword": "mlb 모자",
-      "rankIncrement": 251
+      "keyword": "와이드 팬츠",
+      "rankIncrement": 240
     },
     {
       "rank": 8,
-      "keyword": "치마",
-      "rankIncrement": 100
+      "keyword": "레이어드 롱슬리브",
+      "rankIncrement": 143
     },
     {
       "rank": 9,
-      "keyword": "와이드 팬츠",
-      "rankIncrement": 171
+      "keyword": "카시오 시계",
+      "rankIncrement": 228
     },
     {
       "rank": 10,
-      "keyword": "흑청",
-      "rankIncrement": 137
+      "keyword": "zara",
+      "rankIncrement": 520
     }
   ]
 }
