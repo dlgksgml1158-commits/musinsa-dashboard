@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T16:07:32.367067+00:00",
+  "updatedAt": "2026-12-25T19:14:50.672229+00:00",
   "musinsa": [
     {
       "keyword": "레이스나시",
@@ -9,65 +9,65 @@
       "change": null
     },
     {
-      "keyword": "티셔츠",
+      "keyword": "남자맨투맨",
       "cat": "상의",
       "catColor": "#4ECDC4",
       "rank": 2,
-      "change": 1
+      "change": "NEW"
+    },
+    {
+      "keyword": "티셔츠",
+      "cat": "상의",
+      "catColor": "#4ECDC4",
+      "rank": 3,
+      "change": -1
     },
     {
       "keyword": "후드티",
       "cat": "상의",
       "catColor": "#4ECDC4",
-      "rank": 3,
-      "change": 1
-    },
-    {
-      "keyword": "여성맨투맨",
-      "cat": "상의",
-      "catColor": "#4ECDC4",
       "rank": 4,
-      "change": "NEW"
+      "change": -1
     },
     {
-      "keyword": "여성목폴라",
+      "keyword": "맨투맨",
       "cat": "상의",
       "catColor": "#4ECDC4",
       "rank": 5,
       "change": "NEW"
     },
     {
-      "keyword": "에르노패딩",
-      "cat": "아우터",
-      "catColor": "#96CEB4",
+      "keyword": "여성패딩바지",
+      "cat": "바지",
+      "catColor": "#45B7D1",
       "rank": 6,
       "change": "NEW"
     },
     {
-      "keyword": "퍼자켓",
-      "cat": "아우터",
-      "catColor": "#96CEB4",
+      "keyword": "남성패딩바지",
+      "cat": "바지",
+      "catColor": "#45B7D1",
       "rank": 7,
       "change": "NEW"
     },
     {
-      "keyword": "막스마라패딩",
-      "cat": "아우터",
-      "catColor": "#96CEB4",
+      "keyword": "코듀로이팬츠",
+      "cat": "바지",
+      "catColor": "#45B7D1",
       "rank": 8,
       "change": "NEW"
     },
     {
-      "keyword": "경량패딩",
-      "cat": "아우터",
-      "catColor": "#96CEB4",
+      "keyword": "남성기모바지",
+      "cat": "바지",
+      "catColor": "#45B7D1",
       "rank": 9,
       "change": "NEW"
     },
     {
-      "keyword": "여자무스탕",
-      "cat": "아우터",
-      "catColor": "#96CEB4",
+      "keyword": "여성골덴바지",
+      "cat": "바지",
+      "catColor": "#45B7D1",
       "rank": 10,
       "change": "NEW"
     }
@@ -81,65 +81,65 @@
       "change": null
     },
     {
-      "keyword": "티셔츠",
+      "keyword": "남자맨투맨",
       "cat": "상의",
       "catColor": "#4ECDC4",
       "rank": 2,
-      "change": 1
+      "change": "NEW"
+    },
+    {
+      "keyword": "티셔츠",
+      "cat": "상의",
+      "catColor": "#4ECDC4",
+      "rank": 3,
+      "change": -1
     },
     {
       "keyword": "후드티",
       "cat": "상의",
       "catColor": "#4ECDC4",
-      "rank": 3,
-      "change": 1
-    },
-    {
-      "keyword": "여성맨투맨",
-      "cat": "상의",
-      "catColor": "#4ECDC4",
       "rank": 4,
-      "change": "NEW"
+      "change": -1
     },
     {
-      "keyword": "여성목폴라",
+      "keyword": "맨투맨",
       "cat": "상의",
       "catColor": "#4ECDC4",
       "rank": 5,
       "change": "NEW"
     },
     {
-      "keyword": "에르노패딩",
-      "cat": "아우터",
-      "catColor": "#96CEB4",
+      "keyword": "여성패딩바지",
+      "cat": "바지",
+      "catColor": "#45B7D1",
       "rank": 6,
       "change": "NEW"
     },
     {
-      "keyword": "퍼자켓",
-      "cat": "아우터",
-      "catColor": "#96CEB4",
+      "keyword": "남성패딩바지",
+      "cat": "바지",
+      "catColor": "#45B7D1",
       "rank": 7,
       "change": "NEW"
     },
     {
-      "keyword": "막스마라패딩",
-      "cat": "아우터",
-      "catColor": "#96CEB4",
+      "keyword": "코듀로이팬츠",
+      "cat": "바지",
+      "catColor": "#45B7D1",
       "rank": 8,
       "change": "NEW"
     },
     {
-      "keyword": "경량패딩",
-      "cat": "아우터",
-      "catColor": "#96CEB4",
+      "keyword": "남성기모바지",
+      "cat": "바지",
+      "catColor": "#45B7D1",
       "rank": 9,
       "change": "NEW"
     },
     {
-      "keyword": "여자무스탕",
-      "cat": "아우터",
-      "catColor": "#96CEB4",
+      "keyword": "여성골덴바지",
+      "cat": "바지",
+      "catColor": "#45B7D1",
       "rank": 10,
       "change": "NEW"
     }
