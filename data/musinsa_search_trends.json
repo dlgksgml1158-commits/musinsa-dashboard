@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-26T15:26:04.869169+00:00",
+  "updatedAt": "2026-12-26T17:57:27.438393+00:00",
   "popular": [
     {
       "rank": 1,
       "keyword": "니트",
-      "rankIncrement": 1
+      "rankIncrement": 0
     },
     {
       "rank": 2,
       "keyword": "패딩",
-      "rankIncrement": -1
+      "rankIncrement": 0
     },
     {
       "rank": 3,
@@ -28,80 +28,80 @@
     },
     {
       "rank": 6,
-      "keyword": "어그",
-      "rankIncrement": 0
+      "keyword": "무스탕",
+      "rankIncrement": 2
     },
     {
       "rank": 7,
       "keyword": "맨투맨",
-      "rankIncrement": 0
+      "rankIncrement": -1
     },
     {
       "rank": 8,
       "keyword": "바지",
-      "rankIncrement": 0
+      "rankIncrement": -1
     },
     {
       "rank": 9,
-      "keyword": "무스탕",
-      "rankIncrement": 1
+      "keyword": "후드집업",
+      "rankIncrement": 0
     },
     {
       "rank": 10,
-      "keyword": "롱패딩",
-      "rankIncrement": -1
+      "keyword": "어그",
+      "rankIncrement": 2
     }
   ],
   "rising": [
     {
       "rank": 1,
-      "keyword": "질스튜어트 가방",
-      "rankIncrement": 158
+      "keyword": "털모자",
+      "rankIncrement": 100
     },
     {
       "rank": 2,
-      "keyword": "로라로라",
-      "rankIncrement": 141
+      "keyword": "부츠컷",
+      "rankIncrement": 100
     },
     {
       "rank": 3,
-      "keyword": "리버시블 무스탕",
-      "rankIncrement": 132
+      "keyword": "터틀넥",
+      "rankIncrement": 146
     },
     {
       "rank": 4,
-      "keyword": "데이",
+      "keyword": "헬리녹스",
       "rankIncrement": 118
     },
     {
       "rank": 5,
-      "keyword": "메리제인",
-      "rankIncrement": 151
+      "keyword": "혼다",
+      "rankIncrement": 109
     },
     {
       "rank": 6,
-      "keyword": "퍼 자켓",
-      "rankIncrement": 114
+      "keyword": "코듀로이 자켓",
+      "rankIncrement": 112
     },
     {
       "rank": 7,
-      "keyword": "아이더 롱패딩",
-      "rankIncrement": 180
+      "keyword": "발마칸",
+      "rankIncrement": 113
     },
     {
       "rank": 8,
-      "keyword": "짐웨어",
-      "rankIncrement": 266
+      "keyword": "헬리녹스 백팩",
+      "rankIncrement": 492
     },
     {
       "rank": 9,
-      "keyword": "기모 후드집업",
-      "rankIncrement": 148
+      "keyword": "하객룩",
+      "rankIncrement": 161
     },
     {
       "rank": 10,
-      "keyword": "스파오 야상",
-      "rankIncrement": 124
+      "keyword": "수영복",
+      "rankIncrement": 136
     }
   ]
 }
