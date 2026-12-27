@@ -1,13 +1,6 @@
 {
-  "updatedAt": "2026-12-26T17:57:27.654858+00:00",
+  "updatedAt": "2026-12-27T04:23:40.805699+00:00",
   "items": [
-    {
-      "date": "2026-09-27",
-      "qtyAll": 59,
-      "priceAll": 4573754,
-      "qtySale": 44,
-      "priceSale": 3179464
-    },
     {
       "date": "2026-09-28",
       "qtyAll": 106,
@@ -635,8 +628,15 @@
       "date": "2026-12-26",
       "qtyAll": 18,
       "priceAll": 787704,
-      "qtySale": 17,
-      "priceSale": 767954
+      "qtySale": 16,
+      "priceSale": 748204
+    },
+    {
+      "date": "2026-12-27",
+      "qtyAll": 5,
+      "priceAll": 172100,
+      "qtySale": 5,
+      "priceSale": 172100
     }
   ]
 }
