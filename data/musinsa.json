@@ -1,6 +1,6 @@
 {
   "platform": "musinsa",
-  "updatedAt": "2026-12-27T15:47:40.762752+00:00",
+  "updatedAt": "2026-12-27T18:22:39.980385+00:00",
   "items": [
     {
       "rank": 1,
@@ -1863,8 +1863,8 @@
         "name": "패치 플리스 반집업 티셔츠_S6DTS003A",
         "price": 89000,
         "originalPrice": 89000,
-        "discountRate": 69,
-        "finalPrice": 27880,
+        "discountRate": 72,
+        "finalPrice": 25100,
         "category": "001003",
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261102/7683933/7683933_17969540531891_500.jpg",
@@ -5494,8 +5494,8 @@
         "name": "소프트 기모 핀턱 숏 팬츠_S6DPT001C",
         "price": 59000,
         "originalPrice": 59000,
-        "discountRate": 66,
-        "finalPrice": 19900,
+        "discountRate": 70,
+        "finalPrice": 17910,
         "category": "003005",
         "categoryLabel": "반바지",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261016/7539801/7539801_17936115902601_500.jpg",
@@ -5903,7 +5903,7 @@
     },
     "001003": {
       "label": "맨투맨/스웨트",
-      "avg": 43160,
+      "avg": 43067,
       "min": 17660,
       "max": 99900,
       "count": 30
@@ -5959,7 +5959,7 @@
     },
     "003005": {
       "label": "반바지",
-      "avg": 37782,
+      "avg": 37716,
       "min": 9000,
       "max": 71100,
       "count": 30

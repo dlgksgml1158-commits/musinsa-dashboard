@@ -1,107 +1,107 @@
 {
-  "updatedAt": "2026-12-27T15:48:31.266942+00:00",
+  "updatedAt": "2026-12-27T18:23:37.999125+00:00",
   "popular": [
     {
       "rank": 1,
       "keyword": "니트",
-      "rankIncrement": 1
+      "rankIncrement": 0
     },
     {
       "rank": 2,
       "keyword": "패딩",
-      "rankIncrement": -1
+      "rankIncrement": 0
     },
     {
       "rank": 3,
       "keyword": "비니",
-      "rankIncrement": 1
-    },
-    {
-      "rank": 4,
-      "keyword": "후드티",
-      "rankIncrement": -1
-    },
-    {
-      "rank": 5,
-      "keyword": "어그",
       "rankIncrement": 0
     },
     {
-      "rank": 6,
+      "rank": 4,
       "keyword": "코트",
       "rankIncrement": 0
     },
     {
-      "rank": 7,
-      "keyword": "맨투맨",
+      "rank": 5,
+      "keyword": "후드티",
       "rankIncrement": 0
     },
     {
-      "rank": 8,
+      "rank": 6,
       "keyword": "바지",
       "rankIncrement": 0
     },
     {
-      "rank": 9,
-      "keyword": "목도리",
+      "rank": 7,
+      "keyword": "후드집업",
+      "rankIncrement": 0
+    },
+    {
+      "rank": 8,
+      "keyword": "맨투맨",
       "rankIncrement": 1
     },
     {
+      "rank": 9,
+      "keyword": "어그",
+      "rankIncrement": -1
+    },
+    {
       "rank": 10,
-      "keyword": "무스탕",
-      "rankIncrement": 3
+      "keyword": "목도리",
+      "rankIncrement": 0
     }
   ],
   "rising": [
     {
       "rank": 1,
-      "keyword": "기모 후드티",
-      "rankIncrement": 172
+      "keyword": "코듀로이팬츠",
+      "rankIncrement": 182
     },
     {
       "rank": 2,
-      "keyword": "긴팔",
-      "rankIncrement": 109
+      "keyword": "생지데님",
+      "rankIncrement": 145
     },
     {
       "rank": 3,
-      "keyword": "컬럼비아",
-      "rankIncrement": 131
+      "keyword": "르아르",
+      "rankIncrement": 147
     },
     {
       "rank": 4,
-      "keyword": "래플",
-      "rankIncrement": 172
+      "keyword": "피쉬테일",
+      "rankIncrement": 146
     },
     {
       "rank": 5,
-      "keyword": "혼다",
-      "rankIncrement": 119
+      "keyword": "털신발",
+      "rankIncrement": 159
     },
     {
       "rank": 6,
-      "keyword": "몽클레어",
-      "rankIncrement": 112
+      "keyword": "캘빈클라인",
+      "rankIncrement": 160
     },
     {
       "rank": 7,
-      "keyword": "브이넥니트",
-      "rankIncrement": 126
+      "keyword": "미레코",
+      "rankIncrement": 116
     },
     {
       "rank": 8,
-      "keyword": "무탠다드 패딩",
-      "rankIncrement": 119
+      "keyword": "무탠다드 경량패딩",
+      "rankIncrement": 168
     },
     {
       "rank": 9,
-      "keyword": "모크넥",
-      "rankIncrement": 177
+      "keyword": "발마칸",
+      "rankIncrement": 135
     },
     {
       "rank": 10,
-      "keyword": "디젤",
-      "rankIncrement": 235
+      "keyword": "제로",
+      "rankIncrement": 135
     }
   ]
 }
