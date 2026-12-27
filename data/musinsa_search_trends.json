@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-27T10:58:46.458194+00:00",
+  "updatedAt": "2026-12-27T15:48:31.266942+00:00",
   "popular": [
     {
       "rank": 1,
-      "keyword": "패딩",
-      "rankIncrement": 0
+      "keyword": "니트",
+      "rankIncrement": 1
     },
     {
       "rank": 2,
-      "keyword": "니트",
-      "rankIncrement": 0
+      "keyword": "패딩",
+      "rankIncrement": -1
     },
     {
       "rank": 3,
@@ -18,28 +18,28 @@
     },
     {
       "rank": 4,
-      "keyword": "어그",
+      "keyword": "후드티",
       "rankIncrement": -1
     },
     {
       "rank": 5,
-      "keyword": "코트",
+      "keyword": "어그",
       "rankIncrement": 0
     },
     {
       "rank": 6,
-      "keyword": "롱패딩",
+      "keyword": "코트",
       "rankIncrement": 0
     },
     {
       "rank": 7,
-      "keyword": "후드티",
-      "rankIncrement": 1
+      "keyword": "맨투맨",
+      "rankIncrement": 0
     },
     {
       "rank": 8,
-      "keyword": "맨투맨",
-      "rankIncrement": -1
+      "keyword": "바지",
+      "rankIncrement": 0
     },
     {
       "rank": 9,
@@ -48,60 +48,60 @@
     },
     {
       "rank": 10,
-      "keyword": "바지",
-      "rankIncrement": -1
+      "keyword": "무스탕",
+      "rankIncrement": 3
     }
   ],
   "rising": [
     {
       "rank": 1,
-      "keyword": "트릴리온",
-      "rankIncrement": 109
+      "keyword": "기모 후드티",
+      "rankIncrement": 172
     },
     {
       "rank": 2,
-      "keyword": "이자반",
-      "rankIncrement": 127
+      "keyword": "긴팔",
+      "rankIncrement": 109
     },
     {
       "rank": 3,
-      "keyword": "케이스",
+      "keyword": "컬럼비아",
       "rankIncrement": 131
     },
     {
       "rank": 4,
-      "keyword": "파자마",
-      "rankIncrement": 138
+      "keyword": "래플",
+      "rankIncrement": 172
     },
     {
       "rank": 5,
-      "keyword": "깔깔이",
-      "rankIncrement": 184
+      "keyword": "혼다",
+      "rankIncrement": 119
     },
     {
       "rank": 6,
-      "keyword": "선글라스",
-      "rankIncrement": 100
+      "keyword": "몽클레어",
+      "rankIncrement": 112
     },
     {
       "rank": 7,
-      "keyword": "귀걸이",
-      "rankIncrement": 106
+      "keyword": "브이넥니트",
+      "rankIncrement": 126
     },
     {
       "rank": 8,
-      "keyword": "몽클레어",
-      "rankIncrement": 130
+      "keyword": "무탠다드 패딩",
+      "rankIncrement": 119
     },
     {
       "rank": 9,
-      "keyword": "어반디타입",
-      "rankIncrement": 383
+      "keyword": "모크넥",
+      "rankIncrement": 177
     },
     {
       "rank": 10,
-      "keyword": "남자 기모바지",
-      "rankIncrement": 167
+      "keyword": "디젤",
+      "rankIncrement": 235
     }
   ]
 }
