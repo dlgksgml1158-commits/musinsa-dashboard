@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T16:43:03.106131+00:00",
+  "updatedAt": "2026-12-30T20:06:35.149410+00:00",
   "popular": [
     {
       "rank": 1,
@@ -13,95 +13,95 @@
     },
     {
       "rank": 3,
-      "keyword": "후드티",
-      "rankIncrement": 0
+      "keyword": "비니",
+      "rankIncrement": 2
     },
     {
       "rank": 4,
-      "keyword": "비니",
-      "rankIncrement": 1
-    },
-    {
-      "rank": 5,
       "keyword": "코트",
       "rankIncrement": -1
     },
     {
-      "rank": 6,
-      "keyword": "맨투맨",
-      "rankIncrement": 1
-    },
-    {
-      "rank": 7,
-      "keyword": "바지",
+      "rank": 5,
+      "keyword": "후드티",
       "rankIncrement": -1
     },
     {
-      "rank": 8,
+      "rank": 6,
       "keyword": "후드집업",
       "rankIncrement": 0
     },
     {
-      "rank": 9,
-      "keyword": "어그",
+      "rank": 7,
+      "keyword": "바지",
       "rankIncrement": 0
     },
     {
-      "rank": 10,
+      "rank": 8,
+      "keyword": "어그",
+      "rankIncrement": 6
+    },
+    {
+      "rank": 9,
       "keyword": "가방",
-      "rankIncrement": 0
+      "rankIncrement": 1
+    },
+    {
+      "rank": 10,
+      "keyword": "경량패딩",
+      "rankIncrement": 1
     }
   ],
   "rising": [
     {
       "rank": 1,
-      "keyword": "치노팬츠",
-      "rankIncrement": 118
+      "keyword": "일리고",
+      "rankIncrement": 113
     },
     {
       "rank": 2,
-      "keyword": "필드자켓",
-      "rankIncrement": 131
+      "keyword": "향수",
+      "rankIncrement": 134
     },
     {
       "rank": 3,
-      "keyword": "슬림핏",
-      "rankIncrement": 163
+      "keyword": "아크테릭스",
+      "rankIncrement": 527
     },
     {
       "rank": 4,
-      "keyword": "플레어진",
-      "rankIncrement": 106
+      "keyword": "로맨틱무브",
+      "rankIncrement": 114
     },
     {
       "rank": 5,
-      "keyword": "긴팔",
-      "rankIncrement": 107
+      "keyword": "에스피오나지",
+      "rankIncrement": 204
     },
     {
       "rank": 6,
-      "keyword": "블레이저",
-      "rankIncrement": 145
+      "keyword": "레이어드",
+      "rankIncrement": 236
     },
     {
       "rank": 7,
-      "keyword": "시에라디자인",
-      "rankIncrement": 119
+      "keyword": "무탠다드 경량패딩",
+      "rankIncrement": 268
     },
     {
       "rank": 8,
-      "keyword": "커브드팬츠",
-      "rankIncrement": 125
+      "keyword": "르아르",
+      "rankIncrement": 269
     },
     {
       "rank": 9,
-      "keyword": "노이어",
-      "rankIncrement": 174
+      "keyword": "밀로 아카이브",
+      "rankIncrement": 181
     },
     {
       "rank": 10,
-      "keyword": "텀블러",
-      "rankIncrement": 333
+      "keyword": "미세키서울",
+      "rankIncrement": 445
     }
   ]
 }
