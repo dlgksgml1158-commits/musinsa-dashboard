@@ -1,107 +1,107 @@
 {
-  "updatedAt": "2026-12-31T05:03:42.990914+00:00",
+  "updatedAt": "2026-12-31T11:57:49.831011+00:00",
   "popular": [
     {
       "rank": 1,
-      "keyword": "패딩",
-      "rankIncrement": 0
-    },
-    {
-      "rank": 2,
       "keyword": "니트",
       "rankIncrement": 0
     },
     {
+      "rank": 2,
+      "keyword": "패딩",
+      "rankIncrement": 0
+    },
+    {
       "rank": 3,
-      "keyword": "코트",
+      "keyword": "비니",
       "rankIncrement": 0
     },
     {
       "rank": 4,
-      "keyword": "비니",
+      "keyword": "후드티",
       "rankIncrement": 0
     },
     {
       "rank": 5,
       "keyword": "어그",
-      "rankIncrement": 0
+      "rankIncrement": 1
     },
     {
       "rank": 6,
-      "keyword": "후드티",
-      "rankIncrement": 1
+      "keyword": "양말",
+      "rankIncrement": -1
     },
     {
       "rank": 7,
       "keyword": "맨투맨",
-      "rankIncrement": -1
+      "rankIncrement": 0
     },
     {
       "rank": 8,
-      "keyword": "후드집업",
+      "keyword": "코트",
       "rankIncrement": 0
     },
     {
       "rank": 9,
-      "keyword": "경량패딩",
-      "rankIncrement": 1
+      "keyword": "바지",
+      "rankIncrement": 0
     },
     {
       "rank": 10,
-      "keyword": "바지",
-      "rankIncrement": -1
+      "keyword": "경량패딩",
+      "rankIncrement": 1
     }
   ],
   "rising": [
     {
       "rank": 1,
-      "keyword": "아디다스 바지",
-      "rankIncrement": 112
+      "keyword": "탑텐",
+      "rankIncrement": 102
     },
     {
       "rank": 2,
-      "keyword": "오버핏비니",
-      "rankIncrement": 248
+      "keyword": "스웨이드 자켓",
+      "rankIncrement": 112
     },
     {
       "rank": 3,
-      "keyword": "책가방",
-      "rankIncrement": 137
+      "keyword": "베스트",
+      "rankIncrement": 176
     },
     {
       "rank": 4,
-      "keyword": "어그부츠",
-      "rankIncrement": 109
+      "keyword": "방한부츠",
+      "rankIncrement": 147
     },
     {
       "rank": 5,
-      "keyword": "스파오 경량패딩",
-      "rankIncrement": 155
+      "keyword": "기모 바지",
+      "rankIncrement": 115
     },
     {
       "rank": 6,
-      "keyword": "오니츠카타이거",
-      "rankIncrement": 119
+      "keyword": "디스커버리 패딩",
+      "rankIncrement": 126
     },
     {
       "rank": 7,
-      "keyword": "베이프",
-      "rankIncrement": 175
+      "keyword": "뮬",
+      "rankIncrement": 130
     },
     {
       "rank": 8,
-      "keyword": "시티레저",
-      "rankIncrement": 208
+      "keyword": "무탠다드 경량패딩",
+      "rankIncrement": 239
     },
     {
       "rank": 9,
-      "keyword": "남자 가방",
-      "rankIncrement": 106
+      "keyword": "바디워시",
+      "rankIncrement": 242
     },
     {
       "rank": 10,
-      "keyword": "남자 지갑",
-      "rankIncrement": 111
+      "keyword": "수면잠옷",
+      "rankIncrement": 129
     }
   ]
 }

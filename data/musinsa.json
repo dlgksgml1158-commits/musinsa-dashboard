@@ -1,6 +1,6 @@
 {
   "platform": "musinsa",
-  "updatedAt": "2026-12-31T05:01:50.109158+00:00",
+  "updatedAt": "2026-12-31T11:56:45.385124+00:00",
   "items": [
     {
       "rank": 1,
@@ -199,18 +199,18 @@
     },
     {
       "rank": 14,
-      "id": "ms-2795625",
-      "brand": "무신사 스탠다드",
-      "name": "리사이클 오버사이즈 스웨트셔츠 [블랙]",
-      "price": 39900,
-      "originalPrice": 39900,
-      "discountRate": 35,
-      "finalPrice": 25890,
+      "id": "ms-8056344",
+      "brand": "뉴발란스",
+      "name": "NBNCH11223 / UNI 에센셜 반집업 맨투맨 (BLACK)",
+      "price": 99900,
+      "originalPrice": 99900,
+      "discountRate": 0,
+      "finalPrice": 99900,
       "category": "001003",
       "categoryLabel": "맨투맨/스웨트",
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20220915/2795625/2795625_16728842673432_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/2795625",
-      "change": "NEW"
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20261218/8056344/8056344_17975608929066_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/8056344",
+      "change": 11
     },
     {
       "rank": 15,
@@ -364,18 +364,18 @@
     },
     {
       "rank": 25,
-      "id": "ms-8056344",
-      "brand": "뉴발란스",
-      "name": "NBNCH11223 / UNI 에센셜 반집업 맨투맨 (BLACK)",
-      "price": 99900,
-      "originalPrice": 99900,
-      "discountRate": 0,
-      "finalPrice": 99900,
+      "id": "ms-7754769",
+      "brand": "가까이 유니언즈",
+      "name": "크로스 절개 피그먼트 맨투맨 브라운",
+      "price": 62000,
+      "originalPrice": 62000,
+      "discountRate": 30,
+      "finalPrice": 43400,
       "category": "001003",
       "categoryLabel": "맨투맨/스웨트",
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20261218/8056344/8056344_17975608929066_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/8056344",
-      "change": -11
+      "imgUrl": "https://image.msscdn.net/images/prd_img/20261110/7754769/detail_7754769_17959516404071_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/7754769",
+      "change": "NEW"
     },
     {
       "rank": 26,
@@ -652,18 +652,18 @@
       },
       {
         "rank": 14,
-        "id": "ms-2795625",
-        "brand": "무신사 스탠다드",
-        "name": "리사이클 오버사이즈 스웨트셔츠 [블랙]",
-        "price": 39900,
-        "originalPrice": 39900,
-        "discountRate": 35,
-        "finalPrice": 25890,
+        "id": "ms-8056344",
+        "brand": "뉴발란스",
+        "name": "NBNCH11223 / UNI 에센셜 반집업 맨투맨 (BLACK)",
+        "price": 99900,
+        "originalPrice": 99900,
+        "discountRate": 0,
+        "finalPrice": 99900,
         "category": "001003",
         "categoryLabel": "맨투맨/스웨트",
-        "imgUrl": "https://image.msscdn.net/images/goods_img/20220915/2795625/2795625_16728842673432_500.jpg",
-        "productUrl": "https://www.musinsa.com/products/2795625",
-        "change": "NEW"
+        "imgUrl": "https://image.msscdn.net/images/goods_img/20261218/8056344/8056344_17975608929066_500.jpg",
+        "productUrl": "https://www.musinsa.com/products/8056344",
+        "change": 11
       },
       {
         "rank": 15,
@@ -817,18 +817,18 @@
       },
       {
         "rank": 25,
-        "id": "ms-8056344",
-        "brand": "뉴발란스",
-        "name": "NBNCH11223 / UNI 에센셜 반집업 맨투맨 (BLACK)",
-        "price": 99900,
-        "originalPrice": 99900,
-        "discountRate": 0,
-        "finalPrice": 99900,
+        "id": "ms-7754769",
+        "brand": "가까이 유니언즈",
+        "name": "크로스 절개 피그먼트 맨투맨 브라운",
+        "price": 62000,
+        "originalPrice": 62000,
+        "discountRate": 30,
+        "finalPrice": 43400,
         "category": "001003",
         "categoryLabel": "맨투맨/스웨트",
-        "imgUrl": "https://image.msscdn.net/images/goods_img/20261218/8056344/8056344_17975608929066_500.jpg",
-        "productUrl": "https://www.musinsa.com/products/8056344",
-        "change": -11
+        "imgUrl": "https://image.msscdn.net/images/prd_img/20261110/7754769/detail_7754769_17959516404071_500.jpg",
+        "productUrl": "https://www.musinsa.com/products/7754769",
+        "change": "NEW"
       },
       {
         "rank": 26,
@@ -1828,21 +1828,6 @@
       },
       {
         "rank": 2,
-        "id": "ms-2795625",
-        "brand": "무신사 스탠다드",
-        "name": "리사이클 오버사이즈 스웨트셔츠 [블랙]",
-        "price": 39900,
-        "originalPrice": 39900,
-        "discountRate": 35,
-        "finalPrice": 25890,
-        "category": "001003",
-        "categoryLabel": "맨투맨/스웨트",
-        "imgUrl": "https://image.msscdn.net/images/goods_img/20220915/2795625/2795625_16728842673432_500.jpg",
-        "productUrl": "https://www.musinsa.com/products/2795625",
-        "change": "NEW"
-      },
-      {
-        "rank": 3,
         "id": "ms-8056344",
         "brand": "뉴발란스",
         "name": "NBNCH11223 / UNI 에센셜 반집업 맨투맨 (BLACK)",
@@ -1854,10 +1839,10 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261218/8056344/8056344_17975608929066_500.jpg",
         "productUrl": "https://www.musinsa.com/products/8056344",
-        "change": -1
+        "change": 1
       },
       {
-        "rank": 4,
+        "rank": 3,
         "id": "ms-7754769",
         "brand": "가까이 유니언즈",
         "name": "크로스 절개 피그먼트 맨투맨 브라운",
@@ -1869,10 +1854,10 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/prd_img/20261110/7754769/detail_7754769_17959516404071_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7754769",
-        "change": -1
+        "change": 1
       },
       {
-        "rank": 5,
+        "rank": 4,
         "id": "ms-7683933",
         "brand": "페이지플린",
         "name": "패치 플리스 반집업 티셔츠_S6DTS003A",
@@ -1884,10 +1869,10 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261102/7683933/7683933_17969540531891_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7683933",
-        "change": -1
+        "change": 1
       },
       {
-        "rank": 6,
+        "rank": 5,
         "id": "ms-7399681",
         "brand": "루나키후",
         "name": "WXT110 하나고야 헨리넥 스웻셔츠 (NAVY)",
@@ -1899,10 +1884,10 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260923/7399681/7399681_17927312856508_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7399681",
-        "change": -1
+        "change": 1
       },
       {
-        "rank": 7,
+        "rank": 6,
         "id": "ms-3804306",
         "brand": "코드그라피",
         "name": "[기본 or 배색 선택] (우먼) WAVE 로고 크롭 맨투맨_6color",
@@ -1914,10 +1899,10 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20240118/3804306/3804306_17174913829778_500.jpg",
         "productUrl": "https://www.musinsa.com/products/3804306",
-        "change": -1
+        "change": 1
       },
       {
-        "rank": 8,
+        "rank": 7,
         "id": "ms-5873507",
         "brand": "마리떼 프랑소와 저버",
         "name": "CLASSIC LOGO EMBROIDERY SWEATSHIRT oatmeal",
@@ -1929,10 +1914,10 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260107/5873507/5873507_17691471686165_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5873507",
-        "change": -1
+        "change": 1
       },
       {
-        "rank": 9,
+        "rank": 8,
         "id": "ms-4161252",
         "brand": "언탭트 스튜디오",
         "name": "스탠다드핏 스웨트셔츠 맨투맨 티셔츠",
@@ -1944,10 +1929,10 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20240528/4161252/4161252_17176597663673_500.jpg",
         "productUrl": "https://www.musinsa.com/products/4161252",
-        "change": -1
+        "change": 1
       },
       {
-        "rank": 10,
+        "rank": 9,
         "id": "ms-7859011",
         "brand": "앤드어게인",
         "name": "스트라이프 헤비 플리스 풀오버 (스카이블루/브라운",
@@ -1959,10 +1944,10 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261119/7859011/7859011_17950732819418_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7859011",
-        "change": -1
+        "change": 1
       },
       {
-        "rank": 11,
+        "rank": 10,
         "id": "ms-5332707",
         "brand": "코드그라피",
         "name": "(우먼) 스퀘어 로고 맨투맨_오트밀",
@@ -1974,10 +1959,10 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20250818/5332707/5332707_17684604456632_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5332707",
-        "change": -1
+        "change": 1
       },
       {
-        "rank": 12,
+        "rank": 11,
         "id": "ms-5887165",
         "brand": "엘엠씨",
         "name": "GOTHIC SWEATSHIRT navy",
@@ -1989,10 +1974,10 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260112/5887165/5887165_17688058852079_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5887165",
-        "change": -1
+        "change": 1
       },
       {
-        "rank": 13,
+        "rank": 12,
         "id": "ms-5320759",
         "brand": "커버낫",
         "name": "아치로고 하프집업 맨투맨 Cream",
@@ -2004,10 +1989,10 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20250813/5320759/5320759_17906589756659_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5320759",
-        "change": -1
+        "change": 1
       },
       {
-        "rank": 14,
+        "rank": 13,
         "id": "ms-6929346",
         "brand": "아디다스",
         "name": "트레포일 에센셜 크루 스웨트셔츠 JW3525",
@@ -2019,10 +2004,10 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260727/6929346/6929346_17852204593084_500.jpg",
         "productUrl": "https://www.musinsa.com/products/6929346",
-        "change": -1
+        "change": 1
       },
       {
-        "rank": 15,
+        "rank": 14,
         "id": "ms-7850625",
         "brand": "헤인트",
         "name": "ELSOM SHERPA HALF ZIP ANORAK 3COL_YELLOW",
@@ -2034,10 +2019,10 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261119/7850625/7850625_17950689229330_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7850625",
-        "change": -1
+        "change": 1
       },
       {
-        "rank": 16,
+        "rank": 15,
         "id": "ms-5659626",
         "brand": "오리지널데이",
         "name": "시그니처 1992 오버핏 쭈리 맨투맨 긴팔 티셔츠 5Color",
@@ -2049,10 +2034,10 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20251029/5659626/5659626_17954992080494_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5659626",
-        "change": -1
+        "change": 1
       },
       {
-        "rank": 17,
+        "rank": 16,
         "id": "ms-5555157",
         "brand": "꼼파뇨",
         "name": "캣 스티치 레글런 피그먼트 맨투맨 고스트그레이",
@@ -2064,10 +2049,10 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/thumbnails/badge/annual2026-v1/828f2bfa0938ffd7/images/goods_img/20250930/5555157/5555157_17968614610138_big.jpg",
         "productUrl": "https://www.musinsa.com/products/5555157",
-        "change": -1
+        "change": 1
       },
       {
-        "rank": 18,
+        "rank": 17,
         "id": "ms-5967737",
         "brand": "올어바웃뉴",
         "name": "로고 크랙 맨투맨 블랙 ANA1TM32ABK",
@@ -2079,10 +2064,10 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260202/5967737/5967737_17700090448277_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5967737",
-        "change": -1
+        "change": 1
       },
       {
-        "rank": 19,
+        "rank": 18,
         "id": "ms-7738681",
         "brand": "가까이 유니언즈",
         "name": "캔버스 아플리케 맨투맨 그레이",
@@ -2094,10 +2079,10 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261109/7738681/7738681_17959545689946_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7738681",
-        "change": -1
+        "change": 1
       },
       {
-        "rank": 20,
+        "rank": 19,
         "id": "ms-4374941",
         "brand": "엘엠씨",
         "name": "NYLON CURVED DART CREWNECK khaki",
@@ -2109,10 +2094,10 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20240827/4374941/4374941_17247387472205_500.jpg",
         "productUrl": "https://www.musinsa.com/products/4374941",
-        "change": -1
+        "change": 1
       },
       {
-        "rank": 21,
+        "rank": 20,
         "id": "ms-5332680",
         "brand": "코드그라피",
         "name": "(우먼) 스트라이프 카라 맨투맨_올리브",
@@ -2124,10 +2109,10 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20250818/5332680/5332680_17684613635068_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5332680",
-        "change": -1
+        "change": 1
       },
       {
-        "rank": 22,
+        "rank": 21,
         "id": "ms-7391598",
         "brand": "노티카",
         "name": "오션 토템 스웨트셔츠(기모)(4colors) NSW6096",
@@ -2139,10 +2124,10 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/prd_img/20260922/7391598/detail_7391598_17907274411197_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7391598",
-        "change": -1
+        "change": 1
       },
       {
-        "rank": 23,
+        "rank": 22,
         "id": "ms-4385261",
         "brand": "아메스 월드와이드",
         "name": "BASIC LOGO SWEATSHIRT NAVY",
@@ -2154,10 +2139,10 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20240829/4385261/4385261_17470326541455_500.jpg",
         "productUrl": "https://www.musinsa.com/products/4385261",
-        "change": -1
+        "change": 1
       },
       {
-        "rank": 24,
+        "rank": 23,
         "id": "ms-5593070",
         "brand": "노이아고",
         "name": "NOI1768 플리스 아노락 스웨트셔츠 (스카이블루)",
@@ -2169,10 +2154,10 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20251015/5593070/5593070_17606001754218_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5593070",
-        "change": -1
+        "change": 1
       },
       {
-        "rank": 25,
+        "rank": 24,
         "id": "ms-2846099",
         "brand": "퍼스텝",
         "name": "노마드 투톤 카라 맨투맨 검정 HYMT4526",
@@ -2184,10 +2169,10 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20221007/2846099/2846099_2_500.jpg",
         "productUrl": "https://www.musinsa.com/products/2846099",
-        "change": -1
+        "change": 1
       },
       {
-        "rank": 26,
+        "rank": 25,
         "id": "ms-5538301",
         "brand": "리복",
         "name": "헤리티지 배색 맨투맨 - 멜란지 그레이:네이비",
@@ -2199,10 +2184,10 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20250926/5538301/5538301_17629106960962_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5538301",
-        "change": -1
+        "change": 1
       },
       {
-        "rank": 27,
+        "rank": 26,
         "id": "ms-3848432",
         "brand": "후아유",
         "name": "Steve Sweatshirt / WHMWG4921U",
@@ -2214,10 +2199,10 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20240206/3848432/3848432_17906616487763_500.jpg",
         "productUrl": "https://www.musinsa.com/products/3848432",
-        "change": -1
+        "change": 1
       },
       {
-        "rank": 28,
+        "rank": 27,
         "id": "ms-3766838",
         "brand": "엘엠씨",
         "name": "OVERDYED DINO SWEATSHIRT charcoal",
@@ -2229,10 +2214,10 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20231226/3766838/3766838_17059848689755_500.jpg",
         "productUrl": "https://www.musinsa.com/products/3766838",
-        "change": -1
+        "change": 1
       },
       {
-        "rank": 29,
+        "rank": 28,
         "id": "ms-6884728",
         "brand": "코드그라피",
         "name": "플리스 스냅 하프넥 롱슬리브-차콜",
@@ -2244,10 +2229,10 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260721/6884728/6884728_17853747969659_500.jpg",
         "productUrl": "https://www.musinsa.com/products/6884728",
-        "change": -1
+        "change": 1
       },
       {
-        "rank": 30,
+        "rank": 29,
         "id": "ms-5479235",
         "brand": "퍼지스캔",
         "name": "아더 오브젝트 오버핏 맨투맨 3color",
@@ -2259,7 +2244,22 @@
         "categoryLabel": "맨투맨/스웨트",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20250917/5479235/5479235_17610445000518_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5479235",
-        "change": -1
+        "change": 1
+      },
+      {
+        "rank": 30,
+        "id": "ms-7683810",
+        "brand": "오오엠엘",
+        "name": "플라워 파이핑 헨리넥 스웻셔츠 브라운",
+        "price": 74900,
+        "originalPrice": 74900,
+        "discountRate": 42,
+        "finalPrice": 43810,
+        "category": "001003",
+        "categoryLabel": "맨투맨/스웨트",
+        "imgUrl": "https://image.msscdn.net/images/goods_img/20261102/7683810/7683810_17936730853027_500.jpg",
+        "productUrl": "https://www.musinsa.com/products/7683810",
+        "change": "NEW"
       }
     ],
     "001004": [
@@ -2675,8 +2675,8 @@
         "name": "스내피 포니 패치 오버핏 후드티 3color",
         "price": 70000,
         "originalPrice": 70000,
-        "discountRate": 40,
-        "finalPrice": 42300,
+        "discountRate": 41,
+        "finalPrice": 41560,
         "category": "001004",
         "categoryLabel": "후드 티셔츠",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261008/7478241/7478241_17914303929593_500.jpg",
@@ -2700,17 +2700,17 @@
       },
       {
         "rank": 30,
-        "id": "ms-3401107",
-        "brand": "챔피온",
-        "name": "후디드 스웨트셔츠 Normal Navy",
-        "price": 69000,
-        "originalPrice": 69000,
+        "id": "ms-4769198",
+        "brand": "세터",
+        "name": "(W) 아페로 포켓 크롭 후드 티셔츠 블랙",
+        "price": 139000,
+        "originalPrice": 139000,
         "discountRate": 50,
-        "finalPrice": 34500,
+        "finalPrice": 69500,
         "category": "001004",
         "categoryLabel": "후드 티셔츠",
-        "imgUrl": "https://image.msscdn.net/images/goods_img/20230710/3401107/3401107_17471924104798_500.jpg",
-        "productUrl": "https://www.musinsa.com/products/3401107",
+        "imgUrl": "https://image.msscdn.net/images/goods_img/20250207/4769198/4769198_17399591585956_500.jpg",
+        "productUrl": "https://www.musinsa.com/products/4769198",
         "change": "NEW"
       }
     ],
@@ -3127,8 +3127,8 @@
         "name": "(우먼)스튜피드 체크 셔츠 시리즈 - 8 COLOR",
         "price": 50000,
         "originalPrice": 50000,
-        "discountRate": 20,
-        "finalPrice": 39900,
+        "discountRate": 30,
+        "finalPrice": 35120,
         "category": "001005",
         "categoryLabel": "셔츠/블라우스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20240409/4040853/4040853_17400262775128_500.jpg",
@@ -3137,6 +3137,21 @@
       },
       {
         "rank": 29,
+        "id": "ms-2085005",
+        "brand": "시티브리즈",
+        "name": "링클 프리 베이직 셔츠_16COLORS",
+        "price": 79000,
+        "originalPrice": 79000,
+        "discountRate": 12,
+        "finalPrice": 69130,
+        "category": "001005",
+        "categoryLabel": "셔츠/블라우스",
+        "imgUrl": "https://image.msscdn.net/images/goods_img/20210824/2085005/2085005_17952574784320_500.jpg",
+        "productUrl": "https://www.musinsa.com/products/2085005",
+        "change": "NEW"
+      },
+      {
+        "rank": 30,
         "id": "ms-6951157",
         "brand": "디미트리블랙",
         "name": "[10주년기획] © 모두의 데일리 런드리 셔츠_7 COLOR",
@@ -3148,22 +3163,7 @@
         "categoryLabel": "셔츠/블라우스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260729/6951157/6951157_17951546488166_500.jpg",
         "productUrl": "https://www.musinsa.com/products/6951157",
-        "change": 1
-      },
-      {
-        "rank": 30,
-        "id": "ms-5895110",
-        "brand": "칙스",
-        "name": "베이직 포켓 긴팔 셔츠 화이트",
-        "price": 57000,
-        "originalPrice": 57000,
-        "discountRate": 32,
-        "finalPrice": 38900,
-        "category": "001005",
-        "categoryLabel": "셔츠/블라우스",
-        "imgUrl": "https://image.msscdn.net/images/goods_img/20260114/5895110/5895110_17683765934434_500.jpg",
-        "productUrl": "https://www.musinsa.com/products/5895110",
-        "change": "NEW"
+        "change": -1
       }
     ],
     "001006": [
@@ -3827,7 +3827,7 @@
         "categoryLabel": "아우터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261214/8030060/8030060_17973026297438_500.jpg",
         "productUrl": "https://www.musinsa.com/products/8030060",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 15,
@@ -3842,7 +3842,7 @@
         "categoryLabel": "아우터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261203/7949155/7949155_17963728013436_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7949155",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 16,
@@ -3857,7 +3857,7 @@
         "categoryLabel": "아우터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261215/8034878/8034878_17973057796333_500.jpg",
         "productUrl": "https://www.musinsa.com/products/8034878",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 17,
@@ -3872,7 +3872,7 @@
         "categoryLabel": "아우터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261127/7908894/7908894_17985966641470_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7908894",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 18,
@@ -3887,7 +3887,7 @@
         "categoryLabel": "아우터",
         "imgUrl": "https://image.msscdn.net/images/prd_img/20261215/8033564/detail_8033564_17972992121053_500.jpg",
         "productUrl": "https://www.musinsa.com/products/8033564",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 19,
@@ -3902,7 +3902,7 @@
         "categoryLabel": "아우터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261205/7965546/7965546_17964023028411_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7965546",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 20,
@@ -3917,7 +3917,7 @@
         "categoryLabel": "아우터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261016/7539666/7539666_17945485512473_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7539666",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 21,
@@ -3932,7 +3932,7 @@
         "categoryLabel": "아우터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261208/7980735/7980735_17969502636111_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7980735",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 22,
@@ -3947,7 +3947,7 @@
         "categoryLabel": "아우터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261203/7946010/7946010_17962628508070_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7946010",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 23,
@@ -3962,7 +3962,7 @@
         "categoryLabel": "아우터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260813/7069848/7069848_17957455342376_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7069848",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 24,
@@ -3977,7 +3977,7 @@
         "categoryLabel": "아우터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261211/8012361/8012361_17969568610878_500.jpg",
         "productUrl": "https://www.musinsa.com/products/8012361",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 25,
@@ -3992,7 +3992,7 @@
         "categoryLabel": "아우터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261208/7984144/7984144_17967108761531_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7984144",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 26,
@@ -4007,7 +4007,7 @@
         "categoryLabel": "아우터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261030/7665748/7665748_17933118188138_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7665748",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 27,
@@ -4022,7 +4022,7 @@
         "categoryLabel": "아우터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20250917/5475891/5475891_17592863408519_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5475891",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 28,
@@ -4037,7 +4037,7 @@
         "categoryLabel": "아우터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20251010/5573698/5573698_17960173324002_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5573698",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 29,
@@ -4052,7 +4052,7 @@
         "categoryLabel": "아우터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261201/7927685/7927685_17975737599997_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7927685",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 30,
@@ -4067,7 +4067,7 @@
         "categoryLabel": "아우터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261130/7917814/7917814_17967024047391_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7917814",
-        "change": "NEW"
+        "change": 0
       }
     ],
     "003001": [
@@ -4270,7 +4270,7 @@
         "rank": 14,
         "id": "ms-7348563",
         "brand": "스키즘 인듀싱",
-        "name": "[나우아임영 PICK] DESTROYED WAX JEANS BLACK",
+        "name": "DESTROYED WAX JEANS BLACK",
         "price": 198000,
         "originalPrice": 198000,
         "discountRate": 5,
@@ -4780,6 +4780,21 @@
       },
       {
         "rank": 18,
+        "id": "ms-4322114",
+        "brand": "시티브리즈",
+        "name": "링클 프리 베이직 슬랙스 3종_5COLORS",
+        "price": 89000,
+        "originalPrice": 89000,
+        "discountRate": 25,
+        "finalPrice": 66750,
+        "category": "003002",
+        "categoryLabel": "슬랙스",
+        "imgUrl": "https://image.msscdn.net/images/goods_img/20240812/4322114/4322114_17629059161388_500.jpg",
+        "productUrl": "https://www.musinsa.com/products/4322114",
+        "change": "NEW"
+      },
+      {
+        "rank": 19,
         "id": "ms-2578996",
         "brand": "시그니처",
         "name": "[기모선택] 더블턱 와이드 슬랙스[블랙]",
@@ -4791,10 +4806,10 @@
         "categoryLabel": "슬랙스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20220524/2578996/2578996_17870331293023_500.jpg",
         "productUrl": "https://www.musinsa.com/products/2578996",
-        "change": 1
+        "change": -1
       },
       {
-        "rank": 19,
+        "rank": 20,
         "id": "ms-3837344",
         "brand": "비긴202",
         "name": "원턱 와이드 라이크 데님 팬츠 [블랙]",
@@ -4806,10 +4821,10 @@
         "categoryLabel": "슬랙스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20240131/3837344/3837344_17066937641539_500.jpg",
         "productUrl": "https://www.musinsa.com/products/3837344",
-        "change": 1
+        "change": -1
       },
       {
-        "rank": 20,
+        "rank": 21,
         "id": "ms-5920362",
         "brand": "에잇세컨즈",
         "name": "3월 매일 와이드 슬랙스(Short)  블랙",
@@ -4821,10 +4836,10 @@
         "categoryLabel": "슬랙스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260121/5920362/5920362_17840602113691_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5920362",
-        "change": 1
+        "change": -1
       },
       {
-        "rank": 21,
+        "rank": 22,
         "id": "ms-4459996",
         "brand": "피인오",
         "name": "9130  원턱 세미와이드 슬랙스-먹색",
@@ -4836,10 +4851,10 @@
         "categoryLabel": "슬랙스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20240924/4459996/4459996_17836574615468_500.jpg",
         "productUrl": "https://www.musinsa.com/products/4459996",
-        "change": 1
+        "change": -1
       },
       {
-        "rank": 22,
+        "rank": 23,
         "id": "ms-6917011",
         "brand": "스파오",
         "name": "히든밴딩 와이드 슬랙스_SPTAG49M51",
@@ -4851,10 +4866,10 @@
         "categoryLabel": "슬랙스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260724/6917011/6917011_17926414865191_500.jpg",
         "productUrl": "https://www.musinsa.com/products/6917011",
-        "change": 1
+        "change": -1
       },
       {
-        "rank": 23,
+        "rank": 24,
         "id": "ms-7048767",
         "brand": "커스텀어클락 우먼",
         "name": "스트랩 원턱 와이드 슬랙스 블랙 COWPT014BLACK",
@@ -4866,10 +4881,10 @@
         "categoryLabel": "슬랙스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260811/7048767/7048767_17877265341526_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7048767",
-        "change": 1
+        "change": -1
       },
       {
-        "rank": 24,
+        "rank": 25,
         "id": "ms-2213977",
         "brand": "콜릿",
         "name": "[기모 ver.] MEN 세미 와이드 밴딩 슬랙스 [프리미엄] 팬츠",
@@ -4881,10 +4896,10 @@
         "categoryLabel": "슬랙스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20211103/2213977/2213977_1_500.jpg",
         "productUrl": "https://www.musinsa.com/products/2213977",
-        "change": 1
+        "change": -1
       },
       {
-        "rank": 25,
+        "rank": 26,
         "id": "ms-3154648",
         "brand": "드로우핏",
         "name": "[서강준 PICK] 투턱 밴딩 와이드 슬랙스 [GREY]",
@@ -4896,10 +4911,10 @@
         "categoryLabel": "슬랙스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20230316/3154648/3154648_17906462749909_500.jpg",
         "productUrl": "https://www.musinsa.com/products/3154648",
-        "change": 1
+        "change": -1
       },
       {
-        "rank": 26,
+        "rank": 27,
         "id": "ms-5362083",
         "brand": "워크온바디오프",
         "name": "브레비스 세미 와이드 원턱 릴렉스드 슬랙스 [그레이]",
@@ -4911,10 +4926,10 @@
         "categoryLabel": "슬랙스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20250826/5362083/5362083_17561716069600_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5362083",
-        "change": 1
+        "change": -1
       },
       {
-        "rank": 27,
+        "rank": 28,
         "id": "ms-5911292",
         "brand": "에이지오디",
         "name": "스트랩 밴딩 와이드 슬랙스 [차콜 스트라이프]",
@@ -4926,10 +4941,10 @@
         "categoryLabel": "슬랙스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260119/5911292/5911292_17908230005411_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5911292",
-        "change": 1
+        "change": -1
       },
       {
-        "rank": 28,
+        "rank": 29,
         "id": "ms-7291671",
         "brand": "유젠",
         "name": "어드저스트 와이드 밴딩 슬랙스_스트라이프 차콜",
@@ -4941,10 +4956,10 @@
         "categoryLabel": "슬랙스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260909/7291671/7291671_17939422217297_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7291671",
-        "change": 1
+        "change": -1
       },
       {
-        "rank": 29,
+        "rank": 30,
         "id": "ms-5921135",
         "brand": "에잇세컨즈",
         "name": "[매일슬랙스]세미와이드핏 스프링 슬랙스  블랙",
@@ -4956,22 +4971,7 @@
         "categoryLabel": "슬랙스",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260121/5921135/5921135_17840631428150_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5921135",
-        "change": 1
-      },
-      {
-        "rank": 30,
-        "id": "ms-4624150",
-        "brand": "무신사 스탠다드 우먼",
-        "name": "우먼즈 하이 웨이스트 와이드 히든 밴딩 슬랙스 [다크 브라운]",
-        "price": 49900,
-        "originalPrice": 49900,
-        "discountRate": 20,
-        "finalPrice": 39890,
-        "category": "003002",
-        "categoryLabel": "슬랙스",
-        "imgUrl": "https://image.msscdn.net/images/goods_img/20241119/4624150/4624150_17913623457689_500.jpg",
-        "productUrl": "https://www.musinsa.com/products/4624150",
-        "change": "NEW"
+        "change": -1
       }
     ],
     "003003": [
@@ -5267,8 +5267,8 @@
         "name": "컬러풀 코듀로이 스트링 와이드 팬츠 브라운",
         "price": 49000,
         "originalPrice": 49000,
-        "discountRate": 31,
-        "finalPrice": 33710,
+        "discountRate": 20,
+        "finalPrice": 39200,
         "category": "003003",
         "categoryLabel": "트레이닝/조거",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20250822/5355389/5355389_17647501952932_500.jpg",
@@ -5882,7 +5882,7 @@
   "priceStats": {
     "": {
       "label": "전체",
-      "avg": 53974,
+      "avg": 54557,
       "min": 14000,
       "max": 160650,
       "count": 30
@@ -5903,21 +5903,21 @@
     },
     "001003": {
       "label": "맨투맨/스웨트",
-      "avg": 42429,
+      "avg": 43026,
       "min": 17710,
       "max": 99900,
       "count": 30
     },
     "001004": {
       "label": "후드 티셔츠",
-      "avg": 49432,
+      "avg": 50574,
       "min": 14900,
       "max": 118800,
       "count": 30
     },
     "001005": {
       "label": "셔츠/블라우스",
-      "avg": 50692,
+      "avg": 51540,
       "min": 11900,
       "max": 170100,
       "count": 30
@@ -5945,14 +5945,14 @@
     },
     "003002": {
       "label": "슬랙스",
-      "avg": 54663,
+      "avg": 55558,
       "min": 18600,
       "max": 178000,
       "count": 30
     },
     "003003": {
       "label": "트레이닝/조거",
-      "avg": 41433,
+      "avg": 41616,
       "min": 16500,
       "max": 88200,
       "count": 30
