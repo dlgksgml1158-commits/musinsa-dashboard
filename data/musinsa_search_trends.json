@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T05:26:00.017354+00:00",
+  "updatedAt": "2027-01-01T12:12:12.241601+00:00",
   "popular": [
     {
       "rank": 1,
@@ -13,95 +13,95 @@
     },
     {
       "rank": 3,
-      "keyword": "후드티",
-      "rankIncrement": 0
-    },
-    {
-      "rank": 4,
       "keyword": "비니",
       "rankIncrement": 0
     },
     {
+      "rank": 4,
+      "keyword": "후드티",
+      "rankIncrement": 0
+    },
+    {
       "rank": 5,
-      "keyword": "코트",
+      "keyword": "어그",
       "rankIncrement": 1
     },
     {
       "rank": 6,
-      "keyword": "어그",
+      "keyword": "코트",
       "rankIncrement": -1
     },
     {
       "rank": 7,
-      "keyword": "바지",
-      "rankIncrement": 0
-    },
-    {
-      "rank": 8,
-      "keyword": "롱패딩",
-      "rankIncrement": 0
-    },
-    {
-      "rank": 9,
-      "keyword": "맨투맨",
+      "keyword": "후드집업",
       "rankIncrement": 1
     },
     {
+      "rank": 8,
+      "keyword": "맨투맨",
+      "rankIncrement": 2
+    },
+    {
+      "rank": 9,
+      "keyword": "경량패딩",
+      "rankIncrement": -2
+    },
+    {
       "rank": 10,
-      "keyword": "후드집업",
-      "rankIncrement": -1
+      "keyword": "바지",
+      "rankIncrement": 1
     }
   ],
   "rising": [
     {
       "rank": 1,
-      "keyword": "잔스포츠 백팩",
-      "rankIncrement": 111
+      "keyword": "케이스",
+      "rankIncrement": 152
     },
     {
       "rank": 2,
-      "keyword": "스키복",
-      "rankIncrement": 120
-    },
-    {
-      "rank": 3,
-      "keyword": "아식스 젤카야노 14",
+      "keyword": "레그워머",
       "rankIncrement": 110
     },
     {
+      "rank": 3,
+      "keyword": "치마",
+      "rankIncrement": 124
+    },
+    {
       "rank": 4,
-      "keyword": "아이더 롱패딩",
-      "rankIncrement": 125
+      "keyword": "스웨터",
+      "rankIncrement": 100
     },
     {
       "rank": 5,
-      "keyword": "레더자켓",
-      "rankIncrement": 116
+      "keyword": "정장",
+      "rankIncrement": 153
     },
     {
       "rank": 6,
-      "keyword": "무신사래플",
-      "rankIncrement": 172
+      "keyword": "미디스커트",
+      "rankIncrement": 258
     },
     {
       "rank": 7,
-      "keyword": "런닝화",
-      "rankIncrement": 246
+      "keyword": "스케쳐스",
+      "rankIncrement": 139
     },
     {
       "rank": 8,
-      "keyword": "마리떼",
-      "rankIncrement": 160
+      "keyword": "여자 무스탕",
+      "rankIncrement": 201
     },
     {
       "rank": 9,
-      "keyword": "봄버자켓",
-      "rankIncrement": 206
+      "keyword": "이미스",
+      "rankIncrement": 190
     },
     {
       "rank": 10,
-      "keyword": "기모 후드집업",
-      "rankIncrement": 101
+      "keyword": "코닥",
+      "rankIncrement": 110
     }
   ]
 }
