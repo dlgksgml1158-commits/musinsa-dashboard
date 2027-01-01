@@ -1,25 +1,25 @@
 {
-  "updatedAt": "2027-01-01T17:00:52.183414+00:00",
+  "updatedAt": "2027-01-01T20:43:18.060976+00:00",
   "popular": [
     {
       "rank": 1,
       "keyword": "니트",
-      "rankIncrement": 0
+      "rankIncrement": 1
     },
     {
       "rank": 2,
       "keyword": "패딩",
-      "rankIncrement": 0
+      "rankIncrement": -1
     },
     {
       "rank": 3,
-      "keyword": "후드티",
-      "rankIncrement": 0
+      "keyword": "비니",
+      "rankIncrement": 1
     },
     {
       "rank": 4,
-      "keyword": "비니",
-      "rankIncrement": 0
+      "keyword": "후드티",
+      "rankIncrement": -1
     },
     {
       "rank": 5,
@@ -33,75 +33,75 @@
     },
     {
       "rank": 7,
-      "keyword": "바지",
+      "keyword": "무스탕",
       "rankIncrement": 1
     },
     {
       "rank": 8,
-      "keyword": "맨투맨",
+      "keyword": "바지",
       "rankIncrement": -1
     },
     {
       "rank": 9,
-      "keyword": "경량패딩",
+      "keyword": "맨투맨",
       "rankIncrement": 0
     },
     {
       "rank": 10,
-      "keyword": "무스탕",
-      "rankIncrement": 2
+      "keyword": "가방",
+      "rankIncrement": 1
     }
   ],
   "rising": [
     {
       "rank": 1,
-      "keyword": "레더자켓",
-      "rankIncrement": 101
+      "keyword": "크록스",
+      "rankIncrement": 124
     },
     {
       "rank": 2,
-      "keyword": "드릭스",
-      "rankIncrement": 207
+      "keyword": "히트텍",
+      "rankIncrement": 253
     },
     {
       "rank": 3,
-      "keyword": "애즈온",
-      "rankIncrement": 166
+      "keyword": "목폴라",
+      "rankIncrement": 203
     },
     {
       "rank": 4,
-      "keyword": "래플",
-      "rankIncrement": 174
+      "keyword": "토트백",
+      "rankIncrement": 123
     },
     {
       "rank": 5,
-      "keyword": "폴로 후드집업",
-      "rankIncrement": 215
+      "keyword": "디스이즈네버댓",
+      "rankIncrement": 140
     },
     {
       "rank": 6,
-      "keyword": "귀걸이",
-      "rankIncrement": 138
+      "keyword": "넥타이",
+      "rankIncrement": 239
     },
     {
       "rank": 7,
-      "keyword": "롱부츠",
-      "rankIncrement": 111
+      "keyword": "선글라스",
+      "rankIncrement": 100
     },
     {
       "rank": 8,
-      "keyword": "일꼬르소",
-      "rankIncrement": 195
+      "keyword": "야세",
+      "rankIncrement": 122
     },
     {
       "rank": 9,
-      "keyword": "야세",
-      "rankIncrement": 156
+      "keyword": "미세키서울",
+      "rankIncrement": 127
     },
     {
       "rank": 10,
-      "keyword": "나이키 맨투맨",
-      "rankIncrement": 159
+      "keyword": "리버시블",
+      "rankIncrement": 127
     }
   ]
 }
