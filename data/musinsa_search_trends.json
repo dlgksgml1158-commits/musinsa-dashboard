@@ -1,107 +1,107 @@
 {
-  "updatedAt": "2027-01-01T12:12:12.241601+00:00",
+  "updatedAt": "2027-01-01T17:00:52.183414+00:00",
   "popular": [
     {
       "rank": 1,
-      "keyword": "패딩",
-      "rankIncrement": 0
-    },
-    {
-      "rank": 2,
       "keyword": "니트",
       "rankIncrement": 0
     },
     {
-      "rank": 3,
-      "keyword": "비니",
+      "rank": 2,
+      "keyword": "패딩",
       "rankIncrement": 0
     },
     {
-      "rank": 4,
+      "rank": 3,
       "keyword": "후드티",
       "rankIncrement": 0
     },
     {
+      "rank": 4,
+      "keyword": "비니",
+      "rankIncrement": 0
+    },
+    {
       "rank": 5,
-      "keyword": "어그",
-      "rankIncrement": 1
+      "keyword": "후드집업",
+      "rankIncrement": 0
     },
     {
       "rank": 6,
       "keyword": "코트",
-      "rankIncrement": -1
+      "rankIncrement": 0
     },
     {
       "rank": 7,
-      "keyword": "후드집업",
+      "keyword": "바지",
       "rankIncrement": 1
     },
     {
       "rank": 8,
       "keyword": "맨투맨",
-      "rankIncrement": 2
+      "rankIncrement": -1
     },
     {
       "rank": 9,
       "keyword": "경량패딩",
-      "rankIncrement": -2
+      "rankIncrement": 0
     },
     {
       "rank": 10,
-      "keyword": "바지",
-      "rankIncrement": 1
+      "keyword": "무스탕",
+      "rankIncrement": 2
     }
   ],
   "rising": [
     {
       "rank": 1,
-      "keyword": "케이스",
-      "rankIncrement": 152
+      "keyword": "레더자켓",
+      "rankIncrement": 101
     },
     {
       "rank": 2,
-      "keyword": "레그워머",
-      "rankIncrement": 110
+      "keyword": "드릭스",
+      "rankIncrement": 207
     },
     {
       "rank": 3,
-      "keyword": "치마",
-      "rankIncrement": 124
+      "keyword": "애즈온",
+      "rankIncrement": 166
     },
     {
       "rank": 4,
-      "keyword": "스웨터",
-      "rankIncrement": 100
+      "keyword": "래플",
+      "rankIncrement": 174
     },
     {
       "rank": 5,
-      "keyword": "정장",
-      "rankIncrement": 153
+      "keyword": "폴로 후드집업",
+      "rankIncrement": 215
     },
     {
       "rank": 6,
-      "keyword": "미디스커트",
-      "rankIncrement": 258
+      "keyword": "귀걸이",
+      "rankIncrement": 138
     },
     {
       "rank": 7,
-      "keyword": "스케쳐스",
-      "rankIncrement": 139
+      "keyword": "롱부츠",
+      "rankIncrement": 111
     },
     {
       "rank": 8,
-      "keyword": "여자 무스탕",
-      "rankIncrement": 201
+      "keyword": "일꼬르소",
+      "rankIncrement": 195
     },
     {
       "rank": 9,
-      "keyword": "이미스",
-      "rankIncrement": 190
+      "keyword": "야세",
+      "rankIncrement": 156
     },
     {
       "rank": 10,
-      "keyword": "코닥",
-      "rankIncrement": 110
+      "keyword": "나이키 맨투맨",
+      "rankIncrement": 159
     }
   ]
 }
