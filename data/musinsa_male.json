@@ -1,6 +1,6 @@
 {
   "platform": "musinsa_male",
-  "updatedAt": "2027-01-01T20:42:28.019289+00:00",
+  "updatedAt": "2027-01-02T04:53:49.826224+00:00",
   "items": [
     {
       "rank": 1,
@@ -3330,7 +3330,7 @@
         "categoryLabel": "아우터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261109/7741056/7741056_17956789421723_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7741056",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 12,
@@ -3345,7 +3345,7 @@
         "categoryLabel": "아우터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20251105/5689126/5689126_17828075836905_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5689126",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 13,
@@ -3360,7 +3360,7 @@
         "categoryLabel": "아우터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20240305/3922040/3922040_17845956701088_500.jpg",
         "productUrl": "https://www.musinsa.com/products/3922040",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 14,
@@ -3375,7 +3375,7 @@
         "categoryLabel": "아우터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261116/7799634/7799634_17960110828281_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7799634",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 15,
@@ -3390,7 +3390,7 @@
         "categoryLabel": "아우터",
         "imgUrl": "https://image.msscdn.net/thumbnails/badge/annual2026-v1/6417f62d4e0e9355/images/goods_img/20261006/7456644/7456644_17973043064106_big.jpg",
         "productUrl": "https://www.musinsa.com/products/7456644",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 16,
@@ -3405,7 +3405,7 @@
         "categoryLabel": "아우터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20260731/6966016/6966016_17942848993498_500.jpg",
         "productUrl": "https://www.musinsa.com/products/6966016",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 17,
@@ -3420,7 +3420,7 @@
         "categoryLabel": "아우터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20250911/5443260/5443260_17828879233173_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5443260",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 18,
@@ -3435,25 +3435,10 @@
         "categoryLabel": "아우터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20261127/7908004/7908004_17979011461447_500.jpg",
         "productUrl": "https://www.musinsa.com/products/7908004",
-        "change": 1
+        "change": 0
       },
       {
         "rank": 19,
-        "id": "ms-5515259",
-        "brand": "언더오프",
-        "name": "빈티지 레더 패디드 블루종 브라운",
-        "price": 129000,
-        "originalPrice": 129000,
-        "discountRate": 85,
-        "finalPrice": 19900,
-        "category": "002",
-        "categoryLabel": "아우터",
-        "imgUrl": "https://image.msscdn.net/images/goods_img/20250923/5515259/5515259_17586105760485_500.jpg",
-        "productUrl": "https://www.musinsa.com/products/5515259",
-        "change": 1
-      },
-      {
-        "rank": 20,
         "id": "ms-5923222",
         "brand": "피인오",
         "name": "하이넥 플라이트 자켓 - 진카키",
@@ -3468,7 +3453,7 @@
         "change": 1
       },
       {
-        "rank": 21,
+        "rank": 20,
         "id": "ms-7599293",
         "brand": "던스트",
         "name": "UNISEX COLLARED GOOSE DOWN JACKET_UDJU6D142_BLACK",
@@ -3483,7 +3468,7 @@
         "change": 1
       },
       {
-        "rank": 22,
+        "rank": 21,
         "id": "ms-7752115",
         "brand": "행텐",
         "name": "공용 롱 패딩 점퍼_100(10590-013-802-49)",
@@ -3498,7 +3483,7 @@
         "change": 1
       },
       {
-        "rank": 23,
+        "rank": 22,
         "id": "ms-7597198",
         "brand": "에잇세컨즈",
         "name": "플리스 리버서블 라이트패디드 후드 집업 아우터  블랙",
@@ -3513,7 +3498,7 @@
         "change": 1
       },
       {
-        "rank": 24,
+        "rank": 23,
         "id": "ms-8033837",
         "brand": "케이엔드",
         "name": "프런티어 브러쉬드 페어아일 가디건 포레스트 그린",
@@ -3528,7 +3513,7 @@
         "change": 1
       },
       {
-        "rank": 25,
+        "rank": 24,
         "id": "ms-7799502",
         "brand": "브렌슨",
         "name": "플리스 스냅 풀오버 ( 네이비 )",
@@ -3543,7 +3528,7 @@
         "change": 1
       },
       {
-        "rank": 26,
+        "rank": 25,
         "id": "ms-6991900",
         "brand": "필루미네이트",
         "name": "빈티지 워시드 코튼 MA-1 자켓-3Color",
@@ -3558,7 +3543,7 @@
         "change": 1
       },
       {
-        "rank": 27,
+        "rank": 26,
         "id": "ms-7469569",
         "brand": "논타입",
         "name": "MILITARY FUR-NECK FLIGHT BOMBER (BLACK)",
@@ -3573,7 +3558,7 @@
         "change": 1
       },
       {
-        "rank": 28,
+        "rank": 27,
         "id": "ms-7563347",
         "brand": "케이투",
         "name": "ALP 코볼드(KOBOLD) 베르시나_Black_KMW26507Z1",
@@ -3588,7 +3573,7 @@
         "change": 1
       },
       {
-        "rank": 29,
+        "rank": 28,
         "id": "ms-7791130",
         "brand": "낫온리포투데이",
         "name": "OTD 패널 스웻 집업 [블랙]",
@@ -3603,7 +3588,7 @@
         "change": 1
       },
       {
-        "rank": 30,
+        "rank": 29,
         "id": "ms-5243441",
         "brand": "노매뉴얼",
         "name": "EMBER HOODED DUCK DOWN - PALE KHAKI",
@@ -3615,6 +3600,21 @@
         "categoryLabel": "아우터",
         "imgUrl": "https://image.msscdn.net/images/goods_img/20250711/5243441/5243441_17545538538113_500.jpg",
         "productUrl": "https://www.musinsa.com/products/5243441",
+        "change": 1
+      },
+      {
+        "rank": 30,
+        "id": "ms-5742803",
+        "brand": "썸플레이스",
+        "name": "도트 스노우 소매 탈부착 투웨이 베스트 푸퍼 패딩 점퍼 [그레이]",
+        "price": 66000,
+        "originalPrice": 66000,
+        "discountRate": 60,
+        "finalPrice": 26400,
+        "category": "002",
+        "categoryLabel": "아우터",
+        "imgUrl": "https://image.msscdn.net/images/goods_img/20251117/5742803/5742803_17633650981221_500.jpg",
+        "productUrl": "https://www.musinsa.com/products/5742803",
         "change": "NEW"
       }
     ],
