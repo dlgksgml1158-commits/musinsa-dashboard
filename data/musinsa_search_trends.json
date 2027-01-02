@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T11:07:14.504447+00:00",
+  "updatedAt": "2027-01-02T15:56:45.984944+00:00",
   "popular": [
     {
       "rank": 1,
@@ -13,38 +13,38 @@
     },
     {
       "rank": 3,
-      "keyword": "비니",
-      "rankIncrement": 0
+      "keyword": "후드티",
+      "rankIncrement": 1
     },
     {
       "rank": 4,
-      "keyword": "후드티",
-      "rankIncrement": 0
+      "keyword": "비니",
+      "rankIncrement": -1
     },
     {
       "rank": 5,
-      "keyword": "어그",
+      "keyword": "후드집업",
       "rankIncrement": 0
     },
     {
       "rank": 6,
-      "keyword": "맨투맨",
-      "rankIncrement": 0
-    },
-    {
-      "rank": 7,
       "keyword": "코트",
       "rankIncrement": 0
     },
     {
+      "rank": 7,
+      "keyword": "맨투맨",
+      "rankIncrement": 0
+    },
+    {
       "rank": 8,
-      "keyword": "후드집업",
-      "rankIncrement": 1
+      "keyword": "바지",
+      "rankIncrement": 0
     },
     {
       "rank": 9,
-      "keyword": "바지",
-      "rankIncrement": -1
+      "keyword": "어그",
+      "rankIncrement": 0
     },
     {
       "rank": 10,
@@ -55,53 +55,53 @@
   "rising": [
     {
       "rank": 1,
-      "keyword": "나시",
-      "rankIncrement": 106
+      "keyword": "패딩자켓",
+      "rankIncrement": 129
     },
     {
       "rank": 2,
-      "keyword": "향수",
-      "rankIncrement": 109
-    },
-    {
-      "rank": 3,
-      "keyword": "제너럴아이디어",
-      "rankIncrement": 108
-    },
-    {
-      "rank": 4,
-      "keyword": "제너럴 아이디어",
-      "rankIncrement": 135
-    },
-    {
-      "rank": 5,
-      "keyword": "리메인세컨드",
+      "keyword": "엘무드",
       "rankIncrement": 122
     },
     {
+      "rank": 3,
+      "keyword": "나시",
+      "rankIncrement": 129
+    },
+    {
+      "rank": 4,
+      "keyword": "베이프",
+      "rankIncrement": 111
+    },
+    {
+      "rank": 5,
+      "keyword": "혼다",
+      "rankIncrement": 141
+    },
+    {
       "rank": 6,
-      "keyword": "무탠다드 경량패딩",
-      "rankIncrement": 113
+      "keyword": "미니백",
+      "rankIncrement": 100
     },
     {
       "rank": 7,
-      "keyword": "래플",
-      "rankIncrement": 118
+      "keyword": "폴로 니트",
+      "rankIncrement": 138
     },
     {
       "rank": 8,
-      "keyword": "러닝화",
-      "rankIncrement": 109
+      "keyword": "더콜디스트모먼트",
+      "rankIncrement": 103
     },
     {
       "rank": 9,
-      "keyword": "그리드 폴라 플리스 바라클라바 후디드 집업",
-      "rankIncrement": 130
+      "keyword": "스웨트팬츠",
+      "rankIncrement": 137
     },
     {
       "rank": 10,
-      "keyword": "컨버스",
-      "rankIncrement": 102
+      "keyword": "귀도리",
+      "rankIncrement": 174
     }
   ]
 }
