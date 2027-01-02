@@ -1,25 +1,25 @@
 {
-  "updatedAt": "2027-01-02T15:56:45.984944+00:00",
+  "updatedAt": "2027-01-02T18:54:09.829370+00:00",
   "popular": [
     {
       "rank": 1,
-      "keyword": "패딩",
-      "rankIncrement": 0
-    },
-    {
-      "rank": 2,
       "keyword": "니트",
       "rankIncrement": 0
     },
     {
+      "rank": 2,
+      "keyword": "패딩",
+      "rankIncrement": 0
+    },
+    {
       "rank": 3,
-      "keyword": "후드티",
-      "rankIncrement": 1
+      "keyword": "비니",
+      "rankIncrement": 0
     },
     {
       "rank": 4,
-      "keyword": "비니",
-      "rankIncrement": -1
+      "keyword": "후드티",
+      "rankIncrement": 0
     },
     {
       "rank": 5,
@@ -28,80 +28,80 @@
     },
     {
       "rank": 6,
-      "keyword": "코트",
-      "rankIncrement": 0
+      "keyword": "바지",
+      "rankIncrement": 1
     },
     {
       "rank": 7,
+      "keyword": "코트",
+      "rankIncrement": -1
+    },
+    {
+      "rank": 8,
       "keyword": "맨투맨",
       "rankIncrement": 0
     },
     {
-      "rank": 8,
-      "keyword": "바지",
-      "rankIncrement": 0
-    },
-    {
       "rank": 9,
-      "keyword": "어그",
+      "keyword": "가방",
       "rankIncrement": 0
     },
     {
       "rank": 10,
-      "keyword": "경량패딩",
-      "rankIncrement": 0
+      "keyword": "어그",
+      "rankIncrement": 2
     }
   ],
   "rising": [
     {
       "rank": 1,
-      "keyword": "패딩자켓",
-      "rankIncrement": 129
-    },
-    {
-      "rank": 2,
-      "keyword": "엘무드",
-      "rankIncrement": 122
-    },
-    {
-      "rank": 3,
-      "keyword": "나시",
-      "rankIncrement": 129
-    },
-    {
-      "rank": 4,
-      "keyword": "베이프",
-      "rankIncrement": 111
-    },
-    {
-      "rank": 5,
-      "keyword": "혼다",
-      "rankIncrement": 141
-    },
-    {
-      "rank": 6,
-      "keyword": "미니백",
-      "rankIncrement": 100
-    },
-    {
-      "rank": 7,
-      "keyword": "폴로 니트",
-      "rankIncrement": 138
-    },
-    {
-      "rank": 8,
-      "keyword": "더콜디스트모먼트",
+      "keyword": "버건디 니트",
       "rankIncrement": 103
     },
     {
+      "rank": 2,
+      "keyword": "트루퍼햇",
+      "rankIncrement": 125
+    },
+    {
+      "rank": 3,
+      "keyword": "조끼",
+      "rankIncrement": 103
+    },
+    {
+      "rank": 4,
+      "keyword": "치노팬츠",
+      "rankIncrement": 140
+    },
+    {
+      "rank": 5,
+      "keyword": "아이폰 케이스",
+      "rankIncrement": 115
+    },
+    {
+      "rank": 6,
+      "keyword": "레깅스",
+      "rankIncrement": 118
+    },
+    {
+      "rank": 7,
+      "keyword": "컴프레션",
+      "rankIncrement": 156
+    },
+    {
+      "rank": 8,
+      "keyword": "먼작귀",
+      "rankIncrement": 117
+    },
+    {
       "rank": 9,
-      "keyword": "스웨트팬츠",
-      "rankIncrement": 137
+      "keyword": "패딩바지",
+      "rankIncrement": 220
     },
     {
       "rank": 10,
-      "keyword": "귀도리",
-      "rankIncrement": 174
+      "keyword": "무센트",
+      "rankIncrement": 120
     }
   ]
 }
